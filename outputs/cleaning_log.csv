@@ -1,0 +1,89 @@
+log_id,row_id,column,old_value,new_value,rule,reason,confidence,needs_human_check
+L00001,R0001,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00002,R0002,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00003,R0014,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00004,R0015,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00005,R0016,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00006,R0026,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00007,R0027,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00008,R0034,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00009,R0040,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00010,R0044,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00011,R0045,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00012,R0048,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00013,R0049,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00014,R0050,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00015,R0051,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00016,R0052,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00017,R0053,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00018,R0054,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00019,R0055,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00020,R0056,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00021,R0057,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00022,R0058,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00023,R0059,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00024,R0062,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00025,R0065,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00026,R0068,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00027,R0087,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00028,R0088,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00029,R0090,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00030,R0094,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00031,R0095,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00032,R0096,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00033,R0097,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00034,R0098,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00035,R0099,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00036,R0100,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00037,R0101,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00038,R0102,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00039,R0103,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00040,R0104,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00041,R0105,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00042,R0106,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00043,R0113,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00044,R0116,room,329,1329,ocr_room_correction,Adjacent hour for the same division/day uses room 1329,medium,True
+L00045,R0123,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00046,R0132,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00047,R0133,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00048,R0134,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00049,R0135,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00050,R0140,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00051,R0141,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00052,R0142,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00053,R0142,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00054,R0143,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00055,R0143,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00056,R0144,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00057,R0145,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00058,R0146,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00059,R0147,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00060,R0148,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00061,R0149,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00062,R0150,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00063,R0154,batch,B8,B8,validate_batch,Batch is not in the known B1-B3 list; retained for review,medium,True
+L00064,R0161,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00065,R0174,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00066,R0177,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00067,R0181,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00068,R0182,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00069,R0183,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00070,R0184,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00071,R0185,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00072,R0186,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00073,R0186,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00074,R0187,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00075,R0188,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00076,R0189,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00077,R0189,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00078,R0190,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00079,R0191,day,Sunday,Sunday,verify_sunday,Sunday remains Sunday; may be extracted Monday,medium,True
+L00080,R0196,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00081,R0199,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00082,R0199,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00083,R0202,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00084,R0209,batch,,,missing_batch,Lab session has no batch label; retained for review,medium,True
+L00085,R0213,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00086,R0223,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00087,R0255,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False
+L00088,R0256,room,,UNASSIGNED,missing_room,Missing room kept rather than guessed,high,False

@@ -1,0 +1,9 @@
+target,feature,direct_target_component
+students_in_class,hour_sin,False
+students_in_class,hour_cos,False
+students_in_class,day_sin,False
+students_in_class,day_cos,False
+free_students,hour_sin,False
+free_students,hour_cos,False
+free_students,day_sin,False
+free_students,day_cos,False

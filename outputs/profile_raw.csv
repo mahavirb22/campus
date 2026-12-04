@@ -1,0 +1,14 @@
+column,type,nulls,unique_count,examples
+division,object,0,6,Second Year CS-A | Second Year CS-A | Second Year CS-A
+day,object,0,7,Friday | Friday | Friday
+slot_start,object,0,10,08:00 | 09:00 | 11:00
+slot_end,object,0,10,09:00 | 10:00 | 12:00
+course_code,object,0,8,CS2306-DT-I | CS2305-DS-I | CS2302-LDAM
+batch,object,107,4,B1 | B1 | B2
+course_detail,object,211,38,BMM0705_DM_T_1_87 | BHS2002_FCTC-1_T_0_DI | BHS2002_FCTC-1_T_0_DI
+session_type,object,0,3,Tutorial | Theory | Theory
+room,object,42,26,401 | 401 | 1327
+faculty_code,object,0,60,SRR | SRR | SMA
+time_inferred,bool,0,1,False | False | False
+needs_review,bool,0,2,False | False | False
+page,int64,0,22,2 | 3 | 5

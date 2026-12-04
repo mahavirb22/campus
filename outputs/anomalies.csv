@@ -1,0 +1,36 @@
+division,day,isolation_forest,zscore_iqr,reason
+Second Year CS-A,Friday,1,1,
+Second Year CS-A,Monday,1,1,num_gaps
+Second Year CS-A,Saturday,1,1,class_hours; max_consecutive_hours
+Second Year CS-A,Thursday,1,1,
+Second Year CS-A,Tuesday,1,1,num_gaps; longest_gap
+Second Year CS-A,Wednesday,1,1,max_consecutive_hours
+Second Year CS-B,Friday,-1,-1,cross_wing_moves; walking_penalty
+Second Year CS-B,Saturday,1,1,class_hours; max_consecutive_hours
+Second Year CS-B,Sunday,1,1,
+Second Year CS-B,Thursday,-1,-1,num_gaps; longest_gap
+Second Year CS-B,Tuesday,1,1,
+Second Year CS-B,Wednesday,1,1,class_hours; num_gaps; longest_gap
+Second Year CS-C,Friday,-1,1,num_gaps
+Second Year CS-C,Saturday,1,1,class_hours; max_consecutive_hours
+Second Year CS-C,Sunday,1,1,
+Second Year CS-C,Thursday,1,1,
+Second Year CS-C,Tuesday,1,1,class_hours
+Second Year CS-C,Wednesday,1,1,
+Second Year CS-D,Friday,1,1,max_consecutive_hours
+Second Year CS-D,Saturday,1,1,class_hours; max_consecutive_hours
+Second Year CS-D,Sunday,1,1,
+Second Year CS-D,Thursday,1,1,
+Second Year CS-D,Tuesday,1,1,
+Second Year CS-D,Wednesday,1,1,
+Second Year CS-E,Friday,1,1,num_gaps
+Second Year CS-E,Saturday,1,1,class_hours; max_consecutive_hours
+Second Year CS-E,Sunday,1,1,
+Second Year CS-E,Thursday,1,1,max_consecutive_hours
+Second Year CS-E,Tuesday,1,1,
+Second Year CS-E,Wednesday,-1,-1,cross_wing_moves; walking_penalty
+Second Year CS-F,Friday,1,1,
+Second Year CS-F,Monday,1,1,
+Second Year CS-F,Thursday,1,1,
+Second Year CS-F,Tuesday,1,1,
+Second Year CS-F,Wednesday,1,1,

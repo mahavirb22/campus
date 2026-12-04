@@ -1,0 +1,3009 @@
+date,venue,hour,actual_people,predicted_people,capacity,model
+2026-09-24,Food Canteen,8,28.0,24,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,9,34.0,34,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,10,31.0,28,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,11,44.0,45,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,12,79.0,77,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,13,88.0,88,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,14,56.0,57,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,15,36.0,36,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,16,62.0,61,90,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,17,52.0,53,90,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,10,14.0,11,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,11,14.0,15,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,12,20.0,19,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,13,15.0,18,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,14,23.0,21,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,15,24.0,24,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,16,20.0,21,30,same_venue_hour_weekday_mean
+2026-09-24,Fruit Canteen,17,16.0,17,30,same_venue_hour_weekday_mean
+2026-09-24,Library,8,52.0,40,150,same_venue_hour_weekday_mean
+2026-09-24,Library,9,63.0,62,150,same_venue_hour_weekday_mean
+2026-09-24,Library,10,90.0,86,150,same_venue_hour_weekday_mean
+2026-09-24,Library,11,88.0,105,150,same_venue_hour_weekday_mean
+2026-09-24,Library,12,80.0,97,150,same_venue_hour_weekday_mean
+2026-09-24,Library,13,76.0,80,150,same_venue_hour_weekday_mean
+2026-09-24,Library,14,97.0,104,150,same_venue_hour_weekday_mean
+2026-09-24,Library,15,119.0,121,150,same_venue_hour_weekday_mean
+2026-09-24,Library,16,110.0,131,150,same_venue_hour_weekday_mean
+2026-09-24,Library,17,117.0,123,150,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,8,23.0,21,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,9,35.0,30,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,10,26.0,26,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,11,43.0,41,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,12,76.0,70,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,13,78.0,79,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,14,43.0,51,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,15,31.0,33,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,16,57.0,55,90,same_venue_hour_weekday_mean
+2026-09-25,Food Canteen,17,44.0,47,90,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,10,11.0,10,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,11,17.0,14,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,12,20.0,19,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,13,20.0,17,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,14,22.0,19,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,15,22.0,23,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,16,21.0,20,30,same_venue_hour_weekday_mean
+2026-09-25,Fruit Canteen,17,16.0,16,30,same_venue_hour_weekday_mean
+2026-09-25,Library,8,15.0,36,150,same_venue_hour_weekday_mean
+2026-09-25,Library,9,47.0,55,150,same_venue_hour_weekday_mean
+2026-09-25,Library,10,73.0,77,150,same_venue_hour_weekday_mean
+2026-09-25,Library,11,89.0,95,150,same_venue_hour_weekday_mean
+2026-09-25,Library,12,100.0,87,150,same_venue_hour_weekday_mean
+2026-09-25,Library,13,66.0,70,150,same_venue_hour_weekday_mean
+2026-09-25,Library,14,95.0,94,150,same_venue_hour_weekday_mean
+2026-09-25,Library,15,116.0,109,150,same_venue_hour_weekday_mean
+2026-09-25,Library,16,118.0,118,150,same_venue_hour_weekday_mean
+2026-09-25,Library,17,101.0,110,150,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,9,28.0,23,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,10,20.0,19,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,11,30.0,30,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,12,56.0,52,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,13,64.0,60,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,14,37.0,38,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,15,26.0,24,90,same_venue_hour_weekday_mean
+2026-09-26,Food Canteen,16,41.0,42,90,same_venue_hour_weekday_mean
+2026-09-26,Fruit Canteen,10,8.0,8,30,same_venue_hour_weekday_mean
+2026-09-26,Fruit Canteen,11,8.0,12,30,same_venue_hour_weekday_mean
+2026-09-26,Fruit Canteen,12,15.0,15,30,same_venue_hour_weekday_mean
+2026-09-26,Fruit Canteen,13,10.0,14,30,same_venue_hour_weekday_mean
+2026-09-26,Fruit Canteen,14,14.0,16,30,same_venue_hour_weekday_mean
+2026-09-26,Fruit Canteen,15,16.0,18,30,same_venue_hour_weekday_mean
+2026-09-26,Library,8,20.0,29,150,same_venue_hour_weekday_mean
+2026-09-26,Library,9,45.0,43,150,same_venue_hour_weekday_mean
+2026-09-26,Library,10,61.0,61,150,same_venue_hour_weekday_mean
+2026-09-26,Library,11,70.0,75,150,same_venue_hour_weekday_mean
+2026-09-26,Library,12,52.0,69,150,same_venue_hour_weekday_mean
+2026-09-26,Library,13,49.0,56,150,same_venue_hour_weekday_mean
+2026-09-26,Library,14,56.0,72,150,same_venue_hour_weekday_mean
+2026-09-26,Library,15,75.0,87,150,same_venue_hour_weekday_mean
+2026-09-26,Library,16,88.0,95,150,same_venue_hour_weekday_mean
+2026-09-26,Library,17,84.0,88,150,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,9,10.0,15,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,10,13.0,13,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,11,17.0,20,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,12,34.0,34,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,13,38.0,40,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,14,18.0,25,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,15,19.0,16,90,same_venue_hour_weekday_mean
+2026-09-27,Food Canteen,16,20.0,27,90,same_venue_hour_weekday_mean
+2026-09-27,Fruit Canteen,10,7.0,6,30,same_venue_hour_weekday_mean
+2026-09-27,Fruit Canteen,11,12.0,9,30,same_venue_hour_weekday_mean
+2026-09-27,Fruit Canteen,12,10.0,12,30,same_venue_hour_weekday_mean
+2026-09-27,Fruit Canteen,13,11.0,11,30,same_venue_hour_weekday_mean
+2026-09-27,Fruit Canteen,14,13.0,12,30,same_venue_hour_weekday_mean
+2026-09-27,Fruit Canteen,15,16.0,14,30,same_venue_hour_weekday_mean
+2026-09-27,Library,8,18.0,21,150,same_venue_hour_weekday_mean
+2026-09-27,Library,9,26.0,34,150,same_venue_hour_weekday_mean
+2026-09-27,Library,10,48.0,48,150,same_venue_hour_weekday_mean
+2026-09-27,Library,11,55.0,59,150,same_venue_hour_weekday_mean
+2026-09-27,Library,12,57.0,55,150,same_venue_hour_weekday_mean
+2026-09-27,Library,13,36.0,45,150,same_venue_hour_weekday_mean
+2026-09-27,Library,14,57.0,58,150,same_venue_hour_weekday_mean
+2026-09-27,Library,15,82.0,69,150,same_venue_hour_weekday_mean
+2026-09-27,Library,16,69.0,73,150,same_venue_hour_weekday_mean
+2026-09-27,Library,17,67.0,69,150,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,8,23.0,20,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,9,23.0,28,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,10,24.0,24,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,11,47.0,39,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,12,70.0,67,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,13,79.0,76,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,14,50.0,48,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,15,29.0,31,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,16,45.0,54,90,same_venue_hour_weekday_mean
+2026-09-28,Food Canteen,17,47.0,46,90,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,10,8.0,10,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,11,13.0,14,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,12,16.0,18,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,13,20.0,16,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,14,21.0,19,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,15,22.0,22,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,16,16.0,19,30,same_venue_hour_weekday_mean
+2026-09-28,Fruit Canteen,17,18.0,15,30,same_venue_hour_weekday_mean
+2026-09-28,Library,8,29.0,34,150,same_venue_hour_weekday_mean
+2026-09-28,Library,9,56.0,51,150,same_venue_hour_weekday_mean
+2026-09-28,Library,10,77.0,70,150,same_venue_hour_weekday_mean
+2026-09-28,Library,11,96.0,88,150,same_venue_hour_weekday_mean
+2026-09-28,Library,12,80.0,80,150,same_venue_hour_weekday_mean
+2026-09-28,Library,13,64.0,66,150,same_venue_hour_weekday_mean
+2026-09-28,Library,14,79.0,85,150,same_venue_hour_weekday_mean
+2026-09-28,Library,15,87.0,101,150,same_venue_hour_weekday_mean
+2026-09-28,Library,16,103.0,111,150,same_venue_hour_weekday_mean
+2026-09-28,Library,17,98.0,103,150,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,8,22.0,22,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,9,25.0,32,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,10,21.0,27,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,11,36.0,43,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,12,68.0,74,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,13,81.0,84,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,14,52.0,54,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,15,25.0,33,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,16,55.0,57,90,same_venue_hour_weekday_mean
+2026-09-29,Food Canteen,17,45.0,51,90,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,11,15.0,14,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,13,23.0,18,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,14,19.0,20,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,15,24.0,23,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,16,22.0,20,30,same_venue_hour_weekday_mean
+2026-09-29,Fruit Canteen,17,17.0,16,30,same_venue_hour_weekday_mean
+2026-09-29,Library,8,29.0,39,150,same_venue_hour_weekday_mean
+2026-09-29,Library,9,54.0,57,150,same_venue_hour_weekday_mean
+2026-09-29,Library,10,81.0,80,150,same_venue_hour_weekday_mean
+2026-09-29,Library,11,88.0,99,150,same_venue_hour_weekday_mean
+2026-09-29,Library,12,86.0,90,150,same_venue_hour_weekday_mean
+2026-09-29,Library,13,71.0,74,150,same_venue_hour_weekday_mean
+2026-09-29,Library,14,83.0,97,150,same_venue_hour_weekday_mean
+2026-09-29,Library,15,104.0,115,150,same_venue_hour_weekday_mean
+2026-09-29,Library,16,109.0,125,150,same_venue_hour_weekday_mean
+2026-09-29,Library,17,113.0,115,150,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,8,20.0,22,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,9,30.0,33,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,10,21.0,27,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,11,39.0,44,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,12,76.0,74,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,13,83.0,85,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,14,53.0,54,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,15,24.0,34,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,16,61.0,59,90,same_venue_hour_weekday_mean
+2026-09-30,Food Canteen,17,46.0,51,90,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,11,15.0,15,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,12,18.0,20,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,13,24.0,18,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,14,24.0,20,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,15,28.0,24,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,16,26.0,21,30,same_venue_hour_weekday_mean
+2026-09-30,Fruit Canteen,17,19.0,17,30,same_venue_hour_weekday_mean
+2026-09-30,Library,8,22.0,39,150,same_venue_hour_weekday_mean
+2026-09-30,Library,9,47.0,60,150,same_venue_hour_weekday_mean
+2026-09-30,Library,10,66.0,83,150,same_venue_hour_weekday_mean
+2026-09-30,Library,11,100.0,103,150,same_venue_hour_weekday_mean
+2026-09-30,Library,12,97.0,94,150,same_venue_hour_weekday_mean
+2026-09-30,Library,13,67.0,77,150,same_venue_hour_weekday_mean
+2026-09-30,Library,14,78.0,101,150,same_venue_hour_weekday_mean
+2026-09-30,Library,15,108.0,117,150,same_venue_hour_weekday_mean
+2026-09-30,Library,16,106.0,128,150,same_venue_hour_weekday_mean
+2026-09-30,Library,17,100.0,118,150,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,8,27.0,24,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,9,35.0,34,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,10,34.0,28,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,11,47.0,45,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,12,74.0,77,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,13,87.0,88,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,14,54.0,57,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,15,37.0,36,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,16,61.0,61,90,same_venue_hour_weekday_mean
+2026-10-01,Food Canteen,17,49.0,53,90,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,10,12.0,11,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,11,14.0,15,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,12,22.0,19,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,13,16.0,18,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,14,24.0,21,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,15,26.0,24,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,16,25.0,21,30,same_venue_hour_weekday_mean
+2026-10-01,Fruit Canteen,17,16.0,17,30,same_venue_hour_weekday_mean
+2026-10-01,Library,8,36.0,40,150,same_venue_hour_weekday_mean
+2026-10-01,Library,9,64.0,62,150,same_venue_hour_weekday_mean
+2026-10-01,Library,10,79.0,86,150,same_venue_hour_weekday_mean
+2026-10-01,Library,11,98.0,105,150,same_venue_hour_weekday_mean
+2026-10-01,Library,12,95.0,97,150,same_venue_hour_weekday_mean
+2026-10-01,Library,13,68.0,80,150,same_venue_hour_weekday_mean
+2026-10-01,Library,14,102.0,104,150,same_venue_hour_weekday_mean
+2026-10-01,Library,15,115.0,121,150,same_venue_hour_weekday_mean
+2026-10-01,Library,16,115.0,131,150,same_venue_hour_weekday_mean
+2026-10-01,Library,17,116.0,123,150,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,8,23.0,21,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,9,33.0,30,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,10,30.0,26,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,11,40.0,41,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,12,72.0,70,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,13,80.0,79,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,14,57.0,51,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,15,42.0,33,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,16,52.0,55,90,same_venue_hour_weekday_mean
+2026-10-02,Food Canteen,17,40.0,47,90,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,10,13.0,10,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,11,19.0,14,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,12,22.0,19,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,13,21.0,17,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,14,25.0,19,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,15,27.0,23,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,16,23.0,20,30,same_venue_hour_weekday_mean
+2026-10-02,Fruit Canteen,17,15.0,16,30,same_venue_hour_weekday_mean
+2026-10-02,Library,8,41.0,36,150,same_venue_hour_weekday_mean
+2026-10-02,Library,9,52.0,55,150,same_venue_hour_weekday_mean
+2026-10-02,Library,10,72.0,77,150,same_venue_hour_weekday_mean
+2026-10-02,Library,11,84.0,95,150,same_venue_hour_weekday_mean
+2026-10-02,Library,12,75.0,87,150,same_venue_hour_weekday_mean
+2026-10-02,Library,13,64.0,70,150,same_venue_hour_weekday_mean
+2026-10-02,Library,14,81.0,94,150,same_venue_hour_weekday_mean
+2026-10-02,Library,15,116.0,109,150,same_venue_hour_weekday_mean
+2026-10-02,Library,16,105.0,118,150,same_venue_hour_weekday_mean
+2026-10-02,Library,17,108.0,110,150,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,9,23.0,23,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,10,16.0,19,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,11,24.0,30,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,12,55.0,52,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,13,60.0,60,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,14,36.0,38,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,15,21.0,24,90,same_venue_hour_weekday_mean
+2026-10-03,Food Canteen,16,41.0,42,90,same_venue_hour_weekday_mean
+2026-10-03,Fruit Canteen,10,8.0,8,30,same_venue_hour_weekday_mean
+2026-10-03,Fruit Canteen,11,10.0,12,30,same_venue_hour_weekday_mean
+2026-10-03,Fruit Canteen,12,16.0,15,30,same_venue_hour_weekday_mean
+2026-10-03,Fruit Canteen,13,17.0,14,30,same_venue_hour_weekday_mean
+2026-10-03,Fruit Canteen,14,17.0,16,30,same_venue_hour_weekday_mean
+2026-10-03,Fruit Canteen,15,20.0,18,30,same_venue_hour_weekday_mean
+2026-10-03,Library,8,28.0,29,150,same_venue_hour_weekday_mean
+2026-10-03,Library,9,39.0,43,150,same_venue_hour_weekday_mean
+2026-10-03,Library,10,55.0,61,150,same_venue_hour_weekday_mean
+2026-10-03,Library,11,78.0,75,150,same_venue_hour_weekday_mean
+2026-10-03,Library,12,57.0,69,150,same_venue_hour_weekday_mean
+2026-10-03,Library,13,56.0,56,150,same_venue_hour_weekday_mean
+2026-10-03,Library,14,68.0,72,150,same_venue_hour_weekday_mean
+2026-10-03,Library,15,72.0,87,150,same_venue_hour_weekday_mean
+2026-10-03,Library,16,78.0,95,150,same_venue_hour_weekday_mean
+2026-10-03,Library,17,67.0,88,150,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,9,25.0,15,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,10,16.0,13,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,11,20.0,20,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,12,39.0,34,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,13,43.0,40,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,14,19.0,25,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,15,15.0,16,90,same_venue_hour_weekday_mean
+2026-10-04,Food Canteen,16,27.0,27,90,same_venue_hour_weekday_mean
+2026-10-04,Fruit Canteen,10,6.0,6,30,same_venue_hour_weekday_mean
+2026-10-04,Fruit Canteen,11,9.0,9,30,same_venue_hour_weekday_mean
+2026-10-04,Fruit Canteen,12,12.0,12,30,same_venue_hour_weekday_mean
+2026-10-04,Fruit Canteen,13,14.0,11,30,same_venue_hour_weekday_mean
+2026-10-04,Fruit Canteen,14,10.0,12,30,same_venue_hour_weekday_mean
+2026-10-04,Fruit Canteen,15,14.0,14,30,same_venue_hour_weekday_mean
+2026-10-04,Library,8,14.0,21,150,same_venue_hour_weekday_mean
+2026-10-04,Library,9,25.0,34,150,same_venue_hour_weekday_mean
+2026-10-04,Library,10,32.0,48,150,same_venue_hour_weekday_mean
+2026-10-04,Library,11,61.0,59,150,same_venue_hour_weekday_mean
+2026-10-04,Library,12,52.0,55,150,same_venue_hour_weekday_mean
+2026-10-04,Library,13,40.0,45,150,same_venue_hour_weekday_mean
+2026-10-04,Library,14,54.0,58,150,same_venue_hour_weekday_mean
+2026-10-04,Library,15,63.0,69,150,same_venue_hour_weekday_mean
+2026-10-04,Library,16,62.0,73,150,same_venue_hour_weekday_mean
+2026-10-04,Library,17,59.0,69,150,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,8,27.0,20,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,9,32.0,28,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,10,18.0,24,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,11,34.0,39,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,12,65.0,67,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,13,71.0,76,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,14,49.0,48,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,15,28.0,31,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,16,56.0,54,90,same_venue_hour_weekday_mean
+2026-10-05,Food Canteen,17,43.0,46,90,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,11,13.0,14,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,12,25.0,18,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,13,22.0,16,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,14,23.0,19,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,15,26.0,22,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,16,20.0,19,30,same_venue_hour_weekday_mean
+2026-10-05,Fruit Canteen,17,14.0,15,30,same_venue_hour_weekday_mean
+2026-10-05,Library,8,21.0,34,150,same_venue_hour_weekday_mean
+2026-10-05,Library,9,45.0,51,150,same_venue_hour_weekday_mean
+2026-10-05,Library,10,62.0,70,150,same_venue_hour_weekday_mean
+2026-10-05,Library,11,71.0,88,150,same_venue_hour_weekday_mean
+2026-10-05,Library,12,75.0,80,150,same_venue_hour_weekday_mean
+2026-10-05,Library,13,64.0,66,150,same_venue_hour_weekday_mean
+2026-10-05,Library,14,71.0,85,150,same_venue_hour_weekday_mean
+2026-10-05,Library,15,86.0,101,150,same_venue_hour_weekday_mean
+2026-10-05,Library,16,89.0,111,150,same_venue_hour_weekday_mean
+2026-10-05,Library,17,89.0,103,150,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,8,21.0,22,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,9,32.0,32,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,10,24.0,27,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,11,40.0,43,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,12,65.0,74,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,13,67.0,84,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,14,54.0,54,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,15,29.0,33,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,16,49.0,57,90,same_venue_hour_weekday_mean
+2026-10-06,Food Canteen,17,50.0,51,90,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,11,17.0,14,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,13,19.0,18,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,14,25.0,20,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,15,24.0,23,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,16,20.0,20,30,same_venue_hour_weekday_mean
+2026-10-06,Fruit Canteen,17,18.0,16,30,same_venue_hour_weekday_mean
+2026-10-06,Library,8,44.0,39,150,same_venue_hour_weekday_mean
+2026-10-06,Library,9,55.0,57,150,same_venue_hour_weekday_mean
+2026-10-06,Library,10,84.0,80,150,same_venue_hour_weekday_mean
+2026-10-06,Library,11,98.0,99,150,same_venue_hour_weekday_mean
+2026-10-06,Library,12,83.0,90,150,same_venue_hour_weekday_mean
+2026-10-06,Library,13,75.0,74,150,same_venue_hour_weekday_mean
+2026-10-06,Library,14,98.0,97,150,same_venue_hour_weekday_mean
+2026-10-06,Library,15,103.0,115,150,same_venue_hour_weekday_mean
+2026-10-06,Library,16,111.0,125,150,same_venue_hour_weekday_mean
+2026-10-06,Library,17,105.0,115,150,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,8,15.0,22,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,9,29.0,33,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,10,26.0,27,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,11,41.0,44,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,12,75.0,74,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,13,88.0,85,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,14,59.0,54,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,15,29.0,34,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,16,60.0,59,90,same_venue_hour_weekday_mean
+2026-10-07,Food Canteen,17,55.0,51,90,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,11,16.0,15,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,12,20.0,20,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,13,20.0,18,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,14,21.0,20,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,15,23.0,24,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,16,18.0,21,30,same_venue_hour_weekday_mean
+2026-10-07,Fruit Canteen,17,17.0,17,30,same_venue_hour_weekday_mean
+2026-10-07,Library,8,40.0,39,150,same_venue_hour_weekday_mean
+2026-10-07,Library,9,45.0,60,150,same_venue_hour_weekday_mean
+2026-10-07,Library,10,58.0,83,150,same_venue_hour_weekday_mean
+2026-10-07,Library,11,99.0,103,150,same_venue_hour_weekday_mean
+2026-10-07,Library,12,78.0,94,150,same_venue_hour_weekday_mean
+2026-10-07,Library,13,66.0,77,150,same_venue_hour_weekday_mean
+2026-10-07,Library,14,77.0,101,150,same_venue_hour_weekday_mean
+2026-10-07,Library,15,114.0,117,150,same_venue_hour_weekday_mean
+2026-10-07,Library,16,119.0,128,150,same_venue_hour_weekday_mean
+2026-10-07,Library,17,111.0,118,150,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,8,22.0,24,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,9,31.0,34,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,10,34.0,28,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,11,40.0,45,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,12,71.0,77,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,13,90.0,88,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,14,56.0,57,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,15,35.0,36,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,16,63.0,61,90,same_venue_hour_weekday_mean
+2026-10-08,Food Canteen,17,53.0,53,90,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,10,8.0,11,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,11,13.0,15,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,12,20.0,19,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,13,18.0,18,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,14,23.0,21,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,15,22.0,24,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,16,21.0,21,30,same_venue_hour_weekday_mean
+2026-10-08,Fruit Canteen,17,18.0,17,30,same_venue_hour_weekday_mean
+2026-10-08,Library,8,40.0,40,150,same_venue_hour_weekday_mean
+2026-10-08,Library,9,76.0,62,150,same_venue_hour_weekday_mean
+2026-10-08,Library,10,108.0,86,150,same_venue_hour_weekday_mean
+2026-10-08,Library,11,118.0,105,150,same_venue_hour_weekday_mean
+2026-10-08,Library,12,108.0,97,150,same_venue_hour_weekday_mean
+2026-10-08,Library,13,87.0,80,150,same_venue_hour_weekday_mean
+2026-10-08,Library,14,109.0,104,150,same_venue_hour_weekday_mean
+2026-10-08,Library,15,155.0,121,150,same_venue_hour_weekday_mean
+2026-10-08,Library,16,152.0,131,150,same_venue_hour_weekday_mean
+2026-10-08,Library,17,138.0,123,150,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,8,22.0,21,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,9,38.0,30,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,10,30.0,26,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,11,46.0,41,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,12,66.0,70,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,13,77.0,79,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,14,53.0,51,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,15,36.0,33,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,16,55.0,55,90,same_venue_hour_weekday_mean
+2026-10-09,Food Canteen,17,46.0,47,90,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,10,13.0,10,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,11,18.0,14,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,12,21.0,19,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,13,19.0,17,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,14,24.0,19,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,15,25.0,23,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,16,21.0,20,30,same_venue_hour_weekday_mean
+2026-10-09,Fruit Canteen,17,17.0,16,30,same_venue_hour_weekday_mean
+2026-10-09,Library,8,45.0,36,150,same_venue_hour_weekday_mean
+2026-10-09,Library,9,62.0,55,150,same_venue_hour_weekday_mean
+2026-10-09,Library,10,85.0,77,150,same_venue_hour_weekday_mean
+2026-10-09,Library,11,119.0,95,150,same_venue_hour_weekday_mean
+2026-10-09,Library,12,99.0,87,150,same_venue_hour_weekday_mean
+2026-10-09,Library,13,93.0,70,150,same_venue_hour_weekday_mean
+2026-10-09,Library,14,106.0,94,150,same_venue_hour_weekday_mean
+2026-10-09,Library,15,127.0,109,150,same_venue_hour_weekday_mean
+2026-10-09,Library,16,138.0,118,150,same_venue_hour_weekday_mean
+2026-10-09,Library,17,130.0,110,150,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,9,25.0,23,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,10,21.0,19,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,11,31.0,30,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,12,56.0,52,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,13,64.0,60,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,14,45.0,38,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,15,24.0,24,90,same_venue_hour_weekday_mean
+2026-10-10,Food Canteen,16,37.0,42,90,same_venue_hour_weekday_mean
+2026-10-10,Fruit Canteen,10,8.0,8,30,same_venue_hour_weekday_mean
+2026-10-10,Fruit Canteen,11,11.0,12,30,same_venue_hour_weekday_mean
+2026-10-10,Fruit Canteen,12,18.0,15,30,same_venue_hour_weekday_mean
+2026-10-10,Fruit Canteen,13,9.0,14,30,same_venue_hour_weekday_mean
+2026-10-10,Fruit Canteen,14,20.0,16,30,same_venue_hour_weekday_mean
+2026-10-10,Fruit Canteen,15,22.0,18,30,same_venue_hour_weekday_mean
+2026-10-10,Library,8,38.0,29,150,same_venue_hour_weekday_mean
+2026-10-10,Library,9,39.0,43,150,same_venue_hour_weekday_mean
+2026-10-10,Library,10,73.0,61,150,same_venue_hour_weekday_mean
+2026-10-10,Library,11,79.0,75,150,same_venue_hour_weekday_mean
+2026-10-10,Library,12,76.0,69,150,same_venue_hour_weekday_mean
+2026-10-10,Library,13,62.0,56,150,same_venue_hour_weekday_mean
+2026-10-10,Library,14,81.0,72,150,same_venue_hour_weekday_mean
+2026-10-10,Library,15,95.0,87,150,same_venue_hour_weekday_mean
+2026-10-10,Library,16,103.0,95,150,same_venue_hour_weekday_mean
+2026-10-10,Library,17,94.0,88,150,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,9,8.0,15,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,10,12.0,13,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,11,20.0,20,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,12,36.0,34,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,13,46.0,40,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,14,20.0,25,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,15,12.0,16,90,same_venue_hour_weekday_mean
+2026-10-11,Food Canteen,16,27.0,27,90,same_venue_hour_weekday_mean
+2026-10-11,Fruit Canteen,10,8.0,6,30,same_venue_hour_weekday_mean
+2026-10-11,Fruit Canteen,11,13.0,9,30,same_venue_hour_weekday_mean
+2026-10-11,Fruit Canteen,12,12.0,12,30,same_venue_hour_weekday_mean
+2026-10-11,Fruit Canteen,13,13.0,11,30,same_venue_hour_weekday_mean
+2026-10-11,Fruit Canteen,14,15.0,12,30,same_venue_hour_weekday_mean
+2026-10-11,Fruit Canteen,15,16.0,14,30,same_venue_hour_weekday_mean
+2026-10-11,Library,8,22.0,21,150,same_venue_hour_weekday_mean
+2026-10-11,Library,9,42.0,34,150,same_venue_hour_weekday_mean
+2026-10-11,Library,10,58.0,48,150,same_venue_hour_weekday_mean
+2026-10-11,Library,11,62.0,59,150,same_venue_hour_weekday_mean
+2026-10-11,Library,12,50.0,55,150,same_venue_hour_weekday_mean
+2026-10-11,Library,13,64.0,45,150,same_venue_hour_weekday_mean
+2026-10-11,Library,14,72.0,58,150,same_venue_hour_weekday_mean
+2026-10-11,Library,15,77.0,69,150,same_venue_hour_weekday_mean
+2026-10-11,Library,16,85.0,73,150,same_venue_hour_weekday_mean
+2026-10-11,Library,17,82.0,69,150,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,8,18.0,20,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,9,33.0,28,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,10,26.0,24,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,11,40.0,39,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,12,72.0,67,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,13,77.0,76,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,14,54.0,48,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,15,28.0,31,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,16,62.0,54,90,same_venue_hour_weekday_mean
+2026-10-12,Food Canteen,17,49.0,46,90,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,11,12.0,14,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,12,17.0,18,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,13,14.0,16,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,14,22.0,19,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,15,26.0,22,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,16,16.0,19,30,same_venue_hour_weekday_mean
+2026-10-12,Fruit Canteen,17,15.0,15,30,same_venue_hour_weekday_mean
+2026-10-12,Library,8,36.0,34,150,same_venue_hour_weekday_mean
+2026-10-12,Library,9,52.0,51,150,same_venue_hour_weekday_mean
+2026-10-12,Library,10,75.0,70,150,same_venue_hour_weekday_mean
+2026-10-12,Library,11,103.0,88,150,same_venue_hour_weekday_mean
+2026-10-12,Library,12,93.0,80,150,same_venue_hour_weekday_mean
+2026-10-12,Library,13,73.0,66,150,same_venue_hour_weekday_mean
+2026-10-12,Library,14,104.0,85,150,same_venue_hour_weekday_mean
+2026-10-12,Library,15,115.0,101,150,same_venue_hour_weekday_mean
+2026-10-12,Library,16,121.0,111,150,same_venue_hour_weekday_mean
+2026-10-12,Library,17,116.0,103,150,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,8,27.0,22,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,9,32.0,32,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,10,28.0,27,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,11,44.0,43,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,12,66.0,74,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,13,77.0,84,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,14,53.0,54,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,15,36.0,33,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,16,58.0,57,90,same_venue_hour_weekday_mean
+2026-10-13,Food Canteen,17,47.0,51,90,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,11,17.0,14,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,12,22.0,19,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,13,18.0,18,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,14,21.0,20,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,15,25.0,23,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,16,22.0,20,30,same_venue_hour_weekday_mean
+2026-10-13,Fruit Canteen,17,21.0,16,30,same_venue_hour_weekday_mean
+2026-10-13,Library,8,41.0,39,150,same_venue_hour_weekday_mean
+2026-10-13,Library,9,67.0,57,150,same_venue_hour_weekday_mean
+2026-10-13,Library,10,92.0,80,150,same_venue_hour_weekday_mean
+2026-10-13,Library,11,117.0,99,150,same_venue_hour_weekday_mean
+2026-10-13,Library,12,99.0,90,150,same_venue_hour_weekday_mean
+2026-10-13,Library,13,88.0,74,150,same_venue_hour_weekday_mean
+2026-10-13,Library,14,105.0,97,150,same_venue_hour_weekday_mean
+2026-10-13,Library,15,129.0,115,150,same_venue_hour_weekday_mean
+2026-10-13,Library,16,133.0,125,150,same_venue_hour_weekday_mean
+2026-10-13,Library,17,131.0,115,150,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,8,26.0,22,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,9,32.0,33,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,10,29.0,27,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,11,43.0,44,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,12,75.0,74,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,13,89.0,85,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,14,53.0,54,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,15,35.0,34,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,16,64.0,59,90,same_venue_hour_weekday_mean
+2026-10-14,Food Canteen,17,50.0,51,90,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,11,18.0,15,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,12,22.0,20,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,13,20.0,18,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,14,16.0,20,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,15,23.0,24,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,16,20.0,21,30,same_venue_hour_weekday_mean
+2026-10-14,Fruit Canteen,17,17.0,17,30,same_venue_hour_weekday_mean
+2026-10-14,Library,8,53.0,39,150,same_venue_hour_weekday_mean
+2026-10-14,Library,9,61.0,60,150,same_venue_hour_weekday_mean
+2026-10-14,Library,10,91.0,83,150,same_venue_hour_weekday_mean
+2026-10-14,Library,11,103.0,103,150,same_venue_hour_weekday_mean
+2026-10-14,Library,12,109.0,94,150,same_venue_hour_weekday_mean
+2026-10-14,Library,13,93.0,77,150,same_venue_hour_weekday_mean
+2026-10-14,Library,14,98.0,101,150,same_venue_hour_weekday_mean
+2026-10-14,Library,15,137.0,117,150,same_venue_hour_weekday_mean
+2026-10-14,Library,16,152.0,128,150,same_venue_hour_weekday_mean
+2026-10-14,Library,17,141.0,118,150,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,8,24.0,24,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,9,31.0,34,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,10,33.0,28,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,11,44.0,45,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,12,78.0,77,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,13,86.0,88,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,14,62.0,57,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,15,34.0,36,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,16,67.0,61,90,same_venue_hour_weekday_mean
+2026-10-15,Food Canteen,17,58.0,53,90,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,10,11.0,11,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,11,15.0,15,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,12,22.0,19,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,13,19.0,18,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,14,21.0,21,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,15,25.0,24,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,16,19.0,21,30,same_venue_hour_weekday_mean
+2026-10-15,Fruit Canteen,17,18.0,17,30,same_venue_hour_weekday_mean
+2026-10-15,Library,8,43.0,40,150,same_venue_hour_weekday_mean
+2026-10-15,Library,9,92.0,62,150,same_venue_hour_weekday_mean
+2026-10-15,Library,10,105.0,86,150,same_venue_hour_weekday_mean
+2026-10-15,Library,11,126.0,105,150,same_venue_hour_weekday_mean
+2026-10-15,Library,12,127.0,97,150,same_venue_hour_weekday_mean
+2026-10-15,Library,13,105.0,80,150,same_venue_hour_weekday_mean
+2026-10-15,Library,14,134.0,104,150,same_venue_hour_weekday_mean
+2026-10-15,Library,15,147.0,121,150,same_venue_hour_weekday_mean
+2026-10-15,Library,16,165.0,131,150,same_venue_hour_weekday_mean
+2026-10-15,Library,17,147.0,123,150,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,8,17.0,21,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,9,33.0,30,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,10,23.0,26,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,11,36.0,41,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,12,65.0,70,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,13,81.0,79,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,14,50.0,51,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,15,29.0,33,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,16,53.0,55,90,same_venue_hour_weekday_mean
+2026-10-16,Food Canteen,17,56.0,47,90,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,10,14.0,10,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,11,12.0,14,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,12,21.0,19,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,13,18.0,17,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,14,23.0,19,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,15,28.0,23,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,16,23.0,20,30,same_venue_hour_weekday_mean
+2026-10-16,Fruit Canteen,17,17.0,16,30,same_venue_hour_weekday_mean
+2026-10-16,Library,8,45.0,36,150,same_venue_hour_weekday_mean
+2026-10-16,Library,9,73.0,55,150,same_venue_hour_weekday_mean
+2026-10-16,Library,10,90.0,77,150,same_venue_hour_weekday_mean
+2026-10-16,Library,11,111.0,95,150,same_venue_hour_weekday_mean
+2026-10-16,Library,12,98.0,87,150,same_venue_hour_weekday_mean
+2026-10-16,Library,13,83.0,70,150,same_venue_hour_weekday_mean
+2026-10-16,Library,14,125.0,94,150,same_venue_hour_weekday_mean
+2026-10-16,Library,15,133.0,109,150,same_venue_hour_weekday_mean
+2026-10-16,Library,16,140.0,118,150,same_venue_hour_weekday_mean
+2026-10-16,Library,17,126.0,110,150,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,9,21.0,23,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,10,17.0,19,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,11,34.0,30,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,12,52.0,52,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,13,66.0,60,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,14,40.0,38,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,15,29.0,24,90,same_venue_hour_weekday_mean
+2026-10-17,Food Canteen,16,46.0,42,90,same_venue_hour_weekday_mean
+2026-10-17,Fruit Canteen,10,8.0,8,30,same_venue_hour_weekday_mean
+2026-10-17,Fruit Canteen,11,13.0,12,30,same_venue_hour_weekday_mean
+2026-10-17,Fruit Canteen,12,18.0,15,30,same_venue_hour_weekday_mean
+2026-10-17,Fruit Canteen,13,12.0,14,30,same_venue_hour_weekday_mean
+2026-10-17,Fruit Canteen,14,21.0,16,30,same_venue_hour_weekday_mean
+2026-10-17,Fruit Canteen,15,25.0,18,30,same_venue_hour_weekday_mean
+2026-10-17,Library,8,36.0,29,150,same_venue_hour_weekday_mean
+2026-10-17,Library,9,54.0,43,150,same_venue_hour_weekday_mean
+2026-10-17,Library,10,69.0,61,150,same_venue_hour_weekday_mean
+2026-10-17,Library,11,84.0,75,150,same_venue_hour_weekday_mean
+2026-10-17,Library,12,77.0,69,150,same_venue_hour_weekday_mean
+2026-10-17,Library,13,65.0,56,150,same_venue_hour_weekday_mean
+2026-10-17,Library,14,87.0,72,150,same_venue_hour_weekday_mean
+2026-10-17,Library,15,100.0,87,150,same_venue_hour_weekday_mean
+2026-10-17,Library,16,105.0,95,150,same_venue_hour_weekday_mean
+2026-10-17,Library,17,97.0,88,150,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,9,15.0,15,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,10,9.0,13,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,11,11.0,20,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,12,32.0,34,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,13,42.0,40,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,14,28.0,25,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,15,19.0,16,90,same_venue_hour_weekday_mean
+2026-10-18,Food Canteen,16,31.0,27,90,same_venue_hour_weekday_mean
+2026-10-18,Fruit Canteen,10,5.0,6,30,same_venue_hour_weekday_mean
+2026-10-18,Fruit Canteen,11,10.0,9,30,same_venue_hour_weekday_mean
+2026-10-18,Fruit Canteen,12,12.0,12,30,same_venue_hour_weekday_mean
+2026-10-18,Fruit Canteen,13,13.0,11,30,same_venue_hour_weekday_mean
+2026-10-18,Fruit Canteen,14,14.0,12,30,same_venue_hour_weekday_mean
+2026-10-18,Fruit Canteen,15,17.0,14,30,same_venue_hour_weekday_mean
+2026-10-18,Library,8,33.0,21,150,same_venue_hour_weekday_mean
+2026-10-18,Library,9,46.0,34,150,same_venue_hour_weekday_mean
+2026-10-18,Library,10,56.0,48,150,same_venue_hour_weekday_mean
+2026-10-18,Library,11,70.0,59,150,same_venue_hour_weekday_mean
+2026-10-18,Library,12,72.0,55,150,same_venue_hour_weekday_mean
+2026-10-18,Library,13,47.0,45,150,same_venue_hour_weekday_mean
+2026-10-18,Library,14,63.0,58,150,same_venue_hour_weekday_mean
+2026-10-18,Library,15,79.0,69,150,same_venue_hour_weekday_mean
+2026-10-18,Library,16,94.0,73,150,same_venue_hour_weekday_mean
+2026-10-18,Library,17,77.0,69,150,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,8,25.0,20,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,9,34.0,28,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,10,26.0,24,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,11,45.0,39,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,12,76.0,67,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,13,80.0,76,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,14,53.0,48,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,15,26.0,31,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,16,59.0,54,90,same_venue_hour_weekday_mean
+2026-10-19,Food Canteen,17,54.0,46,90,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,11,14.0,14,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,12,18.0,18,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,13,18.0,16,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,14,18.0,19,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,15,22.0,22,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,16,18.0,19,30,same_venue_hour_weekday_mean
+2026-10-19,Fruit Canteen,17,18.0,15,30,same_venue_hour_weekday_mean
+2026-10-19,Library,8,45.0,34,150,same_venue_hour_weekday_mean
+2026-10-19,Library,9,72.0,51,150,same_venue_hour_weekday_mean
+2026-10-19,Library,10,81.0,70,150,same_venue_hour_weekday_mean
+2026-10-19,Library,11,103.0,88,150,same_venue_hour_weekday_mean
+2026-10-19,Library,12,85.0,80,150,same_venue_hour_weekday_mean
+2026-10-19,Library,13,81.0,66,150,same_venue_hour_weekday_mean
+2026-10-19,Library,14,105.0,85,150,same_venue_hour_weekday_mean
+2026-10-19,Library,15,111.0,101,150,same_venue_hour_weekday_mean
+2026-10-19,Library,16,129.0,111,150,same_venue_hour_weekday_mean
+2026-10-19,Library,17,118.0,103,150,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,8,26.0,22,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,9,41.0,32,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,10,37.0,27,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,11,43.0,43,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,12,80.0,74,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,13,88.0,84,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,14,64.0,54,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,15,32.0,33,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,16,58.0,57,90,same_venue_hour_weekday_mean
+2026-10-20,Food Canteen,17,52.0,51,90,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,11,12.0,14,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,12,16.0,19,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,13,17.0,18,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,14,20.0,20,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,15,19.0,23,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,16,18.0,20,30,same_venue_hour_weekday_mean
+2026-10-20,Fruit Canteen,17,16.0,16,30,same_venue_hour_weekday_mean
+2026-10-20,Library,8,42.0,39,150,same_venue_hour_weekday_mean
+2026-10-20,Library,9,68.0,57,150,same_venue_hour_weekday_mean
+2026-10-20,Library,10,93.0,80,150,same_venue_hour_weekday_mean
+2026-10-20,Library,11,123.0,99,150,same_venue_hour_weekday_mean
+2026-10-20,Library,12,104.0,90,150,same_venue_hour_weekday_mean
+2026-10-20,Library,13,91.0,74,150,same_venue_hour_weekday_mean
+2026-10-20,Library,14,109.0,97,150,same_venue_hour_weekday_mean
+2026-10-20,Library,15,139.0,115,150,same_venue_hour_weekday_mean
+2026-10-20,Library,16,153.0,125,150,same_venue_hour_weekday_mean
+2026-10-20,Library,17,142.0,115,150,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,8,20.0,22,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,9,38.0,33,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,10,24.0,27,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,11,46.0,44,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,12,75.0,74,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,13,88.0,85,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,14,61.0,54,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,15,35.0,34,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,16,50.0,59,90,same_venue_hour_weekday_mean
+2026-10-21,Food Canteen,17,47.0,51,90,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,10,9.0,10,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,11,18.0,15,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,12,18.0,20,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,13,19.0,18,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,14,26.0,20,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,15,28.0,24,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,16,23.0,21,30,same_venue_hour_weekday_mean
+2026-10-21,Fruit Canteen,17,18.0,17,30,same_venue_hour_weekday_mean
+2026-10-21,Library,8,42.0,39,150,same_venue_hour_weekday_mean
+2026-10-21,Library,9,76.0,60,150,same_venue_hour_weekday_mean
+2026-10-21,Library,10,109.0,83,150,same_venue_hour_weekday_mean
+2026-10-21,Library,11,114.0,103,150,same_venue_hour_weekday_mean
+2026-10-21,Library,12,98.0,94,150,same_venue_hour_weekday_mean
+2026-10-21,Library,13,86.0,77,150,same_venue_hour_weekday_mean
+2026-10-21,Library,14,116.0,101,150,same_venue_hour_weekday_mean
+2026-10-21,Library,15,134.0,117,150,same_venue_hour_weekday_mean
+2026-10-21,Library,16,151.0,128,150,same_venue_hour_weekday_mean
+2026-10-21,Library,17,151.0,118,150,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,8,29.0,24,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,9,39.0,34,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,10,27.0,28,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,11,50.0,45,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,12,83.0,77,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,13,90.0,88,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,14,58.0,57,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,15,40.0,36,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,16,70.0,61,90,same_venue_hour_weekday_mean
+2026-10-22,Food Canteen,17,48.0,53,90,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,10,14.0,11,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,11,17.0,15,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,12,22.0,19,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,13,22.0,18,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,14,22.0,21,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,15,27.0,24,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,16,21.0,21,30,same_venue_hour_weekday_mean
+2026-10-22,Fruit Canteen,17,16.0,17,30,same_venue_hour_weekday_mean
+2026-10-22,Library,8,39.0,40,150,same_venue_hour_weekday_mean
+2026-10-22,Library,9,50.0,62,150,same_venue_hour_weekday_mean
+2026-10-22,Library,10,61.0,86,150,same_venue_hour_weekday_mean
+2026-10-22,Library,11,88.0,105,150,same_venue_hour_weekday_mean
+2026-10-22,Library,12,85.0,97,150,same_venue_hour_weekday_mean
+2026-10-22,Library,13,65.0,80,150,same_venue_hour_weekday_mean
+2026-10-22,Library,14,87.0,104,150,same_venue_hour_weekday_mean
+2026-10-22,Library,15,102.0,121,150,same_venue_hour_weekday_mean
+2026-10-22,Library,16,106.0,131,150,same_venue_hour_weekday_mean
+2026-10-22,Library,17,103.0,123,150,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,8,25.0,21,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,9,31.0,30,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,10,26.0,26,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,11,48.0,41,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,12,69.0,70,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,13,75.0,79,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,14,55.0,51,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,15,31.0,33,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,16,53.0,55,90,same_venue_hour_weekday_mean
+2026-10-23,Food Canteen,17,53.0,47,90,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,10,8.0,10,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,11,19.0,14,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,12,16.0,19,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,13,18.0,17,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,14,17.0,19,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,15,24.0,23,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,16,19.0,20,30,same_venue_hour_weekday_mean
+2026-10-23,Fruit Canteen,17,18.0,16,30,same_venue_hour_weekday_mean
+2026-10-23,Library,8,38.0,36,150,same_venue_hour_weekday_mean
+2026-10-23,Library,9,58.0,55,150,same_venue_hour_weekday_mean
+2026-10-23,Library,10,79.0,77,150,same_venue_hour_weekday_mean
+2026-10-23,Library,11,91.0,95,150,same_venue_hour_weekday_mean
+2026-10-23,Library,12,87.0,87,150,same_venue_hour_weekday_mean
+2026-10-23,Library,13,73.0,70,150,same_venue_hour_weekday_mean
+2026-10-23,Library,14,94.0,94,150,same_venue_hour_weekday_mean
+2026-10-23,Library,15,106.0,109,150,same_venue_hour_weekday_mean
+2026-10-23,Library,16,125.0,118,150,same_venue_hour_weekday_mean
+2026-10-23,Library,17,114.0,110,150,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,9,25.0,23,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,10,11.0,19,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,11,28.0,30,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,12,54.0,52,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,13,61.0,60,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,14,36.0,38,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,15,24.0,24,90,same_venue_hour_weekday_mean
+2026-10-24,Food Canteen,16,43.0,42,90,same_venue_hour_weekday_mean
+2026-10-24,Fruit Canteen,10,10.0,8,30,same_venue_hour_weekday_mean
+2026-10-24,Fruit Canteen,11,13.0,12,30,same_venue_hour_weekday_mean
+2026-10-24,Fruit Canteen,12,17.0,15,30,same_venue_hour_weekday_mean
+2026-10-24,Fruit Canteen,13,18.0,14,30,same_venue_hour_weekday_mean
+2026-10-24,Fruit Canteen,14,18.0,16,30,same_venue_hour_weekday_mean
+2026-10-24,Fruit Canteen,15,22.0,18,30,same_venue_hour_weekday_mean
+2026-10-24,Library,8,35.0,29,150,same_venue_hour_weekday_mean
+2026-10-24,Library,9,37.0,43,150,same_venue_hour_weekday_mean
+2026-10-24,Library,10,44.0,61,150,same_venue_hour_weekday_mean
+2026-10-24,Library,11,69.0,75,150,same_venue_hour_weekday_mean
+2026-10-24,Library,12,61.0,69,150,same_venue_hour_weekday_mean
+2026-10-24,Library,13,39.0,56,150,same_venue_hour_weekday_mean
+2026-10-24,Library,14,60.0,72,150,same_venue_hour_weekday_mean
+2026-10-24,Library,15,73.0,87,150,same_venue_hour_weekday_mean
+2026-10-24,Library,16,96.0,95,150,same_venue_hour_weekday_mean
+2026-10-24,Library,17,84.0,88,150,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,9,22.0,15,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,10,14.0,13,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,11,18.0,20,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,12,43.0,34,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,13,38.0,40,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,14,34.0,25,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,15,22.0,16,90,same_venue_hour_weekday_mean
+2026-10-25,Food Canteen,16,35.0,27,90,same_venue_hour_weekday_mean
+2026-10-25,Fruit Canteen,10,2.0,6,30,same_venue_hour_weekday_mean
+2026-10-25,Fruit Canteen,11,7.0,9,30,same_venue_hour_weekday_mean
+2026-10-25,Fruit Canteen,12,13.0,12,30,same_venue_hour_weekday_mean
+2026-10-25,Fruit Canteen,13,10.0,11,30,same_venue_hour_weekday_mean
+2026-10-25,Fruit Canteen,14,13.0,12,30,same_venue_hour_weekday_mean
+2026-10-25,Fruit Canteen,15,16.0,14,30,same_venue_hour_weekday_mean
+2026-10-25,Library,8,9.0,21,150,same_venue_hour_weekday_mean
+2026-10-25,Library,9,30.0,34,150,same_venue_hour_weekday_mean
+2026-10-25,Library,10,41.0,48,150,same_venue_hour_weekday_mean
+2026-10-25,Library,11,62.0,59,150,same_venue_hour_weekday_mean
+2026-10-25,Library,12,41.0,55,150,same_venue_hour_weekday_mean
+2026-10-25,Library,13,39.0,45,150,same_venue_hour_weekday_mean
+2026-10-25,Library,14,54.0,58,150,same_venue_hour_weekday_mean
+2026-10-25,Library,15,61.0,69,150,same_venue_hour_weekday_mean
+2026-10-25,Library,16,65.0,73,150,same_venue_hour_weekday_mean
+2026-10-25,Library,17,64.0,69,150,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,8,20.0,20,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,9,27.0,28,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,10,30.0,24,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,11,44.0,39,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,12,62.0,67,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,13,83.0,76,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,14,53.0,48,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,15,29.0,31,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,16,52.0,54,90,same_venue_hour_weekday_mean
+2026-10-26,Food Canteen,17,41.0,46,90,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,10,9.0,10,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,11,16.0,14,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,12,19.0,18,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,13,15.0,16,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,14,20.0,19,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,15,22.0,22,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,16,18.0,19,30,same_venue_hour_weekday_mean
+2026-10-26,Fruit Canteen,17,13.0,15,30,same_venue_hour_weekday_mean
+2026-10-26,Library,8,22.0,34,150,same_venue_hour_weekday_mean
+2026-10-26,Library,9,52.0,51,150,same_venue_hour_weekday_mean
+2026-10-26,Library,10,68.0,70,150,same_venue_hour_weekday_mean
+2026-10-26,Library,11,78.0,88,150,same_venue_hour_weekday_mean
+2026-10-26,Library,12,78.0,80,150,same_venue_hour_weekday_mean
+2026-10-26,Library,13,61.0,66,150,same_venue_hour_weekday_mean
+2026-10-26,Library,14,87.0,85,150,same_venue_hour_weekday_mean
+2026-10-26,Library,15,93.0,101,150,same_venue_hour_weekday_mean
+2026-10-26,Library,16,109.0,111,150,same_venue_hour_weekday_mean
+2026-10-26,Library,17,80.0,103,150,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,8,26.0,22,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,9,29.0,32,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,10,27.0,27,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,11,44.0,43,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,12,72.0,74,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,13,85.0,84,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,14,48.0,54,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,15,31.0,33,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,16,64.0,57,90,same_venue_hour_weekday_mean
+2026-10-27,Food Canteen,17,56.0,51,90,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,10,13.0,10,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,11,12.0,14,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,13,19.0,18,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,14,27.0,20,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,15,24.0,23,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,16,23.0,20,30,same_venue_hour_weekday_mean
+2026-10-27,Fruit Canteen,17,19.0,16,30,same_venue_hour_weekday_mean
+2026-10-27,Library,8,39.0,39,150,same_venue_hour_weekday_mean
+2026-10-27,Library,9,58.0,57,150,same_venue_hour_weekday_mean
+2026-10-27,Library,10,71.0,80,150,same_venue_hour_weekday_mean
+2026-10-27,Library,11,94.0,99,150,same_venue_hour_weekday_mean
+2026-10-27,Library,12,76.0,90,150,same_venue_hour_weekday_mean
+2026-10-27,Library,13,63.0,74,150,same_venue_hour_weekday_mean
+2026-10-27,Library,14,92.0,97,150,same_venue_hour_weekday_mean
+2026-10-27,Library,15,109.0,115,150,same_venue_hour_weekday_mean
+2026-10-27,Library,16,106.0,125,150,same_venue_hour_weekday_mean
+2026-10-27,Library,17,102.0,115,150,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,8,19.0,22,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,9,31.0,33,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,10,30.0,27,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,11,34.0,44,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,12,73.0,74,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,13,87.0,85,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,14,57.0,54,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,15,37.0,34,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,16,62.0,59,90,same_venue_hour_weekday_mean
+2026-10-28,Food Canteen,17,39.0,51,90,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,11,19.0,15,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,12,20.0,20,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,13,17.0,18,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,14,27.0,20,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,15,25.0,24,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,16,22.0,21,30,same_venue_hour_weekday_mean
+2026-10-28,Fruit Canteen,17,20.0,17,30,same_venue_hour_weekday_mean
+2026-10-28,Library,8,36.0,39,150,same_venue_hour_weekday_mean
+2026-10-28,Library,9,47.0,60,150,same_venue_hour_weekday_mean
+2026-10-28,Library,10,59.0,83,150,same_venue_hour_weekday_mean
+2026-10-28,Library,11,103.0,103,150,same_venue_hour_weekday_mean
+2026-10-28,Library,12,83.0,94,150,same_venue_hour_weekday_mean
+2026-10-28,Library,13,59.0,77,150,same_venue_hour_weekday_mean
+2026-10-28,Library,14,96.0,101,150,same_venue_hour_weekday_mean
+2026-10-28,Library,15,112.0,117,150,same_venue_hour_weekday_mean
+2026-10-28,Library,16,125.0,128,150,same_venue_hour_weekday_mean
+2026-10-28,Library,17,118.0,118,150,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,8,27.0,24,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,9,36.0,34,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,10,32.0,28,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,11,47.0,45,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,12,85.0,77,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,13,99.0,88,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,14,54.0,57,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,15,25.0,36,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,16,63.0,61,90,same_venue_hour_weekday_mean
+2026-10-29,Food Canteen,17,54.0,53,90,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,10,9.0,11,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,11,17.0,15,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,12,18.0,19,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,13,20.0,18,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,14,23.0,21,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,15,25.0,24,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,16,22.0,21,30,same_venue_hour_weekday_mean
+2026-10-29,Fruit Canteen,17,20.0,17,30,same_venue_hour_weekday_mean
+2026-10-29,Library,8,46.0,40,150,same_venue_hour_weekday_mean
+2026-10-29,Library,9,60.0,62,150,same_venue_hour_weekday_mean
+2026-10-29,Library,10,75.0,86,150,same_venue_hour_weekday_mean
+2026-10-29,Library,11,105.0,105,150,same_venue_hour_weekday_mean
+2026-10-29,Library,12,98.0,97,150,same_venue_hour_weekday_mean
+2026-10-29,Library,13,63.0,80,150,same_venue_hour_weekday_mean
+2026-10-29,Library,14,108.0,104,150,same_venue_hour_weekday_mean
+2026-10-29,Library,15,99.0,121,150,same_venue_hour_weekday_mean
+2026-10-29,Library,16,134.0,131,150,same_venue_hour_weekday_mean
+2026-10-29,Library,17,113.0,123,150,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,8,24.0,21,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,9,30.0,30,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,10,31.0,26,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,11,48.0,41,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,12,73.0,70,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,13,80.0,79,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,14,58.0,51,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,15,33.0,33,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,16,53.0,55,90,same_venue_hour_weekday_mean
+2026-10-30,Food Canteen,17,45.0,47,90,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,11,15.0,14,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,12,16.0,19,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,13,17.0,17,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,14,20.0,19,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,15,24.0,23,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,16,20.0,20,30,same_venue_hour_weekday_mean
+2026-10-30,Fruit Canteen,17,17.0,16,30,same_venue_hour_weekday_mean
+2026-10-30,Library,8,31.0,36,150,same_venue_hour_weekday_mean
+2026-10-30,Library,9,55.0,55,150,same_venue_hour_weekday_mean
+2026-10-30,Library,10,76.0,77,150,same_venue_hour_weekday_mean
+2026-10-30,Library,11,94.0,95,150,same_venue_hour_weekday_mean
+2026-10-30,Library,12,70.0,87,150,same_venue_hour_weekday_mean
+2026-10-30,Library,13,65.0,70,150,same_venue_hour_weekday_mean
+2026-10-30,Library,14,79.0,94,150,same_venue_hour_weekday_mean
+2026-10-30,Library,15,105.0,109,150,same_venue_hour_weekday_mean
+2026-10-30,Library,16,116.0,118,150,same_venue_hour_weekday_mean
+2026-10-30,Library,17,101.0,110,150,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,9,23.0,23,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,10,20.0,19,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,11,33.0,30,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,12,53.0,52,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,13,58.0,60,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,14,36.0,38,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,15,32.0,24,90,same_venue_hour_weekday_mean
+2026-10-31,Food Canteen,16,39.0,42,90,same_venue_hour_weekday_mean
+2026-10-31,Fruit Canteen,10,4.0,8,30,same_venue_hour_weekday_mean
+2026-10-31,Fruit Canteen,11,10.0,12,30,same_venue_hour_weekday_mean
+2026-10-31,Fruit Canteen,12,17.0,15,30,same_venue_hour_weekday_mean
+2026-10-31,Fruit Canteen,13,13.0,14,30,same_venue_hour_weekday_mean
+2026-10-31,Fruit Canteen,14,18.0,16,30,same_venue_hour_weekday_mean
+2026-10-31,Fruit Canteen,15,18.0,18,30,same_venue_hour_weekday_mean
+2026-10-31,Library,8,19.0,29,150,same_venue_hour_weekday_mean
+2026-10-31,Library,9,37.0,43,150,same_venue_hour_weekday_mean
+2026-10-31,Library,10,56.0,61,150,same_venue_hour_weekday_mean
+2026-10-31,Library,11,66.0,75,150,same_venue_hour_weekday_mean
+2026-10-31,Library,12,54.0,69,150,same_venue_hour_weekday_mean
+2026-10-31,Library,13,47.0,56,150,same_venue_hour_weekday_mean
+2026-10-31,Library,14,74.0,72,150,same_venue_hour_weekday_mean
+2026-10-31,Library,15,78.0,87,150,same_venue_hour_weekday_mean
+2026-10-31,Library,16,80.0,95,150,same_venue_hour_weekday_mean
+2026-10-31,Library,17,68.0,88,150,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,9,17.0,15,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,10,11.0,13,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,11,12.0,20,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,12,33.0,34,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,13,35.0,40,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,14,27.0,25,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,15,19.0,16,90,same_venue_hour_weekday_mean
+2026-11-01,Food Canteen,16,18.0,27,90,same_venue_hour_weekday_mean
+2026-11-01,Fruit Canteen,10,7.0,6,30,same_venue_hour_weekday_mean
+2026-11-01,Fruit Canteen,11,6.0,9,30,same_venue_hour_weekday_mean
+2026-11-01,Fruit Canteen,12,13.0,12,30,same_venue_hour_weekday_mean
+2026-11-01,Fruit Canteen,13,13.0,11,30,same_venue_hour_weekday_mean
+2026-11-01,Fruit Canteen,14,12.0,12,30,same_venue_hour_weekday_mean
+2026-11-01,Fruit Canteen,15,13.0,14,30,same_venue_hour_weekday_mean
+2026-11-01,Library,8,17.0,21,150,same_venue_hour_weekday_mean
+2026-11-01,Library,9,28.0,34,150,same_venue_hour_weekday_mean
+2026-11-01,Library,10,47.0,48,150,same_venue_hour_weekday_mean
+2026-11-01,Library,11,60.0,59,150,same_venue_hour_weekday_mean
+2026-11-01,Library,12,51.0,55,150,same_venue_hour_weekday_mean
+2026-11-01,Library,13,45.0,45,150,same_venue_hour_weekday_mean
+2026-11-01,Library,14,60.0,58,150,same_venue_hour_weekday_mean
+2026-11-01,Library,15,56.0,69,150,same_venue_hour_weekday_mean
+2026-11-01,Library,16,69.0,73,150,same_venue_hour_weekday_mean
+2026-11-01,Library,17,63.0,69,150,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,8,26.0,20,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,9,29.0,28,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,10,23.0,24,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,11,32.0,39,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,12,70.0,67,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,13,78.0,76,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,14,54.0,48,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,15,32.0,31,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,16,56.0,54,90,same_venue_hour_weekday_mean
+2026-11-02,Food Canteen,17,52.0,46,90,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,11,18.0,14,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,12,21.0,18,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,13,17.0,16,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,14,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,15,25.0,22,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,16,20.0,19,30,same_venue_hour_weekday_mean
+2026-11-02,Fruit Canteen,17,14.0,15,30,same_venue_hour_weekday_mean
+2026-11-02,Library,8,33.0,34,150,same_venue_hour_weekday_mean
+2026-11-02,Library,9,56.0,51,150,same_venue_hour_weekday_mean
+2026-11-02,Library,10,71.0,70,150,same_venue_hour_weekday_mean
+2026-11-02,Library,11,71.0,88,150,same_venue_hour_weekday_mean
+2026-11-02,Library,12,59.0,80,150,same_venue_hour_weekday_mean
+2026-11-02,Library,13,60.0,66,150,same_venue_hour_weekday_mean
+2026-11-02,Library,14,70.0,85,150,same_venue_hour_weekday_mean
+2026-11-02,Library,15,86.0,101,150,same_venue_hour_weekday_mean
+2026-11-02,Library,16,93.0,111,150,same_venue_hour_weekday_mean
+2026-11-02,Library,17,85.0,103,150,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,8,15.0,22,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,9,32.0,32,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,10,30.0,27,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,11,40.0,43,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,12,76.0,74,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,13,88.0,84,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,14,59.0,54,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,15,42.0,33,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,16,58.0,57,90,same_venue_hour_weekday_mean
+2026-11-03,Food Canteen,17,52.0,51,90,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,10,12.0,10,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,11,16.0,14,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,12,23.0,19,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,13,14.0,18,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,14,22.0,20,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,15,25.0,23,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,16,21.0,20,30,same_venue_hour_weekday_mean
+2026-11-03,Fruit Canteen,17,13.0,16,30,same_venue_hour_weekday_mean
+2026-11-03,Library,8,45.0,39,150,same_venue_hour_weekday_mean
+2026-11-03,Library,9,63.0,57,150,same_venue_hour_weekday_mean
+2026-11-03,Library,10,87.0,80,150,same_venue_hour_weekday_mean
+2026-11-03,Library,11,108.0,99,150,same_venue_hour_weekday_mean
+2026-11-03,Library,12,99.0,90,150,same_venue_hour_weekday_mean
+2026-11-03,Library,13,73.0,74,150,same_venue_hour_weekday_mean
+2026-11-03,Library,14,92.0,97,150,same_venue_hour_weekday_mean
+2026-11-03,Library,15,97.0,115,150,same_venue_hour_weekday_mean
+2026-11-03,Library,16,119.0,125,150,same_venue_hour_weekday_mean
+2026-11-03,Library,17,114.0,115,150,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,8,28.0,22,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,9,29.0,33,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,10,24.0,27,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,11,55.0,44,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,12,84.0,74,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,13,87.0,85,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,14,52.0,54,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,15,38.0,34,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,16,59.0,59,90,same_venue_hour_weekday_mean
+2026-11-04,Food Canteen,17,53.0,51,90,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,11,18.0,15,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,12,24.0,20,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,13,18.0,18,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,14,19.0,20,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,15,25.0,24,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,16,25.0,21,30,same_venue_hour_weekday_mean
+2026-11-04,Fruit Canteen,17,17.0,17,30,same_venue_hour_weekday_mean
+2026-11-04,Library,8,31.0,39,150,same_venue_hour_weekday_mean
+2026-11-04,Library,9,66.0,60,150,same_venue_hour_weekday_mean
+2026-11-04,Library,10,79.0,83,150,same_venue_hour_weekday_mean
+2026-11-04,Library,11,88.0,103,150,same_venue_hour_weekday_mean
+2026-11-04,Library,12,72.0,94,150,same_venue_hour_weekday_mean
+2026-11-04,Library,13,74.0,77,150,same_venue_hour_weekday_mean
+2026-11-04,Library,14,97.0,101,150,same_venue_hour_weekday_mean
+2026-11-04,Library,15,106.0,117,150,same_venue_hour_weekday_mean
+2026-11-04,Library,16,122.0,128,150,same_venue_hour_weekday_mean
+2026-11-04,Library,17,107.0,118,150,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,8,25.0,24,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,9,35.0,34,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,10,36.0,28,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,11,48.0,45,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,12,80.0,77,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,13,89.0,88,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,14,52.0,57,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,15,39.0,36,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,16,65.0,61,90,same_venue_hour_weekday_mean
+2026-11-05,Food Canteen,17,51.0,53,90,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,10,11.0,11,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,11,14.0,15,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,13,20.0,18,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,14,21.0,21,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,15,24.0,24,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,16,20.0,21,30,same_venue_hour_weekday_mean
+2026-11-05,Fruit Canteen,17,18.0,17,30,same_venue_hour_weekday_mean
+2026-11-05,Library,8,33.0,40,150,same_venue_hour_weekday_mean
+2026-11-05,Library,9,59.0,62,150,same_venue_hour_weekday_mean
+2026-11-05,Library,10,75.0,86,150,same_venue_hour_weekday_mean
+2026-11-05,Library,11,101.0,105,150,same_venue_hour_weekday_mean
+2026-11-05,Library,12,93.0,97,150,same_venue_hour_weekday_mean
+2026-11-05,Library,13,80.0,80,150,same_venue_hour_weekday_mean
+2026-11-05,Library,14,112.0,104,150,same_venue_hour_weekday_mean
+2026-11-05,Library,15,114.0,121,150,same_venue_hour_weekday_mean
+2026-11-05,Library,16,114.0,131,150,same_venue_hour_weekday_mean
+2026-11-05,Library,17,117.0,123,150,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,8,22.0,21,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,9,31.0,30,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,10,23.0,26,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,11,43.0,41,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,12,64.0,70,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,13,70.0,79,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,14,46.0,51,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,15,25.0,33,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,16,54.0,55,90,same_venue_hour_weekday_mean
+2026-11-06,Food Canteen,17,43.0,47,90,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,10,13.0,10,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,11,14.0,14,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,13,20.0,17,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,14,23.0,19,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,15,21.0,23,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,16,22.0,20,30,same_venue_hour_weekday_mean
+2026-11-06,Fruit Canteen,17,13.0,16,30,same_venue_hour_weekday_mean
+2026-11-06,Library,8,37.0,36,150,same_venue_hour_weekday_mean
+2026-11-06,Library,9,52.0,55,150,same_venue_hour_weekday_mean
+2026-11-06,Library,10,77.0,77,150,same_venue_hour_weekday_mean
+2026-11-06,Library,11,101.0,95,150,same_venue_hour_weekday_mean
+2026-11-06,Library,12,88.0,87,150,same_venue_hour_weekday_mean
+2026-11-06,Library,13,71.0,70,150,same_venue_hour_weekday_mean
+2026-11-06,Library,14,95.0,94,150,same_venue_hour_weekday_mean
+2026-11-06,Library,15,105.0,109,150,same_venue_hour_weekday_mean
+2026-11-06,Library,16,117.0,118,150,same_venue_hour_weekday_mean
+2026-11-06,Library,17,104.0,110,150,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,9,20.0,23,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,10,17.0,19,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,11,29.0,30,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,12,49.0,52,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,13,58.0,60,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,14,42.0,38,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,15,24.0,24,90,same_venue_hour_weekday_mean
+2026-11-07,Food Canteen,16,35.0,42,90,same_venue_hour_weekday_mean
+2026-11-07,Fruit Canteen,10,9.0,8,30,same_venue_hour_weekday_mean
+2026-11-07,Fruit Canteen,11,10.0,12,30,same_venue_hour_weekday_mean
+2026-11-07,Fruit Canteen,12,16.0,15,30,same_venue_hour_weekday_mean
+2026-11-07,Fruit Canteen,13,14.0,14,30,same_venue_hour_weekday_mean
+2026-11-07,Fruit Canteen,14,19.0,16,30,same_venue_hour_weekday_mean
+2026-11-07,Fruit Canteen,15,19.0,18,30,same_venue_hour_weekday_mean
+2026-11-07,Library,8,33.0,29,150,same_venue_hour_weekday_mean
+2026-11-07,Library,9,59.0,43,150,same_venue_hour_weekday_mean
+2026-11-07,Library,10,53.0,61,150,same_venue_hour_weekday_mean
+2026-11-07,Library,11,58.0,75,150,same_venue_hour_weekday_mean
+2026-11-07,Library,12,58.0,69,150,same_venue_hour_weekday_mean
+2026-11-07,Library,13,51.0,56,150,same_venue_hour_weekday_mean
+2026-11-07,Library,14,61.0,72,150,same_venue_hour_weekday_mean
+2026-11-07,Library,15,71.0,87,150,same_venue_hour_weekday_mean
+2026-11-07,Library,16,81.0,95,150,same_venue_hour_weekday_mean
+2026-11-07,Library,17,81.0,88,150,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,9,13.0,15,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,10,9.0,13,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,11,12.0,20,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,12,40.0,34,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,13,39.0,40,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,14,29.0,25,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,15,21.0,16,90,same_venue_hour_weekday_mean
+2026-11-08,Food Canteen,16,23.0,27,90,same_venue_hour_weekday_mean
+2026-11-08,Fruit Canteen,10,10.0,6,30,same_venue_hour_weekday_mean
+2026-11-08,Fruit Canteen,11,9.0,9,30,same_venue_hour_weekday_mean
+2026-11-08,Fruit Canteen,12,10.0,12,30,same_venue_hour_weekday_mean
+2026-11-08,Fruit Canteen,13,9.0,11,30,same_venue_hour_weekday_mean
+2026-11-08,Fruit Canteen,14,12.0,12,30,same_venue_hour_weekday_mean
+2026-11-08,Fruit Canteen,15,17.0,14,30,same_venue_hour_weekday_mean
+2026-11-08,Library,8,20.0,21,150,same_venue_hour_weekday_mean
+2026-11-08,Library,9,22.0,34,150,same_venue_hour_weekday_mean
+2026-11-08,Library,10,54.0,48,150,same_venue_hour_weekday_mean
+2026-11-08,Library,11,59.0,59,150,same_venue_hour_weekday_mean
+2026-11-08,Library,12,45.0,55,150,same_venue_hour_weekday_mean
+2026-11-08,Library,13,42.0,45,150,same_venue_hour_weekday_mean
+2026-11-08,Library,14,60.0,58,150,same_venue_hour_weekday_mean
+2026-11-08,Library,15,63.0,69,150,same_venue_hour_weekday_mean
+2026-11-08,Library,16,79.0,73,150,same_venue_hour_weekday_mean
+2026-11-08,Library,17,83.0,69,150,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,8,31.0,20,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,9,35.0,28,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,10,28.0,24,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,11,38.0,39,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,12,71.0,67,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,13,77.0,76,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,14,55.0,48,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,15,36.0,31,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,16,55.0,54,90,same_venue_hour_weekday_mean
+2026-11-09,Food Canteen,17,55.0,46,90,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,10,11.0,10,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,11,16.0,14,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,12,19.0,18,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,13,18.0,16,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,14,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,15,23.0,22,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,16,21.0,19,30,same_venue_hour_weekday_mean
+2026-11-09,Fruit Canteen,17,14.0,15,30,same_venue_hour_weekday_mean
+2026-11-09,Library,8,33.0,34,150,same_venue_hour_weekday_mean
+2026-11-09,Library,9,59.0,51,150,same_venue_hour_weekday_mean
+2026-11-09,Library,10,77.0,70,150,same_venue_hour_weekday_mean
+2026-11-09,Library,11,86.0,88,150,same_venue_hour_weekday_mean
+2026-11-09,Library,12,96.0,80,150,same_venue_hour_weekday_mean
+2026-11-09,Library,13,61.0,66,150,same_venue_hour_weekday_mean
+2026-11-09,Library,14,89.0,85,150,same_venue_hour_weekday_mean
+2026-11-09,Library,15,93.0,101,150,same_venue_hour_weekday_mean
+2026-11-09,Library,16,111.0,111,150,same_venue_hour_weekday_mean
+2026-11-09,Library,17,96.0,103,150,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,8,19.0,22,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,9,40.0,32,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,10,28.0,27,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,11,46.0,43,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,12,75.0,74,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,13,84.0,84,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,14,58.0,54,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,15,41.0,33,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,16,51.0,57,90,same_venue_hour_weekday_mean
+2026-11-10,Food Canteen,17,50.0,51,90,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,11,17.0,14,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,12,20.0,19,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,13,22.0,18,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,14,23.0,20,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,15,27.0,23,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,16,18.0,20,30,same_venue_hour_weekday_mean
+2026-11-10,Fruit Canteen,17,16.0,16,30,same_venue_hour_weekday_mean
+2026-11-10,Library,8,43.0,39,150,same_venue_hour_weekday_mean
+2026-11-10,Library,9,55.0,57,150,same_venue_hour_weekday_mean
+2026-11-10,Library,10,58.0,80,150,same_venue_hour_weekday_mean
+2026-11-10,Library,11,92.0,99,150,same_venue_hour_weekday_mean
+2026-11-10,Library,12,77.0,90,150,same_venue_hour_weekday_mean
+2026-11-10,Library,13,66.0,74,150,same_venue_hour_weekday_mean
+2026-11-10,Library,14,102.0,97,150,same_venue_hour_weekday_mean
+2026-11-10,Library,15,92.0,115,150,same_venue_hour_weekday_mean
+2026-11-10,Library,16,113.0,125,150,same_venue_hour_weekday_mean
+2026-11-10,Library,17,115.0,115,150,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,8,19.0,22,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,9,33.0,33,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,10,24.0,27,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,11,49.0,44,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,12,75.0,74,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,13,81.0,85,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,14,58.0,54,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,15,32.0,34,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,16,56.0,59,90,same_venue_hour_weekday_mean
+2026-11-11,Food Canteen,17,54.0,51,90,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,10,11.0,10,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,11,12.0,15,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,12,17.0,20,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,13,21.0,18,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,14,18.0,20,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,15,24.0,24,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,16,20.0,21,30,same_venue_hour_weekday_mean
+2026-11-11,Fruit Canteen,17,16.0,17,30,same_venue_hour_weekday_mean
+2026-11-11,Library,8,44.0,39,150,same_venue_hour_weekday_mean
+2026-11-11,Library,9,47.0,60,150,same_venue_hour_weekday_mean
+2026-11-11,Library,10,68.0,83,150,same_venue_hour_weekday_mean
+2026-11-11,Library,11,83.0,103,150,same_venue_hour_weekday_mean
+2026-11-11,Library,12,103.0,94,150,same_venue_hour_weekday_mean
+2026-11-11,Library,13,68.0,77,150,same_venue_hour_weekday_mean
+2026-11-11,Library,14,93.0,101,150,same_venue_hour_weekday_mean
+2026-11-11,Library,15,97.0,117,150,same_venue_hour_weekday_mean
+2026-11-11,Library,16,121.0,128,150,same_venue_hour_weekday_mean
+2026-11-11,Library,17,94.0,118,150,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,8,30.0,24,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,9,37.0,34,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,10,38.0,28,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,11,43.0,45,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,12,85.0,77,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,13,91.0,88,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,14,65.0,57,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,15,41.0,36,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,16,73.0,61,90,same_venue_hour_weekday_mean
+2026-11-12,Food Canteen,17,58.0,53,90,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,10,10.0,11,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,11,15.0,15,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,13,22.0,18,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,14,24.0,21,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,15,21.0,24,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,16,21.0,21,30,same_venue_hour_weekday_mean
+2026-11-12,Fruit Canteen,17,18.0,17,30,same_venue_hour_weekday_mean
+2026-11-12,Library,8,35.0,40,150,same_venue_hour_weekday_mean
+2026-11-12,Library,9,67.0,62,150,same_venue_hour_weekday_mean
+2026-11-12,Library,10,85.0,86,150,same_venue_hour_weekday_mean
+2026-11-12,Library,11,93.0,105,150,same_venue_hour_weekday_mean
+2026-11-12,Library,12,82.0,97,150,same_venue_hour_weekday_mean
+2026-11-12,Library,13,69.0,80,150,same_venue_hour_weekday_mean
+2026-11-12,Library,14,102.0,104,150,same_venue_hour_weekday_mean
+2026-11-12,Library,15,120.0,121,150,same_venue_hour_weekday_mean
+2026-11-12,Library,16,126.0,131,150,same_venue_hour_weekday_mean
+2026-11-12,Library,17,102.0,123,150,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,8,26.0,21,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,9,30.0,30,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,10,23.0,26,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,11,47.0,41,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,12,83.0,70,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,13,88.0,79,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,14,50.0,51,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,15,44.0,33,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,16,63.0,55,90,same_venue_hour_weekday_mean
+2026-11-13,Food Canteen,17,53.0,47,90,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,10,10.0,10,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,11,15.0,14,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,12,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,13,16.0,17,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,14,19.0,19,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,15,21.0,23,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,16,23.0,20,30,same_venue_hour_weekday_mean
+2026-11-13,Fruit Canteen,17,18.0,16,30,same_venue_hour_weekday_mean
+2026-11-13,Library,8,36.0,36,150,same_venue_hour_weekday_mean
+2026-11-13,Library,9,60.0,55,150,same_venue_hour_weekday_mean
+2026-11-13,Library,10,76.0,77,150,same_venue_hour_weekday_mean
+2026-11-13,Library,11,95.0,95,150,same_venue_hour_weekday_mean
+2026-11-13,Library,12,74.0,87,150,same_venue_hour_weekday_mean
+2026-11-13,Library,13,65.0,70,150,same_venue_hour_weekday_mean
+2026-11-13,Library,14,79.0,94,150,same_venue_hour_weekday_mean
+2026-11-13,Library,15,100.0,109,150,same_venue_hour_weekday_mean
+2026-11-13,Library,16,110.0,118,150,same_venue_hour_weekday_mean
+2026-11-13,Library,17,106.0,110,150,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,9,16.0,23,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,10,20.0,19,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,11,28.0,30,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,12,56.0,52,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,13,60.0,60,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,14,29.0,38,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,15,20.0,24,90,same_venue_hour_weekday_mean
+2026-11-14,Food Canteen,16,38.0,42,90,same_venue_hour_weekday_mean
+2026-11-14,Fruit Canteen,10,6.0,8,30,same_venue_hour_weekday_mean
+2026-11-14,Fruit Canteen,11,12.0,12,30,same_venue_hour_weekday_mean
+2026-11-14,Fruit Canteen,12,13.0,15,30,same_venue_hour_weekday_mean
+2026-11-14,Fruit Canteen,13,15.0,14,30,same_venue_hour_weekday_mean
+2026-11-14,Fruit Canteen,14,17.0,16,30,same_venue_hour_weekday_mean
+2026-11-14,Fruit Canteen,15,22.0,18,30,same_venue_hour_weekday_mean
+2026-11-14,Library,8,18.0,29,150,same_venue_hour_weekday_mean
+2026-11-14,Library,9,41.0,43,150,same_venue_hour_weekday_mean
+2026-11-14,Library,10,52.0,61,150,same_venue_hour_weekday_mean
+2026-11-14,Library,11,64.0,75,150,same_venue_hour_weekday_mean
+2026-11-14,Library,12,54.0,69,150,same_venue_hour_weekday_mean
+2026-11-14,Library,13,44.0,56,150,same_venue_hour_weekday_mean
+2026-11-14,Library,14,67.0,72,150,same_venue_hour_weekday_mean
+2026-11-14,Library,15,76.0,87,150,same_venue_hour_weekday_mean
+2026-11-14,Library,16,102.0,95,150,same_venue_hour_weekday_mean
+2026-11-14,Library,17,83.0,88,150,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,9,17.0,15,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,10,9.0,13,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,11,14.0,20,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,12,36.0,34,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,13,39.0,40,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,14,25.0,25,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,15,18.0,16,90,same_venue_hour_weekday_mean
+2026-11-15,Food Canteen,16,30.0,27,90,same_venue_hour_weekday_mean
+2026-11-15,Fruit Canteen,10,4.0,6,30,same_venue_hour_weekday_mean
+2026-11-15,Fruit Canteen,11,8.0,9,30,same_venue_hour_weekday_mean
+2026-11-15,Fruit Canteen,12,13.0,12,30,same_venue_hour_weekday_mean
+2026-11-15,Fruit Canteen,13,11.0,11,30,same_venue_hour_weekday_mean
+2026-11-15,Fruit Canteen,14,12.0,12,30,same_venue_hour_weekday_mean
+2026-11-15,Fruit Canteen,15,13.0,14,30,same_venue_hour_weekday_mean
+2026-11-15,Library,8,16.0,21,150,same_venue_hour_weekday_mean
+2026-11-15,Library,9,42.0,34,150,same_venue_hour_weekday_mean
+2026-11-15,Library,10,44.0,48,150,same_venue_hour_weekday_mean
+2026-11-15,Library,11,61.0,59,150,same_venue_hour_weekday_mean
+2026-11-15,Library,12,47.0,55,150,same_venue_hour_weekday_mean
+2026-11-15,Library,13,42.0,45,150,same_venue_hour_weekday_mean
+2026-11-15,Library,14,49.0,58,150,same_venue_hour_weekday_mean
+2026-11-15,Library,15,66.0,69,150,same_venue_hour_weekday_mean
+2026-11-15,Library,16,75.0,73,150,same_venue_hour_weekday_mean
+2026-11-15,Library,17,61.0,69,150,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,8,21.0,20,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,9,31.0,28,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,10,26.0,24,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,11,37.0,39,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,12,71.0,67,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,13,86.0,76,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,14,49.0,48,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,15,29.0,31,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,16,51.0,54,90,same_venue_hour_weekday_mean
+2026-11-16,Food Canteen,17,47.0,46,90,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,10,6.0,10,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,11,11.0,14,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,12,20.0,18,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,13,19.0,16,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,14,22.0,19,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,15,22.0,22,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,16,17.0,19,30,same_venue_hour_weekday_mean
+2026-11-16,Fruit Canteen,17,15.0,15,30,same_venue_hour_weekday_mean
+2026-11-16,Library,8,31.0,34,150,same_venue_hour_weekday_mean
+2026-11-16,Library,9,54.0,51,150,same_venue_hour_weekday_mean
+2026-11-16,Library,10,74.0,70,150,same_venue_hour_weekday_mean
+2026-11-16,Library,11,81.0,88,150,same_venue_hour_weekday_mean
+2026-11-16,Library,12,84.0,80,150,same_venue_hour_weekday_mean
+2026-11-16,Library,13,64.0,66,150,same_venue_hour_weekday_mean
+2026-11-16,Library,14,84.0,85,150,same_venue_hour_weekday_mean
+2026-11-16,Library,15,82.0,101,150,same_venue_hour_weekday_mean
+2026-11-16,Library,16,99.0,111,150,same_venue_hour_weekday_mean
+2026-11-16,Library,17,91.0,103,150,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,8,22.0,22,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,9,34.0,32,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,10,32.0,27,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,11,43.0,43,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,12,76.0,74,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,13,80.0,84,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,14,51.0,54,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,15,39.0,33,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,16,51.0,57,90,same_venue_hour_weekday_mean
+2026-11-17,Food Canteen,17,47.0,51,90,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,10,11.0,10,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,11,15.0,14,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,12,20.0,19,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,13,20.0,18,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,14,24.0,20,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,15,27.0,23,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,16,22.0,20,30,same_venue_hour_weekday_mean
+2026-11-17,Fruit Canteen,17,20.0,16,30,same_venue_hour_weekday_mean
+2026-11-17,Library,8,23.0,39,150,same_venue_hour_weekday_mean
+2026-11-17,Library,9,52.0,57,150,same_venue_hour_weekday_mean
+2026-11-17,Library,10,73.0,80,150,same_venue_hour_weekday_mean
+2026-11-17,Library,11,99.0,99,150,same_venue_hour_weekday_mean
+2026-11-17,Library,12,78.0,90,150,same_venue_hour_weekday_mean
+2026-11-17,Library,13,55.0,74,150,same_venue_hour_weekday_mean
+2026-11-17,Library,14,83.0,97,150,same_venue_hour_weekday_mean
+2026-11-17,Library,15,97.0,115,150,same_venue_hour_weekday_mean
+2026-11-17,Library,16,105.0,125,150,same_venue_hour_weekday_mean
+2026-11-17,Library,17,102.0,115,150,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,8,20.0,22,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,9,30.0,33,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,10,26.0,27,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,11,41.0,44,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,12,77.0,74,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,13,86.0,85,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,14,56.0,54,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,15,37.0,34,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,16,58.0,59,90,same_venue_hour_weekday_mean
+2026-11-18,Food Canteen,17,46.0,51,90,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,10,13.0,10,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,11,20.0,15,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,12,24.0,20,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,13,19.0,18,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,14,18.0,20,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,15,24.0,24,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,16,24.0,21,30,same_venue_hour_weekday_mean
+2026-11-18,Fruit Canteen,17,19.0,17,30,same_venue_hour_weekday_mean
+2026-11-18,Library,8,43.0,39,150,same_venue_hour_weekday_mean
+2026-11-18,Library,9,49.0,60,150,same_venue_hour_weekday_mean
+2026-11-18,Library,10,90.0,83,150,same_venue_hour_weekday_mean
+2026-11-18,Library,11,98.0,103,150,same_venue_hour_weekday_mean
+2026-11-18,Library,12,70.0,94,150,same_venue_hour_weekday_mean
+2026-11-18,Library,13,84.0,77,150,same_venue_hour_weekday_mean
+2026-11-18,Library,14,95.0,101,150,same_venue_hour_weekday_mean
+2026-11-18,Library,15,108.0,117,150,same_venue_hour_weekday_mean
+2026-11-18,Library,16,117.0,128,150,same_venue_hour_weekday_mean
+2026-11-18,Library,17,115.0,118,150,same_venue_hour_weekday_mean
+2026-09-24,Food Canteen,8,28.0,23,90,RandomForest
+2026-09-24,Food Canteen,9,34.0,34,90,RandomForest
+2026-09-24,Food Canteen,10,31.0,28,90,RandomForest
+2026-09-24,Food Canteen,11,44.0,43,90,RandomForest
+2026-09-24,Food Canteen,12,79.0,78,90,RandomForest
+2026-09-24,Food Canteen,13,88.0,93,90,RandomForest
+2026-09-24,Food Canteen,14,56.0,56,90,RandomForest
+2026-09-24,Food Canteen,15,36.0,34,90,RandomForest
+2026-09-24,Food Canteen,16,62.0,59,90,RandomForest
+2026-09-24,Food Canteen,17,52.0,56,90,RandomForest
+2026-09-24,Fruit Canteen,10,14.0,11,30,RandomForest
+2026-09-24,Fruit Canteen,11,14.0,16,30,RandomForest
+2026-09-24,Fruit Canteen,12,20.0,20,30,RandomForest
+2026-09-24,Fruit Canteen,13,15.0,20,30,RandomForest
+2026-09-24,Fruit Canteen,14,23.0,21,30,RandomForest
+2026-09-24,Fruit Canteen,15,24.0,25,30,RandomForest
+2026-09-24,Fruit Canteen,16,20.0,22,30,RandomForest
+2026-09-24,Fruit Canteen,17,16.0,19,30,RandomForest
+2026-09-24,Library,8,52.0,33,150,RandomForest
+2026-09-24,Library,9,63.0,53,150,RandomForest
+2026-09-24,Library,10,90.0,74,150,RandomForest
+2026-09-24,Library,11,88.0,94,150,RandomForest
+2026-09-24,Library,12,80.0,83,150,RandomForest
+2026-09-24,Library,13,76.0,75,150,RandomForest
+2026-09-24,Library,14,97.0,88,150,RandomForest
+2026-09-24,Library,15,119.0,100,150,RandomForest
+2026-09-24,Library,16,110.0,114,150,RandomForest
+2026-09-24,Library,17,117.0,107,150,RandomForest
+2026-09-25,Food Canteen,8,23.0,22,90,RandomForest
+2026-09-25,Food Canteen,9,35.0,31,90,RandomForest
+2026-09-25,Food Canteen,10,26.0,26,90,RandomForest
+2026-09-25,Food Canteen,11,43.0,39,90,RandomForest
+2026-09-25,Food Canteen,12,76.0,71,90,RandomForest
+2026-09-25,Food Canteen,13,78.0,81,90,RandomForest
+2026-09-25,Food Canteen,14,43.0,51,90,RandomForest
+2026-09-25,Food Canteen,15,31.0,33,90,RandomForest
+2026-09-25,Food Canteen,16,57.0,55,90,RandomForest
+2026-09-25,Food Canteen,17,44.0,47,90,RandomForest
+2026-09-25,Fruit Canteen,10,11.0,9,30,RandomForest
+2026-09-25,Fruit Canteen,11,17.0,15,30,RandomForest
+2026-09-25,Fruit Canteen,12,20.0,19,30,RandomForest
+2026-09-25,Fruit Canteen,13,20.0,19,30,RandomForest
+2026-09-25,Fruit Canteen,14,22.0,20,30,RandomForest
+2026-09-25,Fruit Canteen,15,22.0,24,30,RandomForest
+2026-09-25,Fruit Canteen,16,21.0,22,30,RandomForest
+2026-09-25,Fruit Canteen,17,16.0,17,30,RandomForest
+2026-09-25,Library,8,15.0,30,150,RandomForest
+2026-09-25,Library,9,47.0,49,150,RandomForest
+2026-09-25,Library,10,73.0,70,150,RandomForest
+2026-09-25,Library,11,89.0,85,150,RandomForest
+2026-09-25,Library,12,100.0,81,150,RandomForest
+2026-09-25,Library,13,66.0,66,150,RandomForest
+2026-09-25,Library,14,95.0,86,150,RandomForest
+2026-09-25,Library,15,116.0,100,150,RandomForest
+2026-09-25,Library,16,118.0,105,150,RandomForest
+2026-09-25,Library,17,101.0,101,150,RandomForest
+2026-09-26,Food Canteen,9,28.0,23,90,RandomForest
+2026-09-26,Food Canteen,10,20.0,19,90,RandomForest
+2026-09-26,Food Canteen,11,30.0,31,90,RandomForest
+2026-09-26,Food Canteen,12,56.0,49,90,RandomForest
+2026-09-26,Food Canteen,13,64.0,60,90,RandomForest
+2026-09-26,Food Canteen,14,37.0,37,90,RandomForest
+2026-09-26,Food Canteen,15,26.0,23,90,RandomForest
+2026-09-26,Food Canteen,16,41.0,41,90,RandomForest
+2026-09-26,Fruit Canteen,10,8.0,8,30,RandomForest
+2026-09-26,Fruit Canteen,11,8.0,13,30,RandomForest
+2026-09-26,Fruit Canteen,12,15.0,15,30,RandomForest
+2026-09-26,Fruit Canteen,13,10.0,14,30,RandomForest
+2026-09-26,Fruit Canteen,14,14.0,16,30,RandomForest
+2026-09-26,Fruit Canteen,15,16.0,19,30,RandomForest
+2026-09-26,Library,8,20.0,27,150,RandomForest
+2026-09-26,Library,9,45.0,37,150,RandomForest
+2026-09-26,Library,10,61.0,55,150,RandomForest
+2026-09-26,Library,11,70.0,68,150,RandomForest
+2026-09-26,Library,12,52.0,64,150,RandomForest
+2026-09-26,Library,13,49.0,49,150,RandomForest
+2026-09-26,Library,14,56.0,64,150,RandomForest
+2026-09-26,Library,15,75.0,76,150,RandomForest
+2026-09-26,Library,16,88.0,87,150,RandomForest
+2026-09-26,Library,17,84.0,79,150,RandomForest
+2026-09-27,Food Canteen,9,10.0,15,90,RandomForest
+2026-09-27,Food Canteen,10,13.0,11,90,RandomForest
+2026-09-27,Food Canteen,11,17.0,20,90,RandomForest
+2026-09-27,Food Canteen,12,34.0,34,90,RandomForest
+2026-09-27,Food Canteen,13,38.0,40,90,RandomForest
+2026-09-27,Food Canteen,14,18.0,21,90,RandomForest
+2026-09-27,Food Canteen,15,19.0,14,90,RandomForest
+2026-09-27,Food Canteen,16,20.0,30,90,RandomForest
+2026-09-27,Fruit Canteen,10,7.0,8,30,RandomForest
+2026-09-27,Fruit Canteen,11,12.0,9,30,RandomForest
+2026-09-27,Fruit Canteen,12,10.0,13,30,RandomForest
+2026-09-27,Fruit Canteen,13,11.0,13,30,RandomForest
+2026-09-27,Fruit Canteen,14,13.0,13,30,RandomForest
+2026-09-27,Fruit Canteen,15,16.0,15,30,RandomForest
+2026-09-27,Library,8,18.0,18,150,RandomForest
+2026-09-27,Library,9,26.0,28,150,RandomForest
+2026-09-27,Library,10,48.0,43,150,RandomForest
+2026-09-27,Library,11,55.0,52,150,RandomForest
+2026-09-27,Library,12,57.0,49,150,RandomForest
+2026-09-27,Library,13,36.0,44,150,RandomForest
+2026-09-27,Library,14,57.0,53,150,RandomForest
+2026-09-27,Library,15,82.0,59,150,RandomForest
+2026-09-27,Library,16,69.0,61,150,RandomForest
+2026-09-27,Library,17,67.0,57,150,RandomForest
+2026-09-28,Food Canteen,8,23.0,21,90,RandomForest
+2026-09-28,Food Canteen,9,23.0,28,90,RandomForest
+2026-09-28,Food Canteen,10,24.0,26,90,RandomForest
+2026-09-28,Food Canteen,11,47.0,37,90,RandomForest
+2026-09-28,Food Canteen,12,70.0,66,90,RandomForest
+2026-09-28,Food Canteen,13,79.0,78,90,RandomForest
+2026-09-28,Food Canteen,14,50.0,48,90,RandomForest
+2026-09-28,Food Canteen,15,29.0,33,90,RandomForest
+2026-09-28,Food Canteen,16,45.0,53,90,RandomForest
+2026-09-28,Food Canteen,17,47.0,47,90,RandomForest
+2026-09-28,Fruit Canteen,10,8.0,10,30,RandomForest
+2026-09-28,Fruit Canteen,11,13.0,14,30,RandomForest
+2026-09-28,Fruit Canteen,12,16.0,19,30,RandomForest
+2026-09-28,Fruit Canteen,13,20.0,16,30,RandomForest
+2026-09-28,Fruit Canteen,14,21.0,20,30,RandomForest
+2026-09-28,Fruit Canteen,15,22.0,23,30,RandomForest
+2026-09-28,Fruit Canteen,16,16.0,20,30,RandomForest
+2026-09-28,Fruit Canteen,17,18.0,16,30,RandomForest
+2026-09-28,Library,8,29.0,31,150,RandomForest
+2026-09-28,Library,9,56.0,43,150,RandomForest
+2026-09-28,Library,10,77.0,65,150,RandomForest
+2026-09-28,Library,11,96.0,83,150,RandomForest
+2026-09-28,Library,12,80.0,71,150,RandomForest
+2026-09-28,Library,13,64.0,60,150,RandomForest
+2026-09-28,Library,14,79.0,75,150,RandomForest
+2026-09-28,Library,15,87.0,93,150,RandomForest
+2026-09-28,Library,16,103.0,104,150,RandomForest
+2026-09-28,Library,17,98.0,95,150,RandomForest
+2026-09-29,Food Canteen,8,22.0,19,90,RandomForest
+2026-09-29,Food Canteen,9,25.0,32,90,RandomForest
+2026-09-29,Food Canteen,10,21.0,28,90,RandomForest
+2026-09-29,Food Canteen,11,36.0,42,90,RandomForest
+2026-09-29,Food Canteen,12,68.0,76,90,RandomForest
+2026-09-29,Food Canteen,13,81.0,88,90,RandomForest
+2026-09-29,Food Canteen,14,52.0,55,90,RandomForest
+2026-09-29,Food Canteen,15,25.0,34,90,RandomForest
+2026-09-29,Food Canteen,16,55.0,59,90,RandomForest
+2026-09-29,Food Canteen,17,45.0,51,90,RandomForest
+2026-09-29,Fruit Canteen,10,10.0,10,30,RandomForest
+2026-09-29,Fruit Canteen,11,15.0,14,30,RandomForest
+2026-09-29,Fruit Canteen,12,19.0,19,30,RandomForest
+2026-09-29,Fruit Canteen,13,23.0,18,30,RandomForest
+2026-09-29,Fruit Canteen,14,19.0,21,30,RandomForest
+2026-09-29,Fruit Canteen,15,24.0,23,30,RandomForest
+2026-09-29,Fruit Canteen,16,22.0,21,30,RandomForest
+2026-09-29,Fruit Canteen,17,17.0,17,30,RandomForest
+2026-09-29,Library,8,29.0,35,150,RandomForest
+2026-09-29,Library,9,54.0,51,150,RandomForest
+2026-09-29,Library,10,81.0,75,150,RandomForest
+2026-09-29,Library,11,88.0,79,150,RandomForest
+2026-09-29,Library,12,86.0,74,150,RandomForest
+2026-09-29,Library,13,71.0,65,150,RandomForest
+2026-09-29,Library,14,83.0,86,150,RandomForest
+2026-09-29,Library,15,104.0,99,150,RandomForest
+2026-09-29,Library,16,109.0,110,150,RandomForest
+2026-09-29,Library,17,113.0,97,150,RandomForest
+2026-09-30,Food Canteen,8,20.0,21,90,RandomForest
+2026-09-30,Food Canteen,9,30.0,32,90,RandomForest
+2026-09-30,Food Canteen,10,21.0,29,90,RandomForest
+2026-09-30,Food Canteen,11,39.0,43,90,RandomForest
+2026-09-30,Food Canteen,12,76.0,77,90,RandomForest
+2026-09-30,Food Canteen,13,83.0,88,90,RandomForest
+2026-09-30,Food Canteen,14,53.0,55,90,RandomForest
+2026-09-30,Food Canteen,15,24.0,35,90,RandomForest
+2026-09-30,Food Canteen,16,61.0,59,90,RandomForest
+2026-09-30,Food Canteen,17,46.0,51,90,RandomForest
+2026-09-30,Fruit Canteen,10,12.0,12,30,RandomForest
+2026-09-30,Fruit Canteen,11,15.0,15,30,RandomForest
+2026-09-30,Fruit Canteen,12,18.0,21,30,RandomForest
+2026-09-30,Fruit Canteen,13,24.0,19,30,RandomForest
+2026-09-30,Fruit Canteen,14,24.0,21,30,RandomForest
+2026-09-30,Fruit Canteen,15,28.0,24,30,RandomForest
+2026-09-30,Fruit Canteen,16,26.0,24,30,RandomForest
+2026-09-30,Fruit Canteen,17,19.0,18,30,RandomForest
+2026-09-30,Library,8,22.0,33,150,RandomForest
+2026-09-30,Library,9,47.0,52,150,RandomForest
+2026-09-30,Library,10,66.0,75,150,RandomForest
+2026-09-30,Library,11,100.0,93,150,RandomForest
+2026-09-30,Library,12,97.0,81,150,RandomForest
+2026-09-30,Library,13,67.0,68,150,RandomForest
+2026-09-30,Library,14,78.0,86,150,RandomForest
+2026-09-30,Library,15,108.0,101,150,RandomForest
+2026-09-30,Library,16,106.0,112,150,RandomForest
+2026-09-30,Library,17,100.0,103,150,RandomForest
+2026-10-01,Food Canteen,8,27.0,24,90,RandomForest
+2026-10-01,Food Canteen,9,35.0,34,90,RandomForest
+2026-10-01,Food Canteen,10,34.0,29,90,RandomForest
+2026-10-01,Food Canteen,11,47.0,44,90,RandomForest
+2026-10-01,Food Canteen,12,74.0,79,90,RandomForest
+2026-10-01,Food Canteen,13,87.0,93,90,RandomForest
+2026-10-01,Food Canteen,14,54.0,57,90,RandomForest
+2026-10-01,Food Canteen,15,37.0,34,90,RandomForest
+2026-10-01,Food Canteen,16,61.0,59,90,RandomForest
+2026-10-01,Food Canteen,17,49.0,55,90,RandomForest
+2026-10-01,Fruit Canteen,10,12.0,11,30,RandomForest
+2026-10-01,Fruit Canteen,11,14.0,16,30,RandomForest
+2026-10-01,Fruit Canteen,12,22.0,19,30,RandomForest
+2026-10-01,Fruit Canteen,13,16.0,19,30,RandomForest
+2026-10-01,Fruit Canteen,14,24.0,21,30,RandomForest
+2026-10-01,Fruit Canteen,15,26.0,24,30,RandomForest
+2026-10-01,Fruit Canteen,16,25.0,22,30,RandomForest
+2026-10-01,Fruit Canteen,17,16.0,18,30,RandomForest
+2026-10-01,Library,8,36.0,33,150,RandomForest
+2026-10-01,Library,9,64.0,53,150,RandomForest
+2026-10-01,Library,10,79.0,75,150,RandomForest
+2026-10-01,Library,11,98.0,93,150,RandomForest
+2026-10-01,Library,12,95.0,81,150,RandomForest
+2026-10-01,Library,13,68.0,74,150,RandomForest
+2026-10-01,Library,14,102.0,87,150,RandomForest
+2026-10-01,Library,15,115.0,101,150,RandomForest
+2026-10-01,Library,16,115.0,114,150,RandomForest
+2026-10-01,Library,17,116.0,105,150,RandomForest
+2026-10-02,Food Canteen,8,23.0,22,90,RandomForest
+2026-10-02,Food Canteen,9,33.0,31,90,RandomForest
+2026-10-02,Food Canteen,10,30.0,27,90,RandomForest
+2026-10-02,Food Canteen,11,40.0,39,90,RandomForest
+2026-10-02,Food Canteen,12,72.0,70,90,RandomForest
+2026-10-02,Food Canteen,13,80.0,80,90,RandomForest
+2026-10-02,Food Canteen,14,57.0,52,90,RandomForest
+2026-10-02,Food Canteen,15,42.0,33,90,RandomForest
+2026-10-02,Food Canteen,16,52.0,55,90,RandomForest
+2026-10-02,Food Canteen,17,40.0,47,90,RandomForest
+2026-10-02,Fruit Canteen,10,13.0,10,30,RandomForest
+2026-10-02,Fruit Canteen,11,19.0,15,30,RandomForest
+2026-10-02,Fruit Canteen,12,22.0,20,30,RandomForest
+2026-10-02,Fruit Canteen,13,21.0,18,30,RandomForest
+2026-10-02,Fruit Canteen,14,25.0,21,30,RandomForest
+2026-10-02,Fruit Canteen,15,27.0,24,30,RandomForest
+2026-10-02,Fruit Canteen,16,23.0,22,30,RandomForest
+2026-10-02,Fruit Canteen,17,15.0,17,30,RandomForest
+2026-10-02,Library,8,41.0,30,150,RandomForest
+2026-10-02,Library,9,52.0,48,150,RandomForest
+2026-10-02,Library,10,72.0,70,150,RandomForest
+2026-10-02,Library,11,84.0,85,150,RandomForest
+2026-10-02,Library,12,75.0,82,150,RandomForest
+2026-10-02,Library,13,64.0,66,150,RandomForest
+2026-10-02,Library,14,81.0,86,150,RandomForest
+2026-10-02,Library,15,116.0,101,150,RandomForest
+2026-10-02,Library,16,105.0,105,150,RandomForest
+2026-10-02,Library,17,108.0,101,150,RandomForest
+2026-10-03,Food Canteen,9,23.0,23,90,RandomForest
+2026-10-03,Food Canteen,10,16.0,19,90,RandomForest
+2026-10-03,Food Canteen,11,24.0,31,90,RandomForest
+2026-10-03,Food Canteen,12,55.0,49,90,RandomForest
+2026-10-03,Food Canteen,13,60.0,60,90,RandomForest
+2026-10-03,Food Canteen,14,36.0,39,90,RandomForest
+2026-10-03,Food Canteen,15,21.0,23,90,RandomForest
+2026-10-03,Food Canteen,16,41.0,41,90,RandomForest
+2026-10-03,Fruit Canteen,10,8.0,8,30,RandomForest
+2026-10-03,Fruit Canteen,11,10.0,13,30,RandomForest
+2026-10-03,Fruit Canteen,12,16.0,16,30,RandomForest
+2026-10-03,Fruit Canteen,13,17.0,14,30,RandomForest
+2026-10-03,Fruit Canteen,14,17.0,16,30,RandomForest
+2026-10-03,Fruit Canteen,15,20.0,19,30,RandomForest
+2026-10-03,Library,8,28.0,27,150,RandomForest
+2026-10-03,Library,9,39.0,36,150,RandomForest
+2026-10-03,Library,10,55.0,55,150,RandomForest
+2026-10-03,Library,11,78.0,67,150,RandomForest
+2026-10-03,Library,12,57.0,63,150,RandomForest
+2026-10-03,Library,13,56.0,50,150,RandomForest
+2026-10-03,Library,14,68.0,63,150,RandomForest
+2026-10-03,Library,15,72.0,77,150,RandomForest
+2026-10-03,Library,16,78.0,88,150,RandomForest
+2026-10-03,Library,17,67.0,79,150,RandomForest
+2026-10-04,Food Canteen,9,25.0,16,90,RandomForest
+2026-10-04,Food Canteen,10,16.0,11,90,RandomForest
+2026-10-04,Food Canteen,11,20.0,20,90,RandomForest
+2026-10-04,Food Canteen,12,39.0,33,90,RandomForest
+2026-10-04,Food Canteen,13,43.0,40,90,RandomForest
+2026-10-04,Food Canteen,14,19.0,21,90,RandomForest
+2026-10-04,Food Canteen,15,15.0,15,90,RandomForest
+2026-10-04,Food Canteen,16,27.0,30,90,RandomForest
+2026-10-04,Fruit Canteen,10,6.0,9,30,RandomForest
+2026-10-04,Fruit Canteen,11,9.0,9,30,RandomForest
+2026-10-04,Fruit Canteen,12,12.0,13,30,RandomForest
+2026-10-04,Fruit Canteen,13,14.0,13,30,RandomForest
+2026-10-04,Fruit Canteen,14,10.0,13,30,RandomForest
+2026-10-04,Fruit Canteen,15,14.0,15,30,RandomForest
+2026-10-04,Library,8,14.0,18,150,RandomForest
+2026-10-04,Library,9,25.0,28,150,RandomForest
+2026-10-04,Library,10,32.0,43,150,RandomForest
+2026-10-04,Library,11,61.0,52,150,RandomForest
+2026-10-04,Library,12,52.0,49,150,RandomForest
+2026-10-04,Library,13,40.0,44,150,RandomForest
+2026-10-04,Library,14,54.0,53,150,RandomForest
+2026-10-04,Library,15,63.0,59,150,RandomForest
+2026-10-04,Library,16,62.0,61,150,RandomForest
+2026-10-04,Library,17,59.0,57,150,RandomForest
+2026-10-05,Food Canteen,8,27.0,21,90,RandomForest
+2026-10-05,Food Canteen,9,32.0,29,90,RandomForest
+2026-10-05,Food Canteen,10,18.0,25,90,RandomForest
+2026-10-05,Food Canteen,11,34.0,38,90,RandomForest
+2026-10-05,Food Canteen,12,65.0,66,90,RandomForest
+2026-10-05,Food Canteen,13,71.0,77,90,RandomForest
+2026-10-05,Food Canteen,14,49.0,49,90,RandomForest
+2026-10-05,Food Canteen,15,28.0,32,90,RandomForest
+2026-10-05,Food Canteen,16,56.0,53,90,RandomForest
+2026-10-05,Food Canteen,17,43.0,47,90,RandomForest
+2026-10-05,Fruit Canteen,10,12.0,10,30,RandomForest
+2026-10-05,Fruit Canteen,11,13.0,15,30,RandomForest
+2026-10-05,Fruit Canteen,12,25.0,19,30,RandomForest
+2026-10-05,Fruit Canteen,13,22.0,17,30,RandomForest
+2026-10-05,Fruit Canteen,14,23.0,20,30,RandomForest
+2026-10-05,Fruit Canteen,15,26.0,23,30,RandomForest
+2026-10-05,Fruit Canteen,16,20.0,20,30,RandomForest
+2026-10-05,Fruit Canteen,17,14.0,17,30,RandomForest
+2026-10-05,Library,8,21.0,31,150,RandomForest
+2026-10-05,Library,9,45.0,43,150,RandomForest
+2026-10-05,Library,10,62.0,65,150,RandomForest
+2026-10-05,Library,11,71.0,82,150,RandomForest
+2026-10-05,Library,12,75.0,72,150,RandomForest
+2026-10-05,Library,13,64.0,60,150,RandomForest
+2026-10-05,Library,14,71.0,74,150,RandomForest
+2026-10-05,Library,15,86.0,92,150,RandomForest
+2026-10-05,Library,16,89.0,104,150,RandomForest
+2026-10-05,Library,17,89.0,95,150,RandomForest
+2026-10-06,Food Canteen,8,21.0,19,90,RandomForest
+2026-10-06,Food Canteen,9,32.0,33,90,RandomForest
+2026-10-06,Food Canteen,10,24.0,29,90,RandomForest
+2026-10-06,Food Canteen,11,40.0,44,90,RandomForest
+2026-10-06,Food Canteen,12,65.0,77,90,RandomForest
+2026-10-06,Food Canteen,13,67.0,88,90,RandomForest
+2026-10-06,Food Canteen,14,54.0,55,90,RandomForest
+2026-10-06,Food Canteen,15,29.0,34,90,RandomForest
+2026-10-06,Food Canteen,16,49.0,61,90,RandomForest
+2026-10-06,Food Canteen,17,50.0,51,90,RandomForest
+2026-10-06,Fruit Canteen,10,12.0,11,30,RandomForest
+2026-10-06,Fruit Canteen,11,17.0,14,30,RandomForest
+2026-10-06,Fruit Canteen,12,19.0,20,30,RandomForest
+2026-10-06,Fruit Canteen,13,19.0,18,30,RandomForest
+2026-10-06,Fruit Canteen,14,25.0,21,30,RandomForest
+2026-10-06,Fruit Canteen,15,24.0,24,30,RandomForest
+2026-10-06,Fruit Canteen,16,20.0,21,30,RandomForest
+2026-10-06,Fruit Canteen,17,18.0,18,30,RandomForest
+2026-10-06,Library,8,44.0,37,150,RandomForest
+2026-10-06,Library,9,55.0,52,150,RandomForest
+2026-10-06,Library,10,84.0,76,150,RandomForest
+2026-10-06,Library,11,98.0,79,150,RandomForest
+2026-10-06,Library,12,83.0,76,150,RandomForest
+2026-10-06,Library,13,75.0,66,150,RandomForest
+2026-10-06,Library,14,98.0,87,150,RandomForest
+2026-10-06,Library,15,103.0,102,150,RandomForest
+2026-10-06,Library,16,111.0,112,150,RandomForest
+2026-10-06,Library,17,105.0,100,150,RandomForest
+2026-10-07,Food Canteen,8,15.0,20,90,RandomForest
+2026-10-07,Food Canteen,9,29.0,33,90,RandomForest
+2026-10-07,Food Canteen,10,26.0,30,90,RandomForest
+2026-10-07,Food Canteen,11,41.0,45,90,RandomForest
+2026-10-07,Food Canteen,12,75.0,77,90,RandomForest
+2026-10-07,Food Canteen,13,88.0,88,90,RandomForest
+2026-10-07,Food Canteen,14,59.0,55,90,RandomForest
+2026-10-07,Food Canteen,15,29.0,35,90,RandomForest
+2026-10-07,Food Canteen,16,60.0,60,90,RandomForest
+2026-10-07,Food Canteen,17,55.0,50,90,RandomForest
+2026-10-07,Fruit Canteen,10,10.0,12,30,RandomForest
+2026-10-07,Fruit Canteen,11,16.0,15,30,RandomForest
+2026-10-07,Fruit Canteen,12,20.0,21,30,RandomForest
+2026-10-07,Fruit Canteen,13,20.0,19,30,RandomForest
+2026-10-07,Fruit Canteen,14,21.0,21,30,RandomForest
+2026-10-07,Fruit Canteen,15,23.0,24,30,RandomForest
+2026-10-07,Fruit Canteen,16,18.0,24,30,RandomForest
+2026-10-07,Fruit Canteen,17,17.0,18,30,RandomForest
+2026-10-07,Library,8,40.0,35,150,RandomForest
+2026-10-07,Library,9,45.0,53,150,RandomForest
+2026-10-07,Library,10,58.0,75,150,RandomForest
+2026-10-07,Library,11,99.0,93,150,RandomForest
+2026-10-07,Library,12,78.0,81,150,RandomForest
+2026-10-07,Library,13,66.0,68,150,RandomForest
+2026-10-07,Library,14,77.0,87,150,RandomForest
+2026-10-07,Library,15,114.0,103,150,RandomForest
+2026-10-07,Library,16,119.0,113,150,RandomForest
+2026-10-07,Library,17,111.0,103,150,RandomForest
+2026-10-08,Food Canteen,8,22.0,24,90,RandomForest
+2026-10-08,Food Canteen,9,31.0,35,90,RandomForest
+2026-10-08,Food Canteen,10,34.0,29,90,RandomForest
+2026-10-08,Food Canteen,11,40.0,45,90,RandomForest
+2026-10-08,Food Canteen,12,71.0,79,90,RandomForest
+2026-10-08,Food Canteen,13,90.0,93,90,RandomForest
+2026-10-08,Food Canteen,14,56.0,57,90,RandomForest
+2026-10-08,Food Canteen,15,35.0,35,90,RandomForest
+2026-10-08,Food Canteen,16,63.0,60,90,RandomForest
+2026-10-08,Food Canteen,17,53.0,55,90,RandomForest
+2026-10-08,Fruit Canteen,10,8.0,12,30,RandomForest
+2026-10-08,Fruit Canteen,11,13.0,16,30,RandomForest
+2026-10-08,Fruit Canteen,12,20.0,20,30,RandomForest
+2026-10-08,Fruit Canteen,13,18.0,19,30,RandomForest
+2026-10-08,Fruit Canteen,14,23.0,21,30,RandomForest
+2026-10-08,Fruit Canteen,15,22.0,26,30,RandomForest
+2026-10-08,Fruit Canteen,16,21.0,22,30,RandomForest
+2026-10-08,Fruit Canteen,17,18.0,18,30,RandomForest
+2026-10-08,Library,8,40.0,43,150,RandomForest
+2026-10-08,Library,9,76.0,70,150,RandomForest
+2026-10-08,Library,10,108.0,95,150,RandomForest
+2026-10-08,Library,11,118.0,115,150,RandomForest
+2026-10-08,Library,12,108.0,107,150,RandomForest
+2026-10-08,Library,13,87.0,94,150,RandomForest
+2026-10-08,Library,14,109.0,115,150,RandomForest
+2026-10-08,Library,15,155.0,141,150,RandomForest
+2026-10-08,Library,16,152.0,148,150,RandomForest
+2026-10-08,Library,17,138.0,141,150,RandomForest
+2026-10-09,Food Canteen,8,22.0,23,90,RandomForest
+2026-10-09,Food Canteen,9,38.0,33,90,RandomForest
+2026-10-09,Food Canteen,10,30.0,26,90,RandomForest
+2026-10-09,Food Canteen,11,46.0,41,90,RandomForest
+2026-10-09,Food Canteen,12,66.0,73,90,RandomForest
+2026-10-09,Food Canteen,13,77.0,84,90,RandomForest
+2026-10-09,Food Canteen,14,53.0,52,90,RandomForest
+2026-10-09,Food Canteen,15,36.0,33,90,RandomForest
+2026-10-09,Food Canteen,16,55.0,59,90,RandomForest
+2026-10-09,Food Canteen,17,46.0,48,90,RandomForest
+2026-10-09,Fruit Canteen,10,13.0,10,30,RandomForest
+2026-10-09,Fruit Canteen,11,18.0,16,30,RandomForest
+2026-10-09,Fruit Canteen,12,21.0,21,30,RandomForest
+2026-10-09,Fruit Canteen,13,19.0,19,30,RandomForest
+2026-10-09,Fruit Canteen,14,24.0,21,30,RandomForest
+2026-10-09,Fruit Canteen,15,25.0,25,30,RandomForest
+2026-10-09,Fruit Canteen,16,21.0,23,30,RandomForest
+2026-10-09,Fruit Canteen,17,17.0,17,30,RandomForest
+2026-10-09,Library,8,45.0,40,150,RandomForest
+2026-10-09,Library,9,62.0,65,150,RandomForest
+2026-10-09,Library,10,85.0,91,150,RandomForest
+2026-10-09,Library,11,119.0,113,150,RandomForest
+2026-10-09,Library,12,99.0,104,150,RandomForest
+2026-10-09,Library,13,93.0,84,150,RandomForest
+2026-10-09,Library,14,106.0,111,150,RandomForest
+2026-10-09,Library,15,127.0,127,150,RandomForest
+2026-10-09,Library,16,138.0,129,150,RandomForest
+2026-10-09,Library,17,130.0,127,150,RandomForest
+2026-10-10,Food Canteen,9,25.0,23,90,RandomForest
+2026-10-10,Food Canteen,10,21.0,20,90,RandomForest
+2026-10-10,Food Canteen,11,31.0,31,90,RandomForest
+2026-10-10,Food Canteen,12,56.0,53,90,RandomForest
+2026-10-10,Food Canteen,13,64.0,61,90,RandomForest
+2026-10-10,Food Canteen,14,45.0,41,90,RandomForest
+2026-10-10,Food Canteen,15,24.0,24,90,RandomForest
+2026-10-10,Food Canteen,16,37.0,45,90,RandomForest
+2026-10-10,Fruit Canteen,10,8.0,9,30,RandomForest
+2026-10-10,Fruit Canteen,11,11.0,14,30,RandomForest
+2026-10-10,Fruit Canteen,12,18.0,15,30,RandomForest
+2026-10-10,Fruit Canteen,13,9.0,15,30,RandomForest
+2026-10-10,Fruit Canteen,14,20.0,17,30,RandomForest
+2026-10-10,Fruit Canteen,15,22.0,19,30,RandomForest
+2026-10-10,Library,8,38.0,35,150,RandomForest
+2026-10-10,Library,9,39.0,53,150,RandomForest
+2026-10-10,Library,10,73.0,74,150,RandomForest
+2026-10-10,Library,11,79.0,79,150,RandomForest
+2026-10-10,Library,12,76.0,78,150,RandomForest
+2026-10-10,Library,13,62.0,68,150,RandomForest
+2026-10-10,Library,14,81.0,75,150,RandomForest
+2026-10-10,Library,15,95.0,101,150,RandomForest
+2026-10-10,Library,16,103.0,106,150,RandomForest
+2026-10-10,Library,17,94.0,103,150,RandomForest
+2026-10-11,Food Canteen,9,8.0,17,90,RandomForest
+2026-10-11,Food Canteen,10,12.0,11,90,RandomForest
+2026-10-11,Food Canteen,11,20.0,19,90,RandomForest
+2026-10-11,Food Canteen,12,36.0,34,90,RandomForest
+2026-10-11,Food Canteen,13,46.0,40,90,RandomForest
+2026-10-11,Food Canteen,14,20.0,22,90,RandomForest
+2026-10-11,Food Canteen,15,12.0,15,90,RandomForest
+2026-10-11,Food Canteen,16,27.0,31,90,RandomForest
+2026-10-11,Fruit Canteen,10,8.0,9,30,RandomForest
+2026-10-11,Fruit Canteen,11,13.0,9,30,RandomForest
+2026-10-11,Fruit Canteen,12,12.0,13,30,RandomForest
+2026-10-11,Fruit Canteen,13,13.0,13,30,RandomForest
+2026-10-11,Fruit Canteen,14,15.0,13,30,RandomForest
+2026-10-11,Fruit Canteen,15,16.0,16,30,RandomForest
+2026-10-11,Library,8,22.0,24,150,RandomForest
+2026-10-11,Library,9,42.0,36,150,RandomForest
+2026-10-11,Library,10,58.0,56,150,RandomForest
+2026-10-11,Library,11,62.0,62,150,RandomForest
+2026-10-11,Library,12,50.0,62,150,RandomForest
+2026-10-11,Library,13,64.0,54,150,RandomForest
+2026-10-11,Library,14,72.0,67,150,RandomForest
+2026-10-11,Library,15,77.0,80,150,RandomForest
+2026-10-11,Library,16,85.0,83,150,RandomForest
+2026-10-11,Library,17,82.0,81,150,RandomForest
+2026-10-12,Food Canteen,8,18.0,21,90,RandomForest
+2026-10-12,Food Canteen,9,33.0,29,90,RandomForest
+2026-10-12,Food Canteen,10,26.0,25,90,RandomForest
+2026-10-12,Food Canteen,11,40.0,42,90,RandomForest
+2026-10-12,Food Canteen,12,72.0,68,90,RandomForest
+2026-10-12,Food Canteen,13,77.0,78,90,RandomForest
+2026-10-12,Food Canteen,14,54.0,49,90,RandomForest
+2026-10-12,Food Canteen,15,28.0,31,90,RandomForest
+2026-10-12,Food Canteen,16,62.0,55,90,RandomForest
+2026-10-12,Food Canteen,17,49.0,47,90,RandomForest
+2026-10-12,Fruit Canteen,10,12.0,11,30,RandomForest
+2026-10-12,Fruit Canteen,11,12.0,15,30,RandomForest
+2026-10-12,Fruit Canteen,12,17.0,19,30,RandomForest
+2026-10-12,Fruit Canteen,13,14.0,16,30,RandomForest
+2026-10-12,Fruit Canteen,14,22.0,19,30,RandomForest
+2026-10-12,Fruit Canteen,15,26.0,23,30,RandomForest
+2026-10-12,Fruit Canteen,16,16.0,20,30,RandomForest
+2026-10-12,Fruit Canteen,17,15.0,16,30,RandomForest
+2026-10-12,Library,8,36.0,35,150,RandomForest
+2026-10-12,Library,9,52.0,59,150,RandomForest
+2026-10-12,Library,10,75.0,82,150,RandomForest
+2026-10-12,Library,11,103.0,101,150,RandomForest
+2026-10-12,Library,12,93.0,94,150,RandomForest
+2026-10-12,Library,13,73.0,79,150,RandomForest
+2026-10-12,Library,14,104.0,99,150,RandomForest
+2026-10-12,Library,15,115.0,121,150,RandomForest
+2026-10-12,Library,16,121.0,124,150,RandomForest
+2026-10-12,Library,17,116.0,121,150,RandomForest
+2026-10-13,Food Canteen,8,27.0,19,90,RandomForest
+2026-10-13,Food Canteen,9,32.0,34,90,RandomForest
+2026-10-13,Food Canteen,10,28.0,29,90,RandomForest
+2026-10-13,Food Canteen,11,44.0,44,90,RandomForest
+2026-10-13,Food Canteen,12,66.0,78,90,RandomForest
+2026-10-13,Food Canteen,13,77.0,90,90,RandomForest
+2026-10-13,Food Canteen,14,53.0,56,90,RandomForest
+2026-10-13,Food Canteen,15,36.0,33,90,RandomForest
+2026-10-13,Food Canteen,16,58.0,62,90,RandomForest
+2026-10-13,Food Canteen,17,47.0,51,90,RandomForest
+2026-10-13,Fruit Canteen,10,10.0,11,30,RandomForest
+2026-10-13,Fruit Canteen,11,17.0,15,30,RandomForest
+2026-10-13,Fruit Canteen,12,22.0,20,30,RandomForest
+2026-10-13,Fruit Canteen,13,18.0,19,30,RandomForest
+2026-10-13,Fruit Canteen,14,21.0,22,30,RandomForest
+2026-10-13,Fruit Canteen,15,25.0,25,30,RandomForest
+2026-10-13,Fruit Canteen,16,22.0,21,30,RandomForest
+2026-10-13,Fruit Canteen,17,21.0,18,30,RandomForest
+2026-10-13,Library,8,41.0,43,150,RandomForest
+2026-10-13,Library,9,67.0,71,150,RandomForest
+2026-10-13,Library,10,92.0,91,150,RandomForest
+2026-10-13,Library,11,117.0,114,150,RandomForest
+2026-10-13,Library,12,99.0,105,150,RandomForest
+2026-10-13,Library,13,88.0,88,150,RandomForest
+2026-10-13,Library,14,105.0,113,150,RandomForest
+2026-10-13,Library,15,129.0,139,150,RandomForest
+2026-10-13,Library,16,133.0,148,150,RandomForest
+2026-10-13,Library,17,131.0,136,150,RandomForest
+2026-10-14,Food Canteen,8,26.0,20,90,RandomForest
+2026-10-14,Food Canteen,9,32.0,34,90,RandomForest
+2026-10-14,Food Canteen,10,29.0,29,90,RandomForest
+2026-10-14,Food Canteen,11,43.0,44,90,RandomForest
+2026-10-14,Food Canteen,12,75.0,78,90,RandomForest
+2026-10-14,Food Canteen,13,89.0,90,90,RandomForest
+2026-10-14,Food Canteen,14,53.0,56,90,RandomForest
+2026-10-14,Food Canteen,15,35.0,35,90,RandomForest
+2026-10-14,Food Canteen,16,64.0,62,90,RandomForest
+2026-10-14,Food Canteen,17,50.0,50,90,RandomForest
+2026-10-14,Fruit Canteen,10,12.0,11,30,RandomForest
+2026-10-14,Fruit Canteen,11,18.0,15,30,RandomForest
+2026-10-14,Fruit Canteen,12,22.0,21,30,RandomForest
+2026-10-14,Fruit Canteen,13,20.0,20,30,RandomForest
+2026-10-14,Fruit Canteen,14,16.0,22,30,RandomForest
+2026-10-14,Fruit Canteen,15,23.0,26,30,RandomForest
+2026-10-14,Fruit Canteen,16,20.0,23,30,RandomForest
+2026-10-14,Fruit Canteen,17,17.0,18,30,RandomForest
+2026-10-14,Library,8,53.0,43,150,RandomForest
+2026-10-14,Library,9,61.0,71,150,RandomForest
+2026-10-14,Library,10,91.0,92,150,RandomForest
+2026-10-14,Library,11,103.0,114,150,RandomForest
+2026-10-14,Library,12,109.0,107,150,RandomForest
+2026-10-14,Library,13,93.0,93,150,RandomForest
+2026-10-14,Library,14,98.0,114,150,RandomForest
+2026-10-14,Library,15,137.0,139,150,RandomForest
+2026-10-14,Library,16,152.0,149,150,RandomForest
+2026-10-14,Library,17,141.0,138,150,RandomForest
+2026-10-15,Food Canteen,8,24.0,24,90,RandomForest
+2026-10-15,Food Canteen,9,31.0,37,90,RandomForest
+2026-10-15,Food Canteen,10,33.0,29,90,RandomForest
+2026-10-15,Food Canteen,11,44.0,45,90,RandomForest
+2026-10-15,Food Canteen,12,78.0,80,90,RandomForest
+2026-10-15,Food Canteen,13,86.0,94,90,RandomForest
+2026-10-15,Food Canteen,14,62.0,58,90,RandomForest
+2026-10-15,Food Canteen,15,34.0,36,90,RandomForest
+2026-10-15,Food Canteen,16,67.0,60,90,RandomForest
+2026-10-15,Food Canteen,17,58.0,55,90,RandomForest
+2026-10-15,Fruit Canteen,10,11.0,11,30,RandomForest
+2026-10-15,Fruit Canteen,11,15.0,16,30,RandomForest
+2026-10-15,Fruit Canteen,12,22.0,21,30,RandomForest
+2026-10-15,Fruit Canteen,13,19.0,20,30,RandomForest
+2026-10-15,Fruit Canteen,14,21.0,22,30,RandomForest
+2026-10-15,Fruit Canteen,15,25.0,26,30,RandomForest
+2026-10-15,Fruit Canteen,16,19.0,22,30,RandomForest
+2026-10-15,Fruit Canteen,17,18.0,18,30,RandomForest
+2026-10-15,Library,8,43.0,44,150,RandomForest
+2026-10-15,Library,9,92.0,71,150,RandomForest
+2026-10-15,Library,10,105.0,94,150,RandomForest
+2026-10-15,Library,11,126.0,114,150,RandomForest
+2026-10-15,Library,12,127.0,107,150,RandomForest
+2026-10-15,Library,13,105.0,92,150,RandomForest
+2026-10-15,Library,14,134.0,114,150,RandomForest
+2026-10-15,Library,15,147.0,141,150,RandomForest
+2026-10-15,Library,16,165.0,149,150,RandomForest
+2026-10-15,Library,17,147.0,142,150,RandomForest
+2026-10-16,Food Canteen,8,17.0,23,90,RandomForest
+2026-10-16,Food Canteen,9,33.0,33,90,RandomForest
+2026-10-16,Food Canteen,10,23.0,26,90,RandomForest
+2026-10-16,Food Canteen,11,36.0,44,90,RandomForest
+2026-10-16,Food Canteen,12,65.0,74,90,RandomForest
+2026-10-16,Food Canteen,13,81.0,86,90,RandomForest
+2026-10-16,Food Canteen,14,50.0,53,90,RandomForest
+2026-10-16,Food Canteen,15,29.0,34,90,RandomForest
+2026-10-16,Food Canteen,16,53.0,60,90,RandomForest
+2026-10-16,Food Canteen,17,56.0,49,90,RandomForest
+2026-10-16,Fruit Canteen,10,14.0,10,30,RandomForest
+2026-10-16,Fruit Canteen,11,12.0,16,30,RandomForest
+2026-10-16,Fruit Canteen,12,21.0,20,30,RandomForest
+2026-10-16,Fruit Canteen,13,18.0,18,30,RandomForest
+2026-10-16,Fruit Canteen,14,23.0,21,30,RandomForest
+2026-10-16,Fruit Canteen,15,28.0,24,30,RandomForest
+2026-10-16,Fruit Canteen,16,23.0,22,30,RandomForest
+2026-10-16,Fruit Canteen,17,17.0,16,30,RandomForest
+2026-10-16,Library,8,45.0,41,150,RandomForest
+2026-10-16,Library,9,73.0,65,150,RandomForest
+2026-10-16,Library,10,90.0,92,150,RandomForest
+2026-10-16,Library,11,111.0,114,150,RandomForest
+2026-10-16,Library,12,98.0,106,150,RandomForest
+2026-10-16,Library,13,83.0,84,150,RandomForest
+2026-10-16,Library,14,125.0,111,150,RandomForest
+2026-10-16,Library,15,133.0,128,150,RandomForest
+2026-10-16,Library,16,140.0,131,150,RandomForest
+2026-10-16,Library,17,126.0,128,150,RandomForest
+2026-10-17,Food Canteen,9,21.0,22,90,RandomForest
+2026-10-17,Food Canteen,10,17.0,20,90,RandomForest
+2026-10-17,Food Canteen,11,34.0,31,90,RandomForest
+2026-10-17,Food Canteen,12,52.0,53,90,RandomForest
+2026-10-17,Food Canteen,13,66.0,63,90,RandomForest
+2026-10-17,Food Canteen,14,40.0,40,90,RandomForest
+2026-10-17,Food Canteen,15,29.0,25,90,RandomForest
+2026-10-17,Food Canteen,16,46.0,45,90,RandomForest
+2026-10-17,Fruit Canteen,10,8.0,8,30,RandomForest
+2026-10-17,Fruit Canteen,11,13.0,14,30,RandomForest
+2026-10-17,Fruit Canteen,12,18.0,16,30,RandomForest
+2026-10-17,Fruit Canteen,13,12.0,15,30,RandomForest
+2026-10-17,Fruit Canteen,14,21.0,16,30,RandomForest
+2026-10-17,Fruit Canteen,15,25.0,19,30,RandomForest
+2026-10-17,Library,8,36.0,36,150,RandomForest
+2026-10-17,Library,9,54.0,52,150,RandomForest
+2026-10-17,Library,10,69.0,74,150,RandomForest
+2026-10-17,Library,11,84.0,80,150,RandomForest
+2026-10-17,Library,12,77.0,78,150,RandomForest
+2026-10-17,Library,13,65.0,68,150,RandomForest
+2026-10-17,Library,14,87.0,75,150,RandomForest
+2026-10-17,Library,15,100.0,101,150,RandomForest
+2026-10-17,Library,16,105.0,107,150,RandomForest
+2026-10-17,Library,17,97.0,104,150,RandomForest
+2026-10-18,Food Canteen,9,15.0,17,90,RandomForest
+2026-10-18,Food Canteen,10,9.0,14,90,RandomForest
+2026-10-18,Food Canteen,11,11.0,20,90,RandomForest
+2026-10-18,Food Canteen,12,32.0,37,90,RandomForest
+2026-10-18,Food Canteen,13,42.0,41,90,RandomForest
+2026-10-18,Food Canteen,14,28.0,22,90,RandomForest
+2026-10-18,Food Canteen,15,19.0,15,90,RandomForest
+2026-10-18,Food Canteen,16,31.0,30,90,RandomForest
+2026-10-18,Fruit Canteen,10,5.0,9,30,RandomForest
+2026-10-18,Fruit Canteen,11,10.0,9,30,RandomForest
+2026-10-18,Fruit Canteen,12,12.0,13,30,RandomForest
+2026-10-18,Fruit Canteen,13,13.0,13,30,RandomForest
+2026-10-18,Fruit Canteen,14,14.0,13,30,RandomForest
+2026-10-18,Fruit Canteen,15,17.0,15,30,RandomForest
+2026-10-18,Library,8,33.0,25,150,RandomForest
+2026-10-18,Library,9,46.0,37,150,RandomForest
+2026-10-18,Library,10,56.0,56,150,RandomForest
+2026-10-18,Library,11,70.0,62,150,RandomForest
+2026-10-18,Library,12,72.0,62,150,RandomForest
+2026-10-18,Library,13,47.0,53,150,RandomForest
+2026-10-18,Library,14,63.0,67,150,RandomForest
+2026-10-18,Library,15,79.0,81,150,RandomForest
+2026-10-18,Library,16,94.0,84,150,RandomForest
+2026-10-18,Library,17,77.0,81,150,RandomForest
+2026-10-19,Food Canteen,8,25.0,21,90,RandomForest
+2026-10-19,Food Canteen,9,34.0,30,90,RandomForest
+2026-10-19,Food Canteen,10,26.0,25,90,RandomForest
+2026-10-19,Food Canteen,11,45.0,42,90,RandomForest
+2026-10-19,Food Canteen,12,76.0,71,90,RandomForest
+2026-10-19,Food Canteen,13,80.0,80,90,RandomForest
+2026-10-19,Food Canteen,14,53.0,50,90,RandomForest
+2026-10-19,Food Canteen,15,26.0,32,90,RandomForest
+2026-10-19,Food Canteen,16,59.0,58,90,RandomForest
+2026-10-19,Food Canteen,17,54.0,48,90,RandomForest
+2026-10-19,Fruit Canteen,10,10.0,11,30,RandomForest
+2026-10-19,Fruit Canteen,11,14.0,14,30,RandomForest
+2026-10-19,Fruit Canteen,12,18.0,19,30,RandomForest
+2026-10-19,Fruit Canteen,13,18.0,16,30,RandomForest
+2026-10-19,Fruit Canteen,14,18.0,19,30,RandomForest
+2026-10-19,Fruit Canteen,15,22.0,23,30,RandomForest
+2026-10-19,Fruit Canteen,16,18.0,20,30,RandomForest
+2026-10-19,Fruit Canteen,17,18.0,16,30,RandomForest
+2026-10-19,Library,8,45.0,35,150,RandomForest
+2026-10-19,Library,9,72.0,59,150,RandomForest
+2026-10-19,Library,10,81.0,82,150,RandomForest
+2026-10-19,Library,11,103.0,102,150,RandomForest
+2026-10-19,Library,12,85.0,95,150,RandomForest
+2026-10-19,Library,13,81.0,79,150,RandomForest
+2026-10-19,Library,14,105.0,99,150,RandomForest
+2026-10-19,Library,15,111.0,122,150,RandomForest
+2026-10-19,Library,16,129.0,127,150,RandomForest
+2026-10-19,Library,17,118.0,123,150,RandomForest
+2026-10-20,Food Canteen,8,26.0,21,90,RandomForest
+2026-10-20,Food Canteen,9,41.0,35,90,RandomForest
+2026-10-20,Food Canteen,10,37.0,30,90,RandomForest
+2026-10-20,Food Canteen,11,43.0,44,90,RandomForest
+2026-10-20,Food Canteen,12,80.0,79,90,RandomForest
+2026-10-20,Food Canteen,13,88.0,90,90,RandomForest
+2026-10-20,Food Canteen,14,64.0,57,90,RandomForest
+2026-10-20,Food Canteen,15,32.0,35,90,RandomForest
+2026-10-20,Food Canteen,16,58.0,62,90,RandomForest
+2026-10-20,Food Canteen,17,52.0,52,90,RandomForest
+2026-10-20,Fruit Canteen,10,10.0,11,30,RandomForest
+2026-10-20,Fruit Canteen,11,12.0,15,30,RandomForest
+2026-10-20,Fruit Canteen,12,16.0,19,30,RandomForest
+2026-10-20,Fruit Canteen,13,17.0,18,30,RandomForest
+2026-10-20,Fruit Canteen,14,20.0,22,30,RandomForest
+2026-10-20,Fruit Canteen,15,19.0,25,30,RandomForest
+2026-10-20,Fruit Canteen,16,18.0,21,30,RandomForest
+2026-10-20,Fruit Canteen,17,16.0,16,30,RandomForest
+2026-10-20,Library,8,42.0,46,150,RandomForest
+2026-10-20,Library,9,68.0,70,150,RandomForest
+2026-10-20,Library,10,93.0,90,150,RandomForest
+2026-10-20,Library,11,123.0,114,150,RandomForest
+2026-10-20,Library,12,104.0,105,150,RandomForest
+2026-10-20,Library,13,91.0,88,150,RandomForest
+2026-10-20,Library,14,109.0,113,150,RandomForest
+2026-10-20,Library,15,139.0,141,150,RandomForest
+2026-10-20,Library,16,153.0,151,150,RandomForest
+2026-10-20,Library,17,142.0,137,150,RandomForest
+2026-10-21,Food Canteen,8,20.0,20,90,RandomForest
+2026-10-21,Food Canteen,9,38.0,35,90,RandomForest
+2026-10-21,Food Canteen,10,24.0,31,90,RandomForest
+2026-10-21,Food Canteen,11,46.0,44,90,RandomForest
+2026-10-21,Food Canteen,12,75.0,77,90,RandomForest
+2026-10-21,Food Canteen,13,88.0,90,90,RandomForest
+2026-10-21,Food Canteen,14,61.0,57,90,RandomForest
+2026-10-21,Food Canteen,15,35.0,37,90,RandomForest
+2026-10-21,Food Canteen,16,50.0,62,90,RandomForest
+2026-10-21,Food Canteen,17,47.0,51,90,RandomForest
+2026-10-21,Fruit Canteen,10,9.0,12,30,RandomForest
+2026-10-21,Fruit Canteen,11,18.0,16,30,RandomForest
+2026-10-21,Fruit Canteen,12,18.0,20,30,RandomForest
+2026-10-21,Fruit Canteen,13,19.0,18,30,RandomForest
+2026-10-21,Fruit Canteen,14,26.0,22,30,RandomForest
+2026-10-21,Fruit Canteen,15,28.0,26,30,RandomForest
+2026-10-21,Fruit Canteen,16,23.0,22,30,RandomForest
+2026-10-21,Fruit Canteen,17,18.0,17,30,RandomForest
+2026-10-21,Library,8,42.0,47,150,RandomForest
+2026-10-21,Library,9,76.0,72,150,RandomForest
+2026-10-21,Library,10,109.0,92,150,RandomForest
+2026-10-21,Library,11,114.0,114,150,RandomForest
+2026-10-21,Library,12,98.0,107,150,RandomForest
+2026-10-21,Library,13,86.0,93,150,RandomForest
+2026-10-21,Library,14,116.0,114,150,RandomForest
+2026-10-21,Library,15,134.0,141,150,RandomForest
+2026-10-21,Library,16,151.0,151,150,RandomForest
+2026-10-21,Library,17,151.0,139,150,RandomForest
+2026-10-22,Food Canteen,8,29.0,24,90,RandomForest
+2026-10-22,Food Canteen,9,39.0,35,90,RandomForest
+2026-10-22,Food Canteen,10,27.0,30,90,RandomForest
+2026-10-22,Food Canteen,11,50.0,45,90,RandomForest
+2026-10-22,Food Canteen,12,83.0,79,90,RandomForest
+2026-10-22,Food Canteen,13,90.0,90,90,RandomForest
+2026-10-22,Food Canteen,14,58.0,57,90,RandomForest
+2026-10-22,Food Canteen,15,40.0,36,90,RandomForest
+2026-10-22,Food Canteen,16,70.0,61,90,RandomForest
+2026-10-22,Food Canteen,17,48.0,53,90,RandomForest
+2026-10-22,Fruit Canteen,10,14.0,11,30,RandomForest
+2026-10-22,Fruit Canteen,11,17.0,17,30,RandomForest
+2026-10-22,Fruit Canteen,12,22.0,20,30,RandomForest
+2026-10-22,Fruit Canteen,13,22.0,18,30,RandomForest
+2026-10-22,Fruit Canteen,14,22.0,21,30,RandomForest
+2026-10-22,Fruit Canteen,15,27.0,25,30,RandomForest
+2026-10-22,Fruit Canteen,16,21.0,22,30,RandomForest
+2026-10-22,Fruit Canteen,17,16.0,16,30,RandomForest
+2026-10-22,Library,8,39.0,33,150,RandomForest
+2026-10-22,Library,9,50.0,57,150,RandomForest
+2026-10-22,Library,10,61.0,76,150,RandomForest
+2026-10-22,Library,11,88.0,96,150,RandomForest
+2026-10-22,Library,12,85.0,86,150,RandomForest
+2026-10-22,Library,13,65.0,75,150,RandomForest
+2026-10-22,Library,14,87.0,92,150,RandomForest
+2026-10-22,Library,15,102.0,109,150,RandomForest
+2026-10-22,Library,16,106.0,119,150,RandomForest
+2026-10-22,Library,17,103.0,111,150,RandomForest
+2026-10-23,Food Canteen,8,25.0,21,90,RandomForest
+2026-10-23,Food Canteen,9,31.0,32,90,RandomForest
+2026-10-23,Food Canteen,10,26.0,27,90,RandomForest
+2026-10-23,Food Canteen,11,48.0,43,90,RandomForest
+2026-10-23,Food Canteen,12,69.0,71,90,RandomForest
+2026-10-23,Food Canteen,13,75.0,78,90,RandomForest
+2026-10-23,Food Canteen,14,55.0,51,90,RandomForest
+2026-10-23,Food Canteen,15,31.0,32,90,RandomForest
+2026-10-23,Food Canteen,16,53.0,56,90,RandomForest
+2026-10-23,Food Canteen,17,53.0,47,90,RandomForest
+2026-10-23,Fruit Canteen,10,8.0,10,30,RandomForest
+2026-10-23,Fruit Canteen,11,19.0,16,30,RandomForest
+2026-10-23,Fruit Canteen,12,16.0,20,30,RandomForest
+2026-10-23,Fruit Canteen,13,18.0,18,30,RandomForest
+2026-10-23,Fruit Canteen,14,17.0,21,30,RandomForest
+2026-10-23,Fruit Canteen,15,24.0,24,30,RandomForest
+2026-10-23,Fruit Canteen,16,19.0,22,30,RandomForest
+2026-10-23,Fruit Canteen,17,18.0,16,30,RandomForest
+2026-10-23,Library,8,38.0,30,150,RandomForest
+2026-10-23,Library,9,58.0,50,150,RandomForest
+2026-10-23,Library,10,79.0,71,150,RandomForest
+2026-10-23,Library,11,91.0,87,150,RandomForest
+2026-10-23,Library,12,87.0,81,150,RandomForest
+2026-10-23,Library,13,73.0,65,150,RandomForest
+2026-10-23,Library,14,94.0,86,150,RandomForest
+2026-10-23,Library,15,106.0,101,150,RandomForest
+2026-10-23,Library,16,125.0,104,150,RandomForest
+2026-10-23,Library,17,114.0,100,150,RandomForest
+2026-10-24,Food Canteen,9,25.0,22,90,RandomForest
+2026-10-24,Food Canteen,10,11.0,20,90,RandomForest
+2026-10-24,Food Canteen,11,28.0,30,90,RandomForest
+2026-10-24,Food Canteen,12,54.0,51,90,RandomForest
+2026-10-24,Food Canteen,13,61.0,61,90,RandomForest
+2026-10-24,Food Canteen,14,36.0,40,90,RandomForest
+2026-10-24,Food Canteen,15,24.0,26,90,RandomForest
+2026-10-24,Food Canteen,16,43.0,41,90,RandomForest
+2026-10-24,Fruit Canteen,10,10.0,7,30,RandomForest
+2026-10-24,Fruit Canteen,11,13.0,13,30,RandomForest
+2026-10-24,Fruit Canteen,12,17.0,15,30,RandomForest
+2026-10-24,Fruit Canteen,13,18.0,15,30,RandomForest
+2026-10-24,Fruit Canteen,14,18.0,16,30,RandomForest
+2026-10-24,Fruit Canteen,15,22.0,19,30,RandomForest
+2026-10-24,Library,8,35.0,28,150,RandomForest
+2026-10-24,Library,9,37.0,39,150,RandomForest
+2026-10-24,Library,10,44.0,58,150,RandomForest
+2026-10-24,Library,11,69.0,68,150,RandomForest
+2026-10-24,Library,12,61.0,64,150,RandomForest
+2026-10-24,Library,13,39.0,51,150,RandomForest
+2026-10-24,Library,14,60.0,63,150,RandomForest
+2026-10-24,Library,15,73.0,77,150,RandomForest
+2026-10-24,Library,16,96.0,88,150,RandomForest
+2026-10-24,Library,17,84.0,81,150,RandomForest
+2026-10-25,Food Canteen,9,22.0,16,90,RandomForest
+2026-10-25,Food Canteen,10,14.0,14,90,RandomForest
+2026-10-25,Food Canteen,11,18.0,21,90,RandomForest
+2026-10-25,Food Canteen,12,43.0,35,90,RandomForest
+2026-10-25,Food Canteen,13,38.0,40,90,RandomForest
+2026-10-25,Food Canteen,14,34.0,24,90,RandomForest
+2026-10-25,Food Canteen,15,22.0,16,90,RandomForest
+2026-10-25,Food Canteen,16,35.0,27,90,RandomForest
+2026-10-25,Fruit Canteen,10,2.0,9,30,RandomForest
+2026-10-25,Fruit Canteen,11,7.0,8,30,RandomForest
+2026-10-25,Fruit Canteen,12,13.0,11,30,RandomForest
+2026-10-25,Fruit Canteen,13,10.0,11,30,RandomForest
+2026-10-25,Fruit Canteen,14,13.0,12,30,RandomForest
+2026-10-25,Fruit Canteen,15,16.0,14,30,RandomForest
+2026-10-25,Library,8,9.0,18,150,RandomForest
+2026-10-25,Library,9,30.0,30,150,RandomForest
+2026-10-25,Library,10,41.0,45,150,RandomForest
+2026-10-25,Library,11,62.0,53,150,RandomForest
+2026-10-25,Library,12,41.0,50,150,RandomForest
+2026-10-25,Library,13,39.0,44,150,RandomForest
+2026-10-25,Library,14,54.0,53,150,RandomForest
+2026-10-25,Library,15,61.0,65,150,RandomForest
+2026-10-25,Library,16,65.0,67,150,RandomForest
+2026-10-25,Library,17,64.0,64,150,RandomForest
+2026-10-26,Food Canteen,8,20.0,20,90,RandomForest
+2026-10-26,Food Canteen,9,27.0,32,90,RandomForest
+2026-10-26,Food Canteen,10,30.0,25,90,RandomForest
+2026-10-26,Food Canteen,11,44.0,41,90,RandomForest
+2026-10-26,Food Canteen,12,62.0,70,90,RandomForest
+2026-10-26,Food Canteen,13,83.0,77,90,RandomForest
+2026-10-26,Food Canteen,14,53.0,49,90,RandomForest
+2026-10-26,Food Canteen,15,29.0,32,90,RandomForest
+2026-10-26,Food Canteen,16,52.0,55,90,RandomForest
+2026-10-26,Food Canteen,17,41.0,47,90,RandomForest
+2026-10-26,Fruit Canteen,10,9.0,11,30,RandomForest
+2026-10-26,Fruit Canteen,11,16.0,15,30,RandomForest
+2026-10-26,Fruit Canteen,12,19.0,19,30,RandomForest
+2026-10-26,Fruit Canteen,13,15.0,17,30,RandomForest
+2026-10-26,Fruit Canteen,14,20.0,21,30,RandomForest
+2026-10-26,Fruit Canteen,15,22.0,23,30,RandomForest
+2026-10-26,Fruit Canteen,16,18.0,21,30,RandomForest
+2026-10-26,Fruit Canteen,17,13.0,16,30,RandomForest
+2026-10-26,Library,8,22.0,30,150,RandomForest
+2026-10-26,Library,9,52.0,43,150,RandomForest
+2026-10-26,Library,10,68.0,63,150,RandomForest
+2026-10-26,Library,11,78.0,82,150,RandomForest
+2026-10-26,Library,12,78.0,75,150,RandomForest
+2026-10-26,Library,13,61.0,60,150,RandomForest
+2026-10-26,Library,14,87.0,75,150,RandomForest
+2026-10-26,Library,15,93.0,92,150,RandomForest
+2026-10-26,Library,16,109.0,103,150,RandomForest
+2026-10-26,Library,17,80.0,100,150,RandomForest
+2026-10-27,Food Canteen,8,26.0,24,90,RandomForest
+2026-10-27,Food Canteen,9,29.0,34,90,RandomForest
+2026-10-27,Food Canteen,10,27.0,31,90,RandomForest
+2026-10-27,Food Canteen,11,44.0,45,90,RandomForest
+2026-10-27,Food Canteen,12,72.0,77,90,RandomForest
+2026-10-27,Food Canteen,13,85.0,88,90,RandomForest
+2026-10-27,Food Canteen,14,48.0,55,90,RandomForest
+2026-10-27,Food Canteen,15,31.0,34,90,RandomForest
+2026-10-27,Food Canteen,16,64.0,61,90,RandomForest
+2026-10-27,Food Canteen,17,56.0,52,90,RandomForest
+2026-10-27,Fruit Canteen,10,13.0,11,30,RandomForest
+2026-10-27,Fruit Canteen,11,12.0,15,30,RandomForest
+2026-10-27,Fruit Canteen,12,19.0,20,30,RandomForest
+2026-10-27,Fruit Canteen,13,19.0,18,30,RandomForest
+2026-10-27,Fruit Canteen,14,27.0,21,30,RandomForest
+2026-10-27,Fruit Canteen,15,24.0,25,30,RandomForest
+2026-10-27,Fruit Canteen,16,23.0,21,30,RandomForest
+2026-10-27,Fruit Canteen,17,19.0,16,30,RandomForest
+2026-10-27,Library,8,39.0,34,150,RandomForest
+2026-10-27,Library,9,58.0,53,150,RandomForest
+2026-10-27,Library,10,71.0,78,150,RandomForest
+2026-10-27,Library,11,94.0,82,150,RandomForest
+2026-10-27,Library,12,76.0,81,150,RandomForest
+2026-10-27,Library,13,63.0,67,150,RandomForest
+2026-10-27,Library,14,92.0,87,150,RandomForest
+2026-10-27,Library,15,109.0,109,150,RandomForest
+2026-10-27,Library,16,106.0,115,150,RandomForest
+2026-10-27,Library,17,102.0,104,150,RandomForest
+2026-10-28,Food Canteen,8,19.0,23,90,RandomForest
+2026-10-28,Food Canteen,9,31.0,35,90,RandomForest
+2026-10-28,Food Canteen,10,30.0,30,90,RandomForest
+2026-10-28,Food Canteen,11,34.0,45,90,RandomForest
+2026-10-28,Food Canteen,12,73.0,76,90,RandomForest
+2026-10-28,Food Canteen,13,87.0,87,90,RandomForest
+2026-10-28,Food Canteen,14,57.0,55,90,RandomForest
+2026-10-28,Food Canteen,15,37.0,35,90,RandomForest
+2026-10-28,Food Canteen,16,62.0,61,90,RandomForest
+2026-10-28,Food Canteen,17,39.0,50,90,RandomForest
+2026-10-28,Fruit Canteen,10,12.0,11,30,RandomForest
+2026-10-28,Fruit Canteen,11,19.0,15,30,RandomForest
+2026-10-28,Fruit Canteen,12,20.0,20,30,RandomForest
+2026-10-28,Fruit Canteen,13,17.0,18,30,RandomForest
+2026-10-28,Fruit Canteen,14,27.0,21,30,RandomForest
+2026-10-28,Fruit Canteen,15,25.0,25,30,RandomForest
+2026-10-28,Fruit Canteen,16,22.0,22,30,RandomForest
+2026-10-28,Fruit Canteen,17,20.0,16,30,RandomForest
+2026-10-28,Library,8,36.0,37,150,RandomForest
+2026-10-28,Library,9,47.0,54,150,RandomForest
+2026-10-28,Library,10,59.0,78,150,RandomForest
+2026-10-28,Library,11,103.0,100,150,RandomForest
+2026-10-28,Library,12,83.0,85,150,RandomForest
+2026-10-28,Library,13,59.0,69,150,RandomForest
+2026-10-28,Library,14,96.0,95,150,RandomForest
+2026-10-28,Library,15,112.0,108,150,RandomForest
+2026-10-28,Library,16,125.0,117,150,RandomForest
+2026-10-28,Library,17,118.0,106,150,RandomForest
+2026-10-29,Food Canteen,8,27.0,24,90,RandomForest
+2026-10-29,Food Canteen,9,36.0,35,90,RandomForest
+2026-10-29,Food Canteen,10,32.0,29,90,RandomForest
+2026-10-29,Food Canteen,11,47.0,45,90,RandomForest
+2026-10-29,Food Canteen,12,85.0,78,90,RandomForest
+2026-10-29,Food Canteen,13,99.0,88,90,RandomForest
+2026-10-29,Food Canteen,14,54.0,56,90,RandomForest
+2026-10-29,Food Canteen,15,25.0,35,90,RandomForest
+2026-10-29,Food Canteen,16,63.0,63,90,RandomForest
+2026-10-29,Food Canteen,17,54.0,53,90,RandomForest
+2026-10-29,Fruit Canteen,10,9.0,11,30,RandomForest
+2026-10-29,Fruit Canteen,11,17.0,15,30,RandomForest
+2026-10-29,Fruit Canteen,12,18.0,20,30,RandomForest
+2026-10-29,Fruit Canteen,13,20.0,17,30,RandomForest
+2026-10-29,Fruit Canteen,14,23.0,21,30,RandomForest
+2026-10-29,Fruit Canteen,15,25.0,25,30,RandomForest
+2026-10-29,Fruit Canteen,16,22.0,21,30,RandomForest
+2026-10-29,Fruit Canteen,17,20.0,16,30,RandomForest
+2026-10-29,Library,8,46.0,37,150,RandomForest
+2026-10-29,Library,9,60.0,56,150,RandomForest
+2026-10-29,Library,10,75.0,77,150,RandomForest
+2026-10-29,Library,11,105.0,101,150,RandomForest
+2026-10-29,Library,12,98.0,86,150,RandomForest
+2026-10-29,Library,13,63.0,74,150,RandomForest
+2026-10-29,Library,14,108.0,95,150,RandomForest
+2026-10-29,Library,15,99.0,109,150,RandomForest
+2026-10-29,Library,16,134.0,121,150,RandomForest
+2026-10-29,Library,17,113.0,114,150,RandomForest
+2026-10-30,Food Canteen,8,24.0,21,90,RandomForest
+2026-10-30,Food Canteen,9,30.0,31,90,RandomForest
+2026-10-30,Food Canteen,10,31.0,28,90,RandomForest
+2026-10-30,Food Canteen,11,48.0,42,90,RandomForest
+2026-10-30,Food Canteen,12,73.0,70,90,RandomForest
+2026-10-30,Food Canteen,13,80.0,78,90,RandomForest
+2026-10-30,Food Canteen,14,58.0,50,90,RandomForest
+2026-10-30,Food Canteen,15,33.0,32,90,RandomForest
+2026-10-30,Food Canteen,16,53.0,56,90,RandomForest
+2026-10-30,Food Canteen,17,45.0,47,90,RandomForest
+2026-10-30,Fruit Canteen,10,10.0,10,30,RandomForest
+2026-10-30,Fruit Canteen,11,15.0,15,30,RandomForest
+2026-10-30,Fruit Canteen,12,16.0,20,30,RandomForest
+2026-10-30,Fruit Canteen,13,17.0,17,30,RandomForest
+2026-10-30,Fruit Canteen,14,20.0,20,30,RandomForest
+2026-10-30,Fruit Canteen,15,24.0,23,30,RandomForest
+2026-10-30,Fruit Canteen,16,20.0,20,30,RandomForest
+2026-10-30,Fruit Canteen,17,17.0,17,30,RandomForest
+2026-10-30,Library,8,31.0,31,150,RandomForest
+2026-10-30,Library,9,55.0,51,150,RandomForest
+2026-10-30,Library,10,76.0,72,150,RandomForest
+2026-10-30,Library,11,94.0,89,150,RandomForest
+2026-10-30,Library,12,70.0,81,150,RandomForest
+2026-10-30,Library,13,65.0,65,150,RandomForest
+2026-10-30,Library,14,79.0,86,150,RandomForest
+2026-10-30,Library,15,105.0,102,150,RandomForest
+2026-10-30,Library,16,116.0,104,150,RandomForest
+2026-10-30,Library,17,101.0,103,150,RandomForest
+2026-10-31,Food Canteen,9,23.0,22,90,RandomForest
+2026-10-31,Food Canteen,10,20.0,20,90,RandomForest
+2026-10-31,Food Canteen,11,33.0,30,90,RandomForest
+2026-10-31,Food Canteen,12,53.0,51,90,RandomForest
+2026-10-31,Food Canteen,13,58.0,61,90,RandomForest
+2026-10-31,Food Canteen,14,36.0,42,90,RandomForest
+2026-10-31,Food Canteen,15,32.0,28,90,RandomForest
+2026-10-31,Food Canteen,16,39.0,41,90,RandomForest
+2026-10-31,Fruit Canteen,10,4.0,7,30,RandomForest
+2026-10-31,Fruit Canteen,11,10.0,12,30,RandomForest
+2026-10-31,Fruit Canteen,12,17.0,15,30,RandomForest
+2026-10-31,Fruit Canteen,13,13.0,15,30,RandomForest
+2026-10-31,Fruit Canteen,14,18.0,17,30,RandomForest
+2026-10-31,Fruit Canteen,15,18.0,19,30,RandomForest
+2026-10-31,Library,8,19.0,28,150,RandomForest
+2026-10-31,Library,9,37.0,39,150,RandomForest
+2026-10-31,Library,10,56.0,59,150,RandomForest
+2026-10-31,Library,11,66.0,69,150,RandomForest
+2026-10-31,Library,12,54.0,65,150,RandomForest
+2026-10-31,Library,13,47.0,52,150,RandomForest
+2026-10-31,Library,14,74.0,65,150,RandomForest
+2026-10-31,Library,15,78.0,77,150,RandomForest
+2026-10-31,Library,16,80.0,91,150,RandomForest
+2026-10-31,Library,17,68.0,84,150,RandomForest
+2026-11-01,Food Canteen,9,17.0,16,90,RandomForest
+2026-11-01,Food Canteen,10,11.0,14,90,RandomForest
+2026-11-01,Food Canteen,11,12.0,23,90,RandomForest
+2026-11-01,Food Canteen,12,33.0,34,90,RandomForest
+2026-11-01,Food Canteen,13,35.0,41,90,RandomForest
+2026-11-01,Food Canteen,14,27.0,26,90,RandomForest
+2026-11-01,Food Canteen,15,19.0,16,90,RandomForest
+2026-11-01,Food Canteen,16,18.0,27,90,RandomForest
+2026-11-01,Fruit Canteen,10,7.0,8,30,RandomForest
+2026-11-01,Fruit Canteen,11,6.0,9,30,RandomForest
+2026-11-01,Fruit Canteen,12,13.0,10,30,RandomForest
+2026-11-01,Fruit Canteen,13,13.0,11,30,RandomForest
+2026-11-01,Fruit Canteen,14,12.0,12,30,RandomForest
+2026-11-01,Fruit Canteen,15,13.0,14,30,RandomForest
+2026-11-01,Library,8,17.0,19,150,RandomForest
+2026-11-01,Library,9,28.0,31,150,RandomForest
+2026-11-01,Library,10,47.0,45,150,RandomForest
+2026-11-01,Library,11,60.0,55,150,RandomForest
+2026-11-01,Library,12,51.0,51,150,RandomForest
+2026-11-01,Library,13,45.0,44,150,RandomForest
+2026-11-01,Library,14,60.0,54,150,RandomForest
+2026-11-01,Library,15,56.0,61,150,RandomForest
+2026-11-01,Library,16,69.0,64,150,RandomForest
+2026-11-01,Library,17,63.0,61,150,RandomForest
+2026-11-02,Food Canteen,8,26.0,22,90,RandomForest
+2026-11-02,Food Canteen,9,29.0,33,90,RandomForest
+2026-11-02,Food Canteen,10,23.0,25,90,RandomForest
+2026-11-02,Food Canteen,11,32.0,40,90,RandomForest
+2026-11-02,Food Canteen,12,70.0,70,90,RandomForest
+2026-11-02,Food Canteen,13,78.0,77,90,RandomForest
+2026-11-02,Food Canteen,14,54.0,50,90,RandomForest
+2026-11-02,Food Canteen,15,32.0,32,90,RandomForest
+2026-11-02,Food Canteen,16,56.0,56,90,RandomForest
+2026-11-02,Food Canteen,17,52.0,47,90,RandomForest
+2026-11-02,Fruit Canteen,10,10.0,10,30,RandomForest
+2026-11-02,Fruit Canteen,11,18.0,15,30,RandomForest
+2026-11-02,Fruit Canteen,12,21.0,19,30,RandomForest
+2026-11-02,Fruit Canteen,13,17.0,18,30,RandomForest
+2026-11-02,Fruit Canteen,14,19.0,21,30,RandomForest
+2026-11-02,Fruit Canteen,15,25.0,23,30,RandomForest
+2026-11-02,Fruit Canteen,16,20.0,21,30,RandomForest
+2026-11-02,Fruit Canteen,17,14.0,16,30,RandomForest
+2026-11-02,Library,8,33.0,33,150,RandomForest
+2026-11-02,Library,9,56.0,50,150,RandomForest
+2026-11-02,Library,10,71.0,64,150,RandomForest
+2026-11-02,Library,11,71.0,84,150,RandomForest
+2026-11-02,Library,12,59.0,77,150,RandomForest
+2026-11-02,Library,13,60.0,61,150,RandomForest
+2026-11-02,Library,14,70.0,77,150,RandomForest
+2026-11-02,Library,15,86.0,93,150,RandomForest
+2026-11-02,Library,16,93.0,107,150,RandomForest
+2026-11-02,Library,17,85.0,101,150,RandomForest
+2026-11-03,Food Canteen,8,15.0,24,90,RandomForest
+2026-11-03,Food Canteen,9,32.0,34,90,RandomForest
+2026-11-03,Food Canteen,10,30.0,31,90,RandomForest
+2026-11-03,Food Canteen,11,40.0,43,90,RandomForest
+2026-11-03,Food Canteen,12,76.0,74,90,RandomForest
+2026-11-03,Food Canteen,13,88.0,87,90,RandomForest
+2026-11-03,Food Canteen,14,59.0,54,90,RandomForest
+2026-11-03,Food Canteen,15,42.0,34,90,RandomForest
+2026-11-03,Food Canteen,16,58.0,60,90,RandomForest
+2026-11-03,Food Canteen,17,52.0,52,90,RandomForest
+2026-11-03,Fruit Canteen,10,12.0,11,30,RandomForest
+2026-11-03,Fruit Canteen,11,16.0,15,30,RandomForest
+2026-11-03,Fruit Canteen,12,23.0,20,30,RandomForest
+2026-11-03,Fruit Canteen,13,14.0,18,30,RandomForest
+2026-11-03,Fruit Canteen,14,22.0,22,30,RandomForest
+2026-11-03,Fruit Canteen,15,25.0,24,30,RandomForest
+2026-11-03,Fruit Canteen,16,21.0,21,30,RandomForest
+2026-11-03,Fruit Canteen,17,13.0,17,30,RandomForest
+2026-11-03,Library,8,45.0,33,150,RandomForest
+2026-11-03,Library,9,63.0,52,150,RandomForest
+2026-11-03,Library,10,87.0,74,150,RandomForest
+2026-11-03,Library,11,108.0,84,150,RandomForest
+2026-11-03,Library,12,99.0,82,150,RandomForest
+2026-11-03,Library,13,73.0,69,150,RandomForest
+2026-11-03,Library,14,92.0,89,150,RandomForest
+2026-11-03,Library,15,97.0,109,150,RandomForest
+2026-11-03,Library,16,119.0,120,150,RandomForest
+2026-11-03,Library,17,114.0,108,150,RandomForest
+2026-11-04,Food Canteen,8,28.0,23,90,RandomForest
+2026-11-04,Food Canteen,9,29.0,35,90,RandomForest
+2026-11-04,Food Canteen,10,24.0,30,90,RandomForest
+2026-11-04,Food Canteen,11,55.0,43,90,RandomForest
+2026-11-04,Food Canteen,12,84.0,73,90,RandomForest
+2026-11-04,Food Canteen,13,87.0,87,90,RandomForest
+2026-11-04,Food Canteen,14,52.0,54,90,RandomForest
+2026-11-04,Food Canteen,15,38.0,35,90,RandomForest
+2026-11-04,Food Canteen,16,59.0,60,90,RandomForest
+2026-11-04,Food Canteen,17,53.0,50,90,RandomForest
+2026-11-04,Fruit Canteen,10,10.0,12,30,RandomForest
+2026-11-04,Fruit Canteen,11,18.0,16,30,RandomForest
+2026-11-04,Fruit Canteen,12,24.0,20,30,RandomForest
+2026-11-04,Fruit Canteen,13,18.0,18,30,RandomForest
+2026-11-04,Fruit Canteen,14,19.0,22,30,RandomForest
+2026-11-04,Fruit Canteen,15,25.0,25,30,RandomForest
+2026-11-04,Fruit Canteen,16,25.0,21,30,RandomForest
+2026-11-04,Fruit Canteen,17,17.0,18,30,RandomForest
+2026-11-04,Library,8,31.0,36,150,RandomForest
+2026-11-04,Library,9,66.0,53,150,RandomForest
+2026-11-04,Library,10,79.0,75,150,RandomForest
+2026-11-04,Library,11,88.0,101,150,RandomForest
+2026-11-04,Library,12,72.0,86,150,RandomForest
+2026-11-04,Library,13,74.0,72,150,RandomForest
+2026-11-04,Library,14,97.0,97,150,RandomForest
+2026-11-04,Library,15,106.0,109,150,RandomForest
+2026-11-04,Library,16,122.0,122,150,RandomForest
+2026-11-04,Library,17,107.0,108,150,RandomForest
+2026-11-05,Food Canteen,8,25.0,24,90,RandomForest
+2026-11-05,Food Canteen,9,35.0,36,90,RandomForest
+2026-11-05,Food Canteen,10,36.0,28,90,RandomForest
+2026-11-05,Food Canteen,11,48.0,43,90,RandomForest
+2026-11-05,Food Canteen,12,80.0,77,90,RandomForest
+2026-11-05,Food Canteen,13,89.0,88,90,RandomForest
+2026-11-05,Food Canteen,14,52.0,55,90,RandomForest
+2026-11-05,Food Canteen,15,39.0,35,90,RandomForest
+2026-11-05,Food Canteen,16,65.0,63,90,RandomForest
+2026-11-05,Food Canteen,17,51.0,52,90,RandomForest
+2026-11-05,Fruit Canteen,10,11.0,12,30,RandomForest
+2026-11-05,Fruit Canteen,11,14.0,16,30,RandomForest
+2026-11-05,Fruit Canteen,12,19.0,20,30,RandomForest
+2026-11-05,Fruit Canteen,13,20.0,19,30,RandomForest
+2026-11-05,Fruit Canteen,14,21.0,22,30,RandomForest
+2026-11-05,Fruit Canteen,15,24.0,26,30,RandomForest
+2026-11-05,Fruit Canteen,16,20.0,20,30,RandomForest
+2026-11-05,Fruit Canteen,17,18.0,17,30,RandomForest
+2026-11-05,Library,8,33.0,36,150,RandomForest
+2026-11-05,Library,9,59.0,53,150,RandomForest
+2026-11-05,Library,10,75.0,76,150,RandomForest
+2026-11-05,Library,11,101.0,102,150,RandomForest
+2026-11-05,Library,12,93.0,88,150,RandomForest
+2026-11-05,Library,13,80.0,74,150,RandomForest
+2026-11-05,Library,14,112.0,98,150,RandomForest
+2026-11-05,Library,15,114.0,111,150,RandomForest
+2026-11-05,Library,16,114.0,125,150,RandomForest
+2026-11-05,Library,17,117.0,113,150,RandomForest
+2026-11-06,Food Canteen,8,22.0,21,90,RandomForest
+2026-11-06,Food Canteen,9,31.0,32,90,RandomForest
+2026-11-06,Food Canteen,10,23.0,26,90,RandomForest
+2026-11-06,Food Canteen,11,43.0,42,90,RandomForest
+2026-11-06,Food Canteen,12,64.0,70,90,RandomForest
+2026-11-06,Food Canteen,13,70.0,79,90,RandomForest
+2026-11-06,Food Canteen,14,46.0,52,90,RandomForest
+2026-11-06,Food Canteen,15,25.0,31,90,RandomForest
+2026-11-06,Food Canteen,16,54.0,57,90,RandomForest
+2026-11-06,Food Canteen,17,43.0,46,90,RandomForest
+2026-11-06,Fruit Canteen,10,13.0,10,30,RandomForest
+2026-11-06,Fruit Canteen,11,14.0,16,30,RandomForest
+2026-11-06,Fruit Canteen,12,19.0,20,30,RandomForest
+2026-11-06,Fruit Canteen,13,20.0,18,30,RandomForest
+2026-11-06,Fruit Canteen,14,23.0,21,30,RandomForest
+2026-11-06,Fruit Canteen,15,21.0,22,30,RandomForest
+2026-11-06,Fruit Canteen,16,22.0,20,30,RandomForest
+2026-11-06,Fruit Canteen,17,13.0,17,30,RandomForest
+2026-11-06,Library,8,37.0,32,150,RandomForest
+2026-11-06,Library,9,52.0,52,150,RandomForest
+2026-11-06,Library,10,77.0,73,150,RandomForest
+2026-11-06,Library,11,101.0,91,150,RandomForest
+2026-11-06,Library,12,88.0,80,150,RandomForest
+2026-11-06,Library,13,71.0,62,150,RandomForest
+2026-11-06,Library,14,95.0,87,150,RandomForest
+2026-11-06,Library,15,105.0,105,150,RandomForest
+2026-11-06,Library,16,117.0,111,150,RandomForest
+2026-11-06,Library,17,104.0,106,150,RandomForest
+2026-11-07,Food Canteen,9,20.0,22,90,RandomForest
+2026-11-07,Food Canteen,10,17.0,19,90,RandomForest
+2026-11-07,Food Canteen,11,29.0,31,90,RandomForest
+2026-11-07,Food Canteen,12,49.0,53,90,RandomForest
+2026-11-07,Food Canteen,13,58.0,61,90,RandomForest
+2026-11-07,Food Canteen,14,42.0,43,90,RandomForest
+2026-11-07,Food Canteen,15,24.0,28,90,RandomForest
+2026-11-07,Food Canteen,16,35.0,43,90,RandomForest
+2026-11-07,Fruit Canteen,10,9.0,7,30,RandomForest
+2026-11-07,Fruit Canteen,11,10.0,12,30,RandomForest
+2026-11-07,Fruit Canteen,12,16.0,15,30,RandomForest
+2026-11-07,Fruit Canteen,13,14.0,15,30,RandomForest
+2026-11-07,Fruit Canteen,14,19.0,17,30,RandomForest
+2026-11-07,Fruit Canteen,15,19.0,19,30,RandomForest
+2026-11-07,Library,8,33.0,27,150,RandomForest
+2026-11-07,Library,9,59.0,39,150,RandomForest
+2026-11-07,Library,10,53.0,59,150,RandomForest
+2026-11-07,Library,11,58.0,69,150,RandomForest
+2026-11-07,Library,12,58.0,62,150,RandomForest
+2026-11-07,Library,13,51.0,52,150,RandomForest
+2026-11-07,Library,14,61.0,67,150,RandomForest
+2026-11-07,Library,15,71.0,76,150,RandomForest
+2026-11-07,Library,16,81.0,90,150,RandomForest
+2026-11-07,Library,17,81.0,83,150,RandomForest
+2026-11-08,Food Canteen,9,13.0,16,90,RandomForest
+2026-11-08,Food Canteen,10,9.0,15,90,RandomForest
+2026-11-08,Food Canteen,11,12.0,24,90,RandomForest
+2026-11-08,Food Canteen,12,40.0,34,90,RandomForest
+2026-11-08,Food Canteen,13,39.0,41,90,RandomForest
+2026-11-08,Food Canteen,14,29.0,26,90,RandomForest
+2026-11-08,Food Canteen,15,21.0,18,90,RandomForest
+2026-11-08,Food Canteen,16,23.0,27,90,RandomForest
+2026-11-08,Fruit Canteen,10,10.0,8,30,RandomForest
+2026-11-08,Fruit Canteen,11,9.0,9,30,RandomForest
+2026-11-08,Fruit Canteen,12,10.0,11,30,RandomForest
+2026-11-08,Fruit Canteen,13,9.0,11,30,RandomForest
+2026-11-08,Fruit Canteen,14,12.0,13,30,RandomForest
+2026-11-08,Fruit Canteen,15,17.0,14,30,RandomForest
+2026-11-08,Library,8,20.0,20,150,RandomForest
+2026-11-08,Library,9,22.0,30,150,RandomForest
+2026-11-08,Library,10,54.0,45,150,RandomForest
+2026-11-08,Library,11,59.0,56,150,RandomForest
+2026-11-08,Library,12,45.0,52,150,RandomForest
+2026-11-08,Library,13,42.0,44,150,RandomForest
+2026-11-08,Library,14,60.0,54,150,RandomForest
+2026-11-08,Library,15,63.0,62,150,RandomForest
+2026-11-08,Library,16,79.0,65,150,RandomForest
+2026-11-08,Library,17,83.0,62,150,RandomForest
+2026-11-09,Food Canteen,8,31.0,22,90,RandomForest
+2026-11-09,Food Canteen,9,35.0,33,90,RandomForest
+2026-11-09,Food Canteen,10,28.0,25,90,RandomForest
+2026-11-09,Food Canteen,11,38.0,41,90,RandomForest
+2026-11-09,Food Canteen,12,71.0,72,90,RandomForest
+2026-11-09,Food Canteen,13,77.0,80,90,RandomForest
+2026-11-09,Food Canteen,14,55.0,51,90,RandomForest
+2026-11-09,Food Canteen,15,36.0,31,90,RandomForest
+2026-11-09,Food Canteen,16,55.0,57,90,RandomForest
+2026-11-09,Food Canteen,17,55.0,45,90,RandomForest
+2026-11-09,Fruit Canteen,10,11.0,10,30,RandomForest
+2026-11-09,Fruit Canteen,11,16.0,14,30,RandomForest
+2026-11-09,Fruit Canteen,12,19.0,18,30,RandomForest
+2026-11-09,Fruit Canteen,13,18.0,18,30,RandomForest
+2026-11-09,Fruit Canteen,14,19.0,21,30,RandomForest
+2026-11-09,Fruit Canteen,15,23.0,23,30,RandomForest
+2026-11-09,Fruit Canteen,16,21.0,21,30,RandomForest
+2026-11-09,Fruit Canteen,17,14.0,16,30,RandomForest
+2026-11-09,Library,8,33.0,33,150,RandomForest
+2026-11-09,Library,9,59.0,50,150,RandomForest
+2026-11-09,Library,10,77.0,65,150,RandomForest
+2026-11-09,Library,11,86.0,83,150,RandomForest
+2026-11-09,Library,12,96.0,80,150,RandomForest
+2026-11-09,Library,13,61.0,60,150,RandomForest
+2026-11-09,Library,14,89.0,80,150,RandomForest
+2026-11-09,Library,15,93.0,93,150,RandomForest
+2026-11-09,Library,16,111.0,106,150,RandomForest
+2026-11-09,Library,17,96.0,100,150,RandomForest
+2026-11-10,Food Canteen,8,19.0,23,90,RandomForest
+2026-11-10,Food Canteen,9,40.0,34,90,RandomForest
+2026-11-10,Food Canteen,10,28.0,29,90,RandomForest
+2026-11-10,Food Canteen,11,46.0,43,90,RandomForest
+2026-11-10,Food Canteen,12,75.0,72,90,RandomForest
+2026-11-10,Food Canteen,13,84.0,85,90,RandomForest
+2026-11-10,Food Canteen,14,58.0,55,90,RandomForest
+2026-11-10,Food Canteen,15,41.0,34,90,RandomForest
+2026-11-10,Food Canteen,16,51.0,59,90,RandomForest
+2026-11-10,Food Canteen,17,50.0,52,90,RandomForest
+2026-11-10,Fruit Canteen,10,10.0,11,30,RandomForest
+2026-11-10,Fruit Canteen,11,17.0,16,30,RandomForest
+2026-11-10,Fruit Canteen,12,20.0,20,30,RandomForest
+2026-11-10,Fruit Canteen,13,22.0,19,30,RandomForest
+2026-11-10,Fruit Canteen,14,23.0,21,30,RandomForest
+2026-11-10,Fruit Canteen,15,27.0,25,30,RandomForest
+2026-11-10,Fruit Canteen,16,18.0,21,30,RandomForest
+2026-11-10,Fruit Canteen,17,16.0,18,30,RandomForest
+2026-11-10,Library,8,43.0,33,150,RandomForest
+2026-11-10,Library,9,55.0,51,150,RandomForest
+2026-11-10,Library,10,58.0,77,150,RandomForest
+2026-11-10,Library,11,92.0,84,150,RandomForest
+2026-11-10,Library,12,77.0,83,150,RandomForest
+2026-11-10,Library,13,66.0,68,150,RandomForest
+2026-11-10,Library,14,102.0,89,150,RandomForest
+2026-11-10,Library,15,92.0,109,150,RandomForest
+2026-11-10,Library,16,113.0,122,150,RandomForest
+2026-11-10,Library,17,115.0,110,150,RandomForest
+2026-11-11,Food Canteen,8,19.0,22,90,RandomForest
+2026-11-11,Food Canteen,9,33.0,34,90,RandomForest
+2026-11-11,Food Canteen,10,24.0,28,90,RandomForest
+2026-11-11,Food Canteen,11,49.0,43,90,RandomForest
+2026-11-11,Food Canteen,12,75.0,72,90,RandomForest
+2026-11-11,Food Canteen,13,81.0,85,90,RandomForest
+2026-11-11,Food Canteen,14,58.0,54,90,RandomForest
+2026-11-11,Food Canteen,15,32.0,35,90,RandomForest
+2026-11-11,Food Canteen,16,56.0,60,90,RandomForest
+2026-11-11,Food Canteen,17,54.0,50,90,RandomForest
+2026-11-11,Fruit Canteen,10,11.0,11,30,RandomForest
+2026-11-11,Fruit Canteen,11,12.0,16,30,RandomForest
+2026-11-11,Fruit Canteen,12,17.0,21,30,RandomForest
+2026-11-11,Fruit Canteen,13,21.0,20,30,RandomForest
+2026-11-11,Fruit Canteen,14,18.0,22,30,RandomForest
+2026-11-11,Fruit Canteen,15,24.0,25,30,RandomForest
+2026-11-11,Fruit Canteen,16,20.0,21,30,RandomForest
+2026-11-11,Fruit Canteen,17,16.0,18,30,RandomForest
+2026-11-11,Library,8,44.0,35,150,RandomForest
+2026-11-11,Library,9,47.0,54,150,RandomForest
+2026-11-11,Library,10,68.0,79,150,RandomForest
+2026-11-11,Library,11,83.0,99,150,RandomForest
+2026-11-11,Library,12,103.0,89,150,RandomForest
+2026-11-11,Library,13,68.0,72,150,RandomForest
+2026-11-11,Library,14,93.0,96,150,RandomForest
+2026-11-11,Library,15,97.0,111,150,RandomForest
+2026-11-11,Library,16,121.0,125,150,RandomForest
+2026-11-11,Library,17,94.0,109,150,RandomForest
+2026-11-12,Food Canteen,8,30.0,25,90,RandomForest
+2026-11-12,Food Canteen,9,37.0,37,90,RandomForest
+2026-11-12,Food Canteen,10,38.0,27,90,RandomForest
+2026-11-12,Food Canteen,11,43.0,45,90,RandomForest
+2026-11-12,Food Canteen,12,85.0,78,90,RandomForest
+2026-11-12,Food Canteen,13,91.0,90,90,RandomForest
+2026-11-12,Food Canteen,14,65.0,56,90,RandomForest
+2026-11-12,Food Canteen,15,41.0,36,90,RandomForest
+2026-11-12,Food Canteen,16,73.0,63,90,RandomForest
+2026-11-12,Food Canteen,17,58.0,54,90,RandomForest
+2026-11-12,Fruit Canteen,10,10.0,11,30,RandomForest
+2026-11-12,Fruit Canteen,11,15.0,16,30,RandomForest
+2026-11-12,Fruit Canteen,12,19.0,21,30,RandomForest
+2026-11-12,Fruit Canteen,13,22.0,19,30,RandomForest
+2026-11-12,Fruit Canteen,14,24.0,21,30,RandomForest
+2026-11-12,Fruit Canteen,15,21.0,26,30,RandomForest
+2026-11-12,Fruit Canteen,16,21.0,22,30,RandomForest
+2026-11-12,Fruit Canteen,17,18.0,17,30,RandomForest
+2026-11-12,Library,8,35.0,36,150,RandomForest
+2026-11-12,Library,9,67.0,56,150,RandomForest
+2026-11-12,Library,10,85.0,79,150,RandomForest
+2026-11-12,Library,11,93.0,100,150,RandomForest
+2026-11-12,Library,12,82.0,90,150,RandomForest
+2026-11-12,Library,13,69.0,73,150,RandomForest
+2026-11-12,Library,14,102.0,96,150,RandomForest
+2026-11-12,Library,15,120.0,112,150,RandomForest
+2026-11-12,Library,16,126.0,125,150,RandomForest
+2026-11-12,Library,17,102.0,111,150,RandomForest
+2026-11-13,Food Canteen,8,26.0,22,90,RandomForest
+2026-11-13,Food Canteen,9,30.0,32,90,RandomForest
+2026-11-13,Food Canteen,10,23.0,26,90,RandomForest
+2026-11-13,Food Canteen,11,47.0,43,90,RandomForest
+2026-11-13,Food Canteen,12,83.0,71,90,RandomForest
+2026-11-13,Food Canteen,13,88.0,80,90,RandomForest
+2026-11-13,Food Canteen,14,50.0,52,90,RandomForest
+2026-11-13,Food Canteen,15,44.0,33,90,RandomForest
+2026-11-13,Food Canteen,16,63.0,57,90,RandomForest
+2026-11-13,Food Canteen,17,53.0,46,90,RandomForest
+2026-11-13,Fruit Canteen,10,10.0,10,30,RandomForest
+2026-11-13,Fruit Canteen,11,15.0,15,30,RandomForest
+2026-11-13,Fruit Canteen,12,19.0,20,30,RandomForest
+2026-11-13,Fruit Canteen,13,16.0,19,30,RandomForest
+2026-11-13,Fruit Canteen,14,19.0,21,30,RandomForest
+2026-11-13,Fruit Canteen,15,21.0,22,30,RandomForest
+2026-11-13,Fruit Canteen,16,23.0,21,30,RandomForest
+2026-11-13,Fruit Canteen,17,18.0,17,30,RandomForest
+2026-11-13,Library,8,36.0,31,150,RandomForest
+2026-11-13,Library,9,60.0,54,150,RandomForest
+2026-11-13,Library,10,76.0,73,150,RandomForest
+2026-11-13,Library,11,95.0,90,150,RandomForest
+2026-11-13,Library,12,74.0,81,150,RandomForest
+2026-11-13,Library,13,65.0,62,150,RandomForest
+2026-11-13,Library,14,79.0,87,150,RandomForest
+2026-11-13,Library,15,100.0,106,150,RandomForest
+2026-11-13,Library,16,110.0,111,150,RandomForest
+2026-11-13,Library,17,106.0,106,150,RandomForest
+2026-11-14,Food Canteen,9,16.0,22,90,RandomForest
+2026-11-14,Food Canteen,10,20.0,19,90,RandomForest
+2026-11-14,Food Canteen,11,28.0,31,90,RandomForest
+2026-11-14,Food Canteen,12,56.0,53,90,RandomForest
+2026-11-14,Food Canteen,13,60.0,64,90,RandomForest
+2026-11-14,Food Canteen,14,29.0,43,90,RandomForest
+2026-11-14,Food Canteen,15,20.0,27,90,RandomForest
+2026-11-14,Food Canteen,16,38.0,44,90,RandomForest
+2026-11-14,Fruit Canteen,10,6.0,7,30,RandomForest
+2026-11-14,Fruit Canteen,11,12.0,11,30,RandomForest
+2026-11-14,Fruit Canteen,12,13.0,15,30,RandomForest
+2026-11-14,Fruit Canteen,13,15.0,15,30,RandomForest
+2026-11-14,Fruit Canteen,14,17.0,16,30,RandomForest
+2026-11-14,Fruit Canteen,15,22.0,19,30,RandomForest
+2026-11-14,Library,8,18.0,27,150,RandomForest
+2026-11-14,Library,9,41.0,38,150,RandomForest
+2026-11-14,Library,10,52.0,56,150,RandomForest
+2026-11-14,Library,11,64.0,72,150,RandomForest
+2026-11-14,Library,12,54.0,63,150,RandomForest
+2026-11-14,Library,13,44.0,52,150,RandomForest
+2026-11-14,Library,14,67.0,67,150,RandomForest
+2026-11-14,Library,15,76.0,75,150,RandomForest
+2026-11-14,Library,16,102.0,84,150,RandomForest
+2026-11-14,Library,17,83.0,80,150,RandomForest
+2026-11-15,Food Canteen,9,17.0,16,90,RandomForest
+2026-11-15,Food Canteen,10,9.0,15,90,RandomForest
+2026-11-15,Food Canteen,11,14.0,24,90,RandomForest
+2026-11-15,Food Canteen,12,36.0,34,90,RandomForest
+2026-11-15,Food Canteen,13,39.0,44,90,RandomForest
+2026-11-15,Food Canteen,14,25.0,25,90,RandomForest
+2026-11-15,Food Canteen,15,18.0,19,90,RandomForest
+2026-11-15,Food Canteen,16,30.0,26,90,RandomForest
+2026-11-15,Fruit Canteen,10,4.0,6,30,RandomForest
+2026-11-15,Fruit Canteen,11,8.0,8,30,RandomForest
+2026-11-15,Fruit Canteen,12,13.0,11,30,RandomForest
+2026-11-15,Fruit Canteen,13,11.0,10,30,RandomForest
+2026-11-15,Fruit Canteen,14,12.0,12,30,RandomForest
+2026-11-15,Fruit Canteen,15,13.0,14,30,RandomForest
+2026-11-15,Library,8,16.0,20,150,RandomForest
+2026-11-15,Library,9,42.0,31,150,RandomForest
+2026-11-15,Library,10,44.0,46,150,RandomForest
+2026-11-15,Library,11,61.0,58,150,RandomForest
+2026-11-15,Library,12,47.0,53,150,RandomForest
+2026-11-15,Library,13,42.0,43,150,RandomForest
+2026-11-15,Library,14,49.0,54,150,RandomForest
+2026-11-15,Library,15,66.0,65,150,RandomForest
+2026-11-15,Library,16,75.0,68,150,RandomForest
+2026-11-15,Library,17,61.0,66,150,RandomForest
+2026-11-16,Food Canteen,8,21.0,23,90,RandomForest
+2026-11-16,Food Canteen,9,31.0,33,90,RandomForest
+2026-11-16,Food Canteen,10,26.0,27,90,RandomForest
+2026-11-16,Food Canteen,11,37.0,44,90,RandomForest
+2026-11-16,Food Canteen,12,71.0,72,90,RandomForest
+2026-11-16,Food Canteen,13,86.0,81,90,RandomForest
+2026-11-16,Food Canteen,14,49.0,52,90,RandomForest
+2026-11-16,Food Canteen,15,29.0,32,90,RandomForest
+2026-11-16,Food Canteen,16,51.0,57,90,RandomForest
+2026-11-16,Food Canteen,17,47.0,46,90,RandomForest
+2026-11-16,Fruit Canteen,10,6.0,11,30,RandomForest
+2026-11-16,Fruit Canteen,11,11.0,14,30,RandomForest
+2026-11-16,Fruit Canteen,12,20.0,19,30,RandomForest
+2026-11-16,Fruit Canteen,13,19.0,18,30,RandomForest
+2026-11-16,Fruit Canteen,14,22.0,21,30,RandomForest
+2026-11-16,Fruit Canteen,15,22.0,22,30,RandomForest
+2026-11-16,Fruit Canteen,16,17.0,21,30,RandomForest
+2026-11-16,Fruit Canteen,17,15.0,16,30,RandomForest
+2026-11-16,Library,8,31.0,33,150,RandomForest
+2026-11-16,Library,9,54.0,50,150,RandomForest
+2026-11-16,Library,10,74.0,66,150,RandomForest
+2026-11-16,Library,11,81.0,80,150,RandomForest
+2026-11-16,Library,12,84.0,80,150,RandomForest
+2026-11-16,Library,13,64.0,60,150,RandomForest
+2026-11-16,Library,14,84.0,80,150,RandomForest
+2026-11-16,Library,15,82.0,93,150,RandomForest
+2026-11-16,Library,16,99.0,105,150,RandomForest
+2026-11-16,Library,17,91.0,97,150,RandomForest
+2026-11-17,Food Canteen,8,22.0,23,90,RandomForest
+2026-11-17,Food Canteen,9,34.0,37,90,RandomForest
+2026-11-17,Food Canteen,10,32.0,29,90,RandomForest
+2026-11-17,Food Canteen,11,43.0,43,90,RandomForest
+2026-11-17,Food Canteen,12,76.0,73,90,RandomForest
+2026-11-17,Food Canteen,13,80.0,85,90,RandomForest
+2026-11-17,Food Canteen,14,51.0,55,90,RandomForest
+2026-11-17,Food Canteen,15,39.0,33,90,RandomForest
+2026-11-17,Food Canteen,16,51.0,59,90,RandomForest
+2026-11-17,Food Canteen,17,47.0,52,90,RandomForest
+2026-11-17,Fruit Canteen,10,11.0,11,30,RandomForest
+2026-11-17,Fruit Canteen,11,15.0,15,30,RandomForest
+2026-11-17,Fruit Canteen,12,20.0,21,30,RandomForest
+2026-11-17,Fruit Canteen,13,20.0,19,30,RandomForest
+2026-11-17,Fruit Canteen,14,24.0,22,30,RandomForest
+2026-11-17,Fruit Canteen,15,27.0,24,30,RandomForest
+2026-11-17,Fruit Canteen,16,22.0,21,30,RandomForest
+2026-11-17,Fruit Canteen,17,20.0,18,30,RandomForest
+2026-11-17,Library,8,23.0,32,150,RandomForest
+2026-11-17,Library,9,52.0,55,150,RandomForest
+2026-11-17,Library,10,73.0,75,150,RandomForest
+2026-11-17,Library,11,99.0,88,150,RandomForest
+2026-11-17,Library,12,78.0,84,150,RandomForest
+2026-11-17,Library,13,55.0,67,150,RandomForest
+2026-11-17,Library,14,83.0,91,150,RandomForest
+2026-11-17,Library,15,97.0,109,150,RandomForest
+2026-11-17,Library,16,105.0,122,150,RandomForest
+2026-11-17,Library,17,102.0,110,150,RandomForest
+2026-11-18,Food Canteen,8,20.0,23,90,RandomForest
+2026-11-18,Food Canteen,9,30.0,37,90,RandomForest
+2026-11-18,Food Canteen,10,26.0,29,90,RandomForest
+2026-11-18,Food Canteen,11,41.0,44,90,RandomForest
+2026-11-18,Food Canteen,12,77.0,72,90,RandomForest
+2026-11-18,Food Canteen,13,86.0,85,90,RandomForest
+2026-11-18,Food Canteen,14,56.0,55,90,RandomForest
+2026-11-18,Food Canteen,15,37.0,34,90,RandomForest
+2026-11-18,Food Canteen,16,58.0,61,90,RandomForest
+2026-11-18,Food Canteen,17,46.0,51,90,RandomForest
+2026-11-18,Fruit Canteen,10,13.0,11,30,RandomForest
+2026-11-18,Fruit Canteen,11,20.0,15,30,RandomForest
+2026-11-18,Fruit Canteen,12,24.0,22,30,RandomForest
+2026-11-18,Fruit Canteen,13,19.0,20,30,RandomForest
+2026-11-18,Fruit Canteen,14,18.0,22,30,RandomForest
+2026-11-18,Fruit Canteen,15,24.0,24,30,RandomForest
+2026-11-18,Fruit Canteen,16,24.0,21,30,RandomForest
+2026-11-18,Fruit Canteen,17,19.0,18,30,RandomForest
+2026-11-18,Library,8,43.0,35,150,RandomForest
+2026-11-18,Library,9,49.0,56,150,RandomForest
+2026-11-18,Library,10,90.0,77,150,RandomForest
+2026-11-18,Library,11,98.0,98,150,RandomForest
+2026-11-18,Library,12,70.0,88,150,RandomForest
+2026-11-18,Library,13,84.0,68,150,RandomForest
+2026-11-18,Library,14,95.0,96,150,RandomForest
+2026-11-18,Library,15,108.0,111,150,RandomForest
+2026-11-18,Library,16,117.0,122,150,RandomForest
+2026-11-18,Library,17,115.0,108,150,RandomForest

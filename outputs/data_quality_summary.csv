@@ -1,0 +1,2 @@
+rows_before,rows_after,exact_duplicates_removed,rows_changed,change_records,rows_flagged,missing_room_pct,trusted_pct,flagged_pct
+256,256,0,43,43,61,16.40625,76.171875,23.828125

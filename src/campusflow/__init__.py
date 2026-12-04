@@ -1,0 +1,1 @@
+"""CampusFlow timetable analytics package."""

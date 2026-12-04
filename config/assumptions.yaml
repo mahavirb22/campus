@@ -1,0 +1,18 @@
+students_per_division: 66
+students_per_lab_batch: 22
+slot_length_minutes: 60
+day_start: "08:00"
+day_end: "18:00"
+walking_time_minutes:
+  same_room: 0
+  same_wing: 2
+  cross_wing: 6
+  cross_building: 10
+room_capacity:
+  default: 66
+ccs_weights:
+  students_in_class: 0.2
+  transition_load: 0.2
+  btb_penalty: 0.2
+  free_students: 0.2
+  room_density: 0.2

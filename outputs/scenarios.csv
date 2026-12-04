@@ -1,0 +1,1 @@
+scenario_id,created_at,event_id,new_day,new_hour,new_room,valid,reason,before_peak_ccs,after_peak_ccs,delta_peak_ccs,verdict

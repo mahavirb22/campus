@@ -1,0 +1,7 @@
+rule,items
+missing_batch,10
+missing_room,42
+ocr_room_correction,1
+validate_batch,1
+verify_sunday,34
+removed_exact_duplicates,0
