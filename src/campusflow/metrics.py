@@ -3,17 +3,23 @@ import numpy as np
 
 
 def room_features(events, grid):
-    days = 6
+    operational_days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
     rooms = sorted(events.loc[events["room"] != "UNASSIGNED", "room"].unique())
     rows = []
-    available = days * 10
+    operating_hours = 10
+    available = len(operational_days) * operating_hours
+    operational_grid = grid[grid["day"].isin(operational_days)]
     for room in rooms:
-        occupied = grid[grid["room"] == room]
-        active_hours = len(set(zip(occupied["day"], occupied["hour"])))
+        occupied = operational_grid[operational_grid["room"] == room]
+        active_hours = occupied[["day", "hour"]].drop_duplicates().shape[0]
         wing = occupied["wing"].iloc[0] if not occupied.empty else "UNASSIGNED"
-        floor = occupied.merge(events[["room", "floor"]].drop_duplicates(), on="room", how="left")["floor"].iloc[0] if not occupied.empty else "Unknown"
+        floor = events.loc[events["room"] == room, "floor"].dropna().head(1)
+        floor = floor.iloc[0] if not floor.empty else "Unknown"
         peak_share = float(occupied.groupby(["day", "hour"]).size().max() / occupied.shape[0]) if not occupied.empty else 0
         rows.append({"room": room, "utilization": active_hours / available,
+                     "utilization_pct": active_hours / available * 100,
+                     "occupied_room_hours": active_hours,
+                     "available_room_hours": available,
                      "idle_hours": available - active_hours,
                      "peak_hour_share": peak_share,
                      "avg_headcount": occupied["headcount"].mean() if not occupied.empty else 0,
@@ -27,11 +33,8 @@ def room_features(events, grid):
 def division_day_features(events, grid, flows):
     rows = []
     for (division, day), active in events.groupby(["division", "day"]):
-        hours = set()
-        for _, event in active.iterrows():
-            if pd.notna(event["start_hour"]) and pd.notna(event["end_hour"]):
-                hours.update(range(int(event["start_hour"]), int(event["end_hour"])))
-        hours = sorted(hours)
+        occupied = grid[(grid["division"] == division) & (grid["day"] == day)]
+        hours = sorted(occupied["hour"].unique())
         gaps = max(0, len(hours) - 1)
         gaps = sum(1 for h in range(min(hours), max(hours) + 1) if h not in hours) if hours else 0
         longest = 0
@@ -67,55 +70,110 @@ def division_day_features(events, grid, flows):
 
 
 def faculty_features(events):
+    assignments = []
+    for _, event in events.iterrows():
+        if pd.isna(event["start_hour"]) or pd.isna(event["end_hour"]):
+            continue
+        start, end = float(event["start_hour"]), float(event["end_hour"])
+        if end <= start:
+            continue
+        for faculty in {
+            name.strip() for name in str(event["faculty"]).split("/") if name.strip()
+        }:
+            assignments.append({
+                "faculty": faculty,
+                "day": event["day"],
+                "row_id": event["row_id"],
+                "start_hour": start,
+                "end_hour": end,
+            })
+    assigned = pd.DataFrame(assignments)
+    if assigned.empty:
+        return pd.DataFrame(columns=[
+            "faculty", "day", "hours_per_day", "max_consecutive", "clash_flags"
+        ])
+
     rows = []
-    for (faculty, day), active in events.groupby(["faculty", "day"]):
-        hours = set()
-        for _, event in active.iterrows():
-            if pd.notna(event["start_hour"]) and pd.notna(event["end_hour"]):
-                hours.update(range(int(event["start_hour"]), int(event["end_hour"])))
-        hours = sorted(hours)
-        clash_count = 0
-        for hour in hours:
-            n = sum(int(e["start_hour"]) <= hour < int(e["end_hour"])
-                    for _, e in active.iterrows())
-            if n > 1:
-                clash_count += 1
-        longest = 0
-        run = 0
-        for hour in hours:
-            if run == 0 or hour == hours[hours.index(hour)-1] + 1:
-                run += 1
+    for (faculty, day), active in assigned.groupby(["faculty", "day"]):
+        intervals = sorted(zip(active["start_hour"], active["end_hour"]))
+        duration = sum(end - start for start, end in intervals)
+        merged = []
+        for start, end in intervals:
+            if merged and start <= merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(merged[-1][1], end))
             else:
-                run = 1
-            longest = max(longest, run)
-        rows.append({"faculty": faculty, "day": day, "hours_per_day": len(hours),
-                     "max_consecutive": longest, "clash_flags": clash_count})
+                merged.append((start, end))
+        max_consecutive = max((end - start for start, end in merged), default=0)
+        clash_flags = 0
+        records = active.to_dict("records")
+        for index, first in enumerate(records):
+            for second in records[index + 1:]:
+                if (first["start_hour"] < second["end_hour"]
+                        and second["start_hour"] < first["end_hour"]):
+                    clash_flags += 1
+        rows.append({
+            "faculty": faculty,
+            "day": day,
+            "hours_per_day": duration,
+            "max_consecutive": max_consecutive,
+            "clash_flags": clash_flags,
+        })
     return pd.DataFrame(rows)
 
 
 def clash_tables(events):
     room_clashes, faculty_clashes, division_clashes = [], [], []
-    for (day, hour), active in events.assign(hour=events["start_hour"]).groupby(["day", "hour"]):
-        pass
-    for day in events["day"].unique():
-        for hour in range(8, 18):
-            active = events[(events["day"] == day) &
-                            (events["start_hour"] <= hour) &
-                            (events["end_hour"] > hour)]
-            for room, group in active.groupby("room"):
-                if room != "UNASSIGNED" and len(group) > 1:
-                    room_clashes.append({"day": day, "hour": hour, "room": room,
-                                         "event_count": len(group)})
-            for division, group in active.groupby("division"):
-                lectures = group[group["event_type"] != "lab"]
-                if len(lectures) > 1:
-                    division_clashes.append({"day": day, "hour": hour,
-                                             "division": division,
-                                             "event_count": len(lectures)})
-            for faculty, group in active.groupby("faculty"):
-                if "/" not in str(faculty) and len(group) > 1:
-                    faculty_clashes.append({"day": day, "hour": hour,
-                                            "faculty": faculty,
-                                            "event_count": len(group)})
+    valid = events[
+        events["start_hour"].notna()
+        & events["end_hour"].notna()
+        & (events["end_hour"] > events["start_hour"])
+    ]
+    for day, day_events in valid.groupby("day"):
+        records = day_events.to_dict("records")
+        for index, first in enumerate(records):
+            for second in records[index + 1:]:
+                overlap_start = max(float(first["start_hour"]), float(second["start_hour"]))
+                overlap_end = min(float(first["end_hour"]), float(second["end_hour"]))
+                if overlap_start >= overlap_end:
+                    continue
+                pair = {
+                    "day": day,
+                    "start_hour": overlap_start,
+                    "end_hour": overlap_end,
+                    "event_id_1": first["row_id"],
+                    "event_id_2": second["row_id"],
+                }
+                first_room = str(first["room"]).strip().upper()
+                second_room = str(second["room"]).strip().upper()
+                if first_room != "UNASSIGNED" and first_room == second_room:
+                    room_clashes.append({
+                        **pair, "room": first_room, "event_count": 2,
+                    })
+
+                first_faculty = {
+                    name.strip() for name in str(first["faculty"]).split("/")
+                    if name.strip()
+                }
+                second_faculty = {
+                    name.strip() for name in str(second["faculty"]).split("/")
+                    if name.strip()
+                }
+                for faculty in sorted(first_faculty & second_faculty):
+                    faculty_clashes.append({
+                        **pair, "faculty": faculty, "event_count": 2,
+                    })
+
+                same_division = first["division"] == second["division"]
+                separate_lab_batches = (
+                    first["event_type"] == "lab"
+                    and second["event_type"] == "lab"
+                    and pd.notna(first["batch"])
+                    and pd.notna(second["batch"])
+                    and str(first["batch"]) != str(second["batch"])
+                )
+                if same_division and not separate_lab_batches:
+                    division_clashes.append({
+                        **pair, "division": first["division"], "event_count": 2,
+                    })
     return (pd.DataFrame(room_clashes), pd.DataFrame(faculty_clashes),
             pd.DataFrame(division_clashes))

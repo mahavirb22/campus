@@ -509,9 +509,9 @@ export function CleaningPage({ data }: { data: DashboardData }) {
   return (
     <div className="page-stack">
       <div className="stats-grid compact-stats">
-        <StatCard label="Source rows" value={quality.rows_before ?? 0} note="No event rows removed" tint="mint" />
-        <StatCard label="Rows changed" value={quality.rows_changed ?? 0} note="Changes have an audit record" tint="yellow" />
-        <StatCard label="Rows without room" value={`${Number(quality.missing_room_pct ?? 0).toFixed(1)}%`} note="Kept as UNASSIGNED" tint="pink" />
+        <StatCard label="Source rows" value={quality.rows_before ?? 0} note={`${quality.rows_removed ?? 0} event rows removed`} tint="mint" />
+        <StatCard label="Rows changed" value={quality.rows_changed ?? 0} note={`${quality.change_records ?? 0} changed-value audit entries`} tint="yellow" />
+        <StatCard label="Rows without room" value={quality.missing_room_rows ?? 0} note={`${Number(quality.missing_room_pct ?? 0).toFixed(1)}% · kept as UNASSIGNED`} tint="pink" />
         <StatCard label="Rows to review" value={quality.rows_flagged ?? 0} note={`${Number(quality.flagged_pct ?? 0).toFixed(1)}% of source`} tint="lavender" />
       </div>
       <div className="chart-grid-two">
@@ -526,6 +526,95 @@ export function CleaningPage({ data }: { data: DashboardData }) {
         <div className="audit-list">{filtered.map((row, index) => <div className="audit-item" key={`${row.log_id ?? index}`}><span className="audit-id">{row.row_id}</span><div><b>{row.rule}</b><small>{row.reason}</small></div><span className="audit-change">{String(row.old_value ?? "—")} <ArrowUpRight size={12} /> {String(row.new_value ?? "—")}</span><span className={`audit-confidence ${row.needs_human_check ? "flag" : ""}`}>{row.needs_human_check ? "Review" : String(row.confidence ?? "Logged")}</span></div>)}{!filtered.length && <div className="empty-note">No audit records match the search.</div>}</div>
         <DownloadButton rows={data.cleaning_log} filename="campusflow-cleaning-audit.csv" />
       </Panel>
+    </div>
+  );
+}
+
+export function DataExplorerPage({ data }: { data: DashboardData }) {
+  const [day, setDay] = useState("All days");
+  const dayRows = day === "All days"
+    ? data.events
+    : data.events.filter((event) => event.day === day);
+  const dayCounts = DAYS.map((name) => ({
+    day: name.slice(0, 3),
+    events: data.events.filter((event) => event.day === name).length,
+  }));
+  const hourlyCounts = HOURS.map((hour) => ({
+    hour: `${String(hour).padStart(2, "0")}:00`,
+    sessions: dayRows.filter((event) =>
+      event.start_hour !== null && event.end_hour !== null
+      && event.start_hour < hour + 1 && event.end_hour > hour,
+    ).length,
+  }));
+  const subjectCounts = [...dayRows.reduce((counts, event) => {
+    const subject = event.course_code || "Unspecified";
+    counts.set(subject, (counts.get(subject) ?? 0) + 1);
+    return counts;
+  }, new Map<string, number>()).entries()]
+    .map(([subject, sessions]) => ({ subject, sessions }))
+    .sort((a, b) => b.sessions - a.sessions)
+    .slice(0, 10);
+  const roomUsage = [...data.rooms]
+    .sort((a, b) => b.utilization - a.utilization)
+    .slice(0, 10)
+    .map((room) => ({ room: room.room, occupied: Number((room.utilization * 100).toFixed(1)) }));
+  const quality = data.quality[0] ?? {};
+
+  return (
+    <div className="page-stack">
+      <div className="filter-strip">
+        <SelectField label="Timetable day" value={day} onChange={setDay} options={["All days", ...DAYS]} />
+        <span className="pill pill-soft">{dayRows.length} schedule rows in view</span>
+      </div>
+      <div className="stats-grid compact-stats">
+        <StatCard label="Source rows" value={data.events.length} note="All source events retained" tint="mint" icon={<Database size={16} />} />
+        <StatCard label="Subjects" value={new Set(data.events.map((event) => event.course_code)).size} note="Distinct course codes" tint="pink" icon={<CalendarDays size={16} />} />
+        <StatCard label="Named rooms" value={data.rooms.length} note="Rooms with a source assignment" tint="yellow" icon={<DoorOpen size={16} />} />
+        <StatCard label="Rows without room" value={quality.missing_room_rows ?? 0} note="Retained as UNASSIGNED" tint="lavender" icon={<CircleAlert size={16} />} />
+      </div>
+      <div className="chart-grid-two">
+        <Panel title="Schedule rows by weekday" subtitle="Counts from the extracted timetable; not attendance">
+          <ResponsiveContainer width="100%" height={280}>
+            <BarChart data={dayCounts} margin={{ left: 0, right: 12, top: 8 }}>
+              <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#edf0ee" />
+              <XAxis dataKey="day" /><YAxis allowDecimals={false} /><Tooltip />
+              <Bar dataKey="events" name="Schedule rows" fill="#cfe4e1" radius={[7, 7, 0, 0]} />
+            </BarChart>
+          </ResponsiveContainer>
+        </Panel>
+        <Panel title="Sessions active by hour" subtitle={`${day} · one session is counted in each hour it overlaps`}>
+          <ResponsiveContainer width="100%" height={280}>
+            <LineChart data={hourlyCounts} margin={{ left: 0, right: 12, top: 8 }}>
+              <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#edf0ee" />
+              <XAxis dataKey="hour" interval={0} tick={{ fontSize: 9 }} />
+              <YAxis allowDecimals={false} /><Tooltip />
+              <Line type="monotone" dataKey="sessions" name="Active sessions" stroke="#718f88" strokeWidth={3} />
+            </LineChart>
+          </ResponsiveContainer>
+        </Panel>
+        <Panel title="Most frequent course codes" subtitle={`${day} · top 10 by source-row count`}>
+          <ResponsiveContainer width="100%" height={300}>
+            <BarChart data={subjectCounts} layout="vertical" margin={{ left: 12, right: 16 }}>
+              <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#edf0ee" />
+              <XAxis type="number" allowDecimals={false} />
+              <YAxis type="category" dataKey="subject" width={115} tick={{ fontSize: 10 }} />
+              <Tooltip /><Bar dataKey="sessions" name="Schedule rows" fill="#f7cde0" radius={[0, 7, 7, 0]} />
+            </BarChart>
+          </ResponsiveContainer>
+        </Panel>
+        <Panel title="Room utilization" subtitle="Occupied room-hours / 60 weekly room-hours, Monday–Saturday">
+          <ResponsiveContainer width="100%" height={300}>
+            <BarChart data={roomUsage} layout="vertical" margin={{ left: 12, right: 16 }}>
+              <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#edf0ee" />
+              <XAxis type="number" domain={[0, 100]} unit="%" />
+              <YAxis type="category" dataKey="room" width={90} tick={{ fontSize: 10 }} />
+              <Tooltip formatter={(value) => `${Number(value).toFixed(1)}%`} />
+              <Bar dataKey="occupied" name="Utilization" fill="#d9c9e6" radius={[0, 7, 7, 0]} />
+            </BarChart>
+          </ResponsiveContainer>
+        </Panel>
+      </div>
+      <p className="chart-footnote">These charts describe the extracted schedule only. Headcount and room-hour figures are not measured occupancy.</p>
     </div>
   );
 }
@@ -580,6 +669,7 @@ export function VenueCrowdPage({ data }: { data: DashboardData }) {
   const dates = [...new Set(data.venue_crowd_forecast.map((row) => row.date))];
   const [venue, setVenue] = useState(venues[0] ?? "Library");
   const [forecastDate, setForecastDate] = useState(dates[0] ?? "");
+  const [forecastHour, setForecastHour] = useState("12:00");
   const [now, setNow] = useState(() => new Date());
   useEffect(() => {
     const timer = window.setInterval(() => setNow(new Date()), 30_000);
@@ -590,6 +680,8 @@ export function VenueCrowdPage({ data }: { data: DashboardData }) {
     .filter((row) => row.venue === venue && row.date === selectedDate)
     .sort((a, b) => a.hour - b.hour), [data.venue_crowd_forecast, venue, selectedDate]);
   const openForecast = selectedForecast.filter((row) => row.is_open);
+  const selectedHour = Number(forecastHour.slice(0, 2));
+  const selectedHourForecast = selectedForecast.find((row) => row.hour === selectedHour);
   const peak = openForecast.reduce<VenueCrowdForecast | null>(
     (current, row) => !current || row.predicted_people > current.predicted_people ? row : current,
     null,
@@ -635,9 +727,12 @@ export function VenueCrowdPage({ data }: { data: DashboardData }) {
       <div className="filter-strip">
         <SelectField label="Venue" value={venue} onChange={setVenue} options={venues} />
         <SelectField label="Forecast date" value={selectedDate} onChange={setForecastDate} options={dates} />
+        <SelectField label="Prediction time" value={forecastHour} onChange={setForecastHour}
+          options={Array.from({ length: 24 }, (_, hour) => `${String(hour).padStart(2, "0")}:00`)} />
         <span className="pill pill-soft">{data.venue_crowd_dataset.rows.toLocaleString()} hourly records, including closed hours</span>
       </div>
       <div className="stats-grid compact-stats">
+        <StatCard label="Selected-hour prediction" value={selectedHourForecast ? `${selectedHourForecast.predicted_people} people` : "—"} note={`${venue} · ${selectedDate} ${forecastHour}${selectedHourForecast && !selectedHourForecast.is_open ? " · closed by schedule" : ""}`} tint="mint" icon={<Clock3 size={16} />} />
         <StatCard label="Predicted peak" value={peak ? `${peak.predicted_people} people` : "—"} note={peak ? `${String(peak.hour).padStart(2, "0")}:00 · ${peak.crowd_level} crowd` : "No forecast"} tint="pink" icon={<UsersRound size={16} />} />
         <StatCard label="Average per hour" value={`${average} people`} note={`${venue} · ${selectedDate}`} tint="mint" icon={<Activity size={16} />} />
         <StatCard label="Model holdout MAE" value={modelScore ? `${modelScore.MAE.toFixed(1)} people` : "—"} note={`${modelScore?.n_eval ?? 0} time-held-out hours`} tint="yellow" icon={<BrainCircuit size={16} />} />
@@ -675,6 +770,28 @@ export function VenueCrowdPage({ data }: { data: DashboardData }) {
           <p className="chart-footnote">Inputs: venue, time of day, day of week, weekend and synthetic exam-calendar flags. Attendance and crowd level are targets, never inputs.</p>
         </Panel>
       </div>
+      <Panel title="Recent holdout residuals" subtitle="Predicted minus synthetic observed people · zero is a perfect hourly prediction">
+        <ResponsiveContainer width="100%" height={230}>
+          <BarChart data={validationChart} margin={{ left: 0, right: 12, top: 8, bottom: 22 }}>
+            <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#edf0ee" />
+            <XAxis dataKey="label" interval="preserveStartEnd" angle={-24} textAnchor="end" height={42} tick={{ fontSize: 8 }} />
+            <YAxis allowDecimals={false} tick={{ fontSize: 9 }} />
+            <Tooltip />
+            <ReferenceLine y={0} stroke="#718f88" />
+            <Bar dataKey="residual" name="Residual (people)" fill="#d9c9e6" />
+          </BarChart>
+        </ResponsiveContainer>
+      </Panel>
+      <Panel title="Chronological model comparison" subtitle="One 80/20 date-ordered split; every model uses the same open-hour holdout">
+        <div className="model-score-grid">{allVenueScores.map((row) => (
+          <div className={`model-score-card ${row.model === "RandomForest" ? "score-highlight" : ""}`} key={row.model}>
+            <span className="model-name">{row.model.replaceAll("_", " ")}</span>
+            <strong>MAE {row.MAE.toFixed(2)} people</strong>
+            <div><span>MSE <b>{row.MSE.toFixed(2)}</b></span><span>RMSE <b>{row.RMSE.toFixed(2)}</b></span><span>R² <b>{row.R2.toFixed(3)}</b></span></div>
+            <small>{row.n_train.toLocaleString()} train · {row.n_eval.toLocaleString()} test · {row.test_start}–{row.test_end}</small>
+          </div>
+        ))}</div>
+      </Panel>
       <Panel title="Synthetic dataset sample" subtitle={`Generated from ${data.venue_crowd_dataset.from} through ${data.venue_crowd_dataset.through}; CSV saved at data/synthetic/venue_crowd_history.csv`}>
         <div className="crowd-sample-list">{data.venue_crowd_sample.slice(-6).map((row, index) => <div className="crowd-sample-row" key={`${row.date}-${row.venue}-${row.hour}-${index}`}><span>{String(row.date)}</span><b>{String(row.venue)}</b><span>{String(row.hour).padStart(2, "0")}:00</span><strong>{String(row.people_present)} people</strong><span className={`crowd-level crowd-${String(row.crowd_level).toLowerCase().replaceAll(" ", "-")}`}>{String(row.crowd_level)}</span></div>)}</div>
       </Panel>
@@ -722,7 +839,7 @@ export function ModelsPage({ data, onComplete }: { data: DashboardData; onComple
         <ResponsiveContainer width="100%" height={300}><BarChart data={chart} margin={{ left: 0, right: 12, bottom: 24 }}><CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#edf0ee" /><XAxis dataKey="model" angle={-18} textAnchor="end" interval={0} height={55} tick={{ fontSize: 10 }} /><YAxis /><Tooltip /><Legend /><Bar dataKey="MAE" fill="#cfe4e1" radius={[6, 6, 0, 0]} /><Bar dataKey="RMSE" fill="#f7cde0" radius={[6, 6, 0, 0]} /></BarChart></ResponsiveContainer>
       </Panel>
       <Panel title="Model scorecards" subtitle="Cross-validation metrics, not training-set fit">
-        <div className="model-score-grid">{rows.map((row) => <div className={`model-score-card ${row.model.includes("previous_hour") ? "score-highlight" : ""}`} key={row.model}><span className="model-name">{row.model.replaceAll("_", " ")}</span><strong>MAE {row.MAE.toFixed(2)}</strong><div><span>RMSE <b>{row.RMSE.toFixed(2)}</b></span><span>R² <b>{row.R2.toFixed(3)}</b></span><span>n <b>{row.n_eval}</b></span></div></div>)}</div>
+        <div className="model-score-grid">{rows.map((row) => <div className={`model-score-card ${["same_hour_mean", "previous_hour", "same_hour_previous_day"].includes(row.model) ? "score-highlight" : ""}`} key={row.model}><span className="model-name">{row.model.replaceAll("_", " ")}</span><strong>MAE {row.MAE.toFixed(2)}</strong><div><span>MSE <b>{row.MSE.toFixed(2)}</b></span><span>RMSE <b>{row.RMSE.toFixed(2)}</b></span><span>R² <b>{row.R2.toFixed(3)}</b></span><span>n <b>{row.n_eval}</b></span></div></div>)}</div>
       </Panel>
       <Panel title="Leakage check" subtitle="Exact features used for this target">
         <div className="feature-chips">{features.map((feature) => <span className="feature-chip" key={feature.feature}><Check size={13} />{feature.feature}</span>)}</div>

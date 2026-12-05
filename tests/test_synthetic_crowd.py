@@ -48,12 +48,19 @@ def test_venue_forecast_uses_later_dates_and_reports_validation():
     assert forecast_closed["predicted_people"].eq(0).all()
     assert set(forecast_closed["crowd_level"]) == {"Closed"}
     assert set(results["model"]) == {
-        "same_venue_hour_weekday_mean", "RandomForest"
+        "same_venue_hour_weekday_mean", "LinearRegression",
+        "DecisionTree", "RandomForest",
     }
     assert set(results["scope"]) == {
         "All venues", "Library", "Food Canteen", "Fruit Canteen"
     }
     assert forecast["predicted_people"].ge(0).all()
     assert validation["hour"].between(8, 17).all()
+    assert validation["residual"].eq(
+        validation["predicted_people"] - validation["actual_people"]
+    ).all()
+    assert {"MAE", "MSE", "RMSE", "R2", "n_train", "n_eval"} <= set(results.columns)
+    assert results["n_train"].gt(0).all()
+    assert results["n_eval"].gt(0).all()
     assert not features.empty
     assert model_bundle["training_data_origin"] == "synthetic"

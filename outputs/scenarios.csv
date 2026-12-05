@@ -1,1 +1,4 @@
 scenario_id,created_at,event_id,new_day,new_hour,new_room,valid,reason,before_peak_ccs,after_peak_ccs,delta_peak_ccs,verdict
+542fa8cc-efdd-4292-b252-ce4517f77082,2026-12-05T17:49:22,R0003,Wednesday,10,401,False,Move rejected: division clash.,,,,
+5fc08840-b91e-43d0-916f-e31d215a045c,2026-12-05T17:49:32,R0007,Wednesday,10,1323-A,False,Move rejected: division clash.,,,,
+0719bcea-8aa7-4161-8ae2-5557a822970e,2026-12-05T17:49:35,R0006,Wednesday,10,1321-A,False,Move rejected: division clash.,,,,

@@ -1,1 +1,21 @@
-
+day,start_hour,end_hour,event_id_1,event_id_2,division,event_count
+Sunday,16.0,17.0,R0186,R0187,Second Year CS-E,2
+Sunday,16.0,17.0,R0186,R0188,Second Year CS-E,2
+Sunday,17.0,18.0,R0189,R0190,Second Year CS-E,2
+Sunday,17.0,18.0,R0189,R0191,Second Year CS-E,2
+Thursday,10.0,11.0,R0062,R0063,Second Year CS-B,2
+Thursday,10.0,11.0,R0062,R0064,Second Year CS-B,2
+Thursday,11.0,12.0,R0065,R0066,Second Year CS-B,2
+Thursday,11.0,12.0,R0065,R0067,Second Year CS-B,2
+Thursday,12.0,13.0,R0106,R0107,Second Year CS-C,2
+Thursday,12.0,13.0,R0106,R0108,Second Year CS-C,2
+Thursday,16.0,17.0,R0196,R0197,Second Year CS-E,2
+Thursday,16.0,17.0,R0196,R0198,Second Year CS-E,2
+Thursday,17.0,18.0,R0199,R0200,Second Year CS-E,2
+Thursday,17.0,18.0,R0199,R0201,Second Year CS-E,2
+Tuesday,14.0,15.0,R0161,R0162,Second Year CS-D,2
+Tuesday,14.0,15.0,R0161,R0163,Second Year CS-D,2
+Tuesday,17.0,18.0,R0209,R0210,Second Year CS-E,2
+Tuesday,17.0,18.0,R0209,R0211,Second Year CS-E,2
+Wednesday,15.0,16.0,R0174,R0175,Second Year CS-D,2
+Wednesday,15.0,16.0,R0174,R0176,Second Year CS-D,2

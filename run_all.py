@@ -8,7 +8,11 @@ from src.campusflow.clean import clean_timetable
 from src.campusflow.model import build_hourly_grid, build_slot_features, build_flows
 from src.campusflow.metrics import room_features, division_day_features, faculty_features, clash_tables
 from src.campusflow.ml import room_clusters, slot_clusters, anomalies, train_demand
-from src.campusflow.synthetic_crowd import write_synthetic_crowd_outputs
+from src.campusflow.synthetic_crowd import (
+    MODEL_FEATURES as CROWD_MODEL_FEATURES,
+    TARGET as CROWD_TARGET,
+    write_synthetic_crowd_outputs,
+)
 from src.campusflow.whatif import suggest_moves
 
 
@@ -49,7 +53,7 @@ def main():
     profile = sheet_profile(raw)
     profile.to_csv("outputs/profile_raw.csv", index=False)
     clean, audit = clean_timetable(raw)
-    exact_duplicates = int(raw.duplicated().sum())
+    exact_duplicate_rows = int(raw.duplicated(keep=False).sum())
     clean.to_csv("data/processed/clean_timetable.csv", index=False)
     audit.to_csv("outputs/cleaning_log.csv", index=False)
     removed = pd.DataFrame(columns=["row_id", "reason"])
@@ -57,9 +61,19 @@ def main():
     rule_counts = audit.groupby("rule", dropna=False).size().rename("items").reset_index()
     rule_counts = pd.concat([
         rule_counts,
-        pd.DataFrame([{"rule": "removed_exact_duplicates", "items": exact_duplicates}])
+        pd.DataFrame([{"rule": "exact_duplicate_rows_flagged", "items": exact_duplicate_rows}])
     ], ignore_index=True)
     rule_counts.to_csv("outputs/cleaning_rule_counts.csv", index=False)
+    validation_issue_counts = (
+        clean.loc[clean["validation_issues"].ne(""), "validation_issues"]
+        .str.split("; ")
+        .explode()
+        .value_counts()
+        .rename_axis("issue")
+        .rename("rows")
+        .reset_index()
+    )
+    validation_issue_counts.to_csv("outputs/validation_issue_counts.csv", index=False)
 
     grid = build_hourly_grid(clean)
     grid.to_csv("data/processed/hourly_grid.csv", index=False)
@@ -106,7 +120,6 @@ def main():
     crowd_summary = write_synthetic_crowd_outputs()
 
     sensitivity = []
-    base_headcount = overall_slot["students_in_class"].sum()
     for pct in (-20, -10, 0, 10, 20):
         top_ids = overall_slot.assign(sensitivity=overall_slot["students_in_class"] * (1 + pct/100)
                                       ).sort_values("sensitivity", ascending=False).head(5)[["day", "hour"]]
@@ -118,9 +131,15 @@ def main():
     quality = pd.DataFrame([{
         "rows_before": len(raw),
         "rows_after": len(clean),
-        "exact_duplicates_removed": exact_duplicates,
+        "exact_duplicates_removed": 0,
+        "exact_duplicate_rows_flagged": exact_duplicate_rows,
+        "valid_rows": int(clean["validation_status"].eq("valid").sum()),
+        "review_rows": int(clean["validation_status"].eq("review").sum()),
+        "invalid_rows": int(clean["validation_status"].eq("invalid").sum()),
         "rows_changed": int(changed_audit["row_id"].nunique() if not changed_audit.empty else 0),
         "change_records": int(len(changed_audit)),
+        "rows_removed": 0,
+        "missing_room_rows": int(clean["unassigned_room"].sum()),
         "rows_flagged": int(clean["needs_review"].sum()),
         "missing_room_pct": float(clean["unassigned_room"].mean() * 100),
         "trusted_pct": float((~clean["needs_review"]).mean() * 100),
@@ -149,6 +168,8 @@ def main():
     print(model_results.to_string(index=False))
     print("MODEL FEATURES BY TARGET")
     print(pd.read_csv("outputs/model_features.csv").to_string(index=False))
+    print("SYNTHETIC CROWD MODEL FEATURES BY TARGET")
+    print(f"{CROWD_TARGET}: {', '.join(CROWD_MODEL_FEATURES)}")
     print("TOP SUGGESTED MOVES")
     print(suggested_moves.to_string(index=False))
     print("CLEANING COUNTS BY RULE")
@@ -162,7 +183,7 @@ def main():
                       "room", "faculty_code", "headcount", "needs_review",
                       "slot_start", "slot_end"]]
               .to_string(index=False))
-    print("PHASE SUMMARY: 256 raw rows preserved; cleaning audit written.")
+    print(f"PHASE SUMMARY: {len(raw)} raw rows preserved; cleaning audit written.")
     print("PHASE SUMMARY: hourly grid, flows and core metrics regenerated.")
     print("PHASE SUMMARY: clustering, anomalies and demand baselines completed.")
     print("SYNTHETIC VENUE CROWD")

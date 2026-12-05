@@ -1,8 +1,13 @@
 import pandas as pd
 
 
-def load_raw(path="data/raw/timetable.xlsx"):
-    return pd.read_excel(path, sheet_name="timetable_long")
+def load_raw(path="data/raw/timetable.xlsx", sheet_name="timetable_long"):
+    source = str(path).lower()
+    if source.endswith(".csv"):
+        return pd.read_csv(path)
+    if source.endswith((".xlsx", ".xlsm")):
+        return pd.read_excel(path, sheet_name=sheet_name)
+    raise ValueError("Timetable input must be a .csv, .xlsx, or .xlsm file")
 
 
 def sheet_profile(df):

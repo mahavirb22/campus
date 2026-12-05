@@ -25,6 +25,7 @@ import { getDashboard, searchEvents } from "./api";
 import {
   CleaningPage,
   CongestionPage,
+  DataExplorerPage,
   FacultyPage,
   FlowPage,
   FreeTimePage,
@@ -62,6 +63,7 @@ const groups = [
     label: "Project",
     items: [
       { id: "cleaning", label: "Data & cleaning", icon: Database },
+      { id: "explore", label: "Explore data", icon: BarChart3 },
       { id: "pipeline", label: "Process data", icon: Workflow },
       { id: "models", label: "Train & evaluate", icon: BrainCircuit },
       { id: "whatif", label: "What-if studio", icon: Settings2 },
@@ -80,6 +82,7 @@ const pageTitles: Record<PageKey, { title: string; subtitle: string }> = {
   free: { title: "Free periods", subtitle: "Review scheduled free time as an assumption-based shared-space signal." },
   faculty: { title: "Faculty workload", subtitle: "Search teaching assignments and compare scheduled hours." },
   cleaning: { title: "Data & cleaning", subtitle: "Follow each source row through the extraction and review process." },
+  explore: { title: "Explore the data", subtitle: "Explore schedule distributions before interpreting the derived metrics." },
   pipeline: { title: "Project workflow", subtitle: "Run the reproducible pipeline from raw timetable to analysis." },
   models: { title: "Model studio", subtitle: "Compare timetable-derived models against simple baselines." },
   whatif: { title: "What-if studio", subtitle: "Test a timetable move before changing the schedule." },
@@ -257,6 +260,7 @@ function App() {
               {page === "free" && <FreeTimePage data={data} />}
               {page === "faculty" && <FacultyPage data={data} />}
               {page === "cleaning" && <CleaningPage data={data} />}
+              {page === "explore" && <DataExplorerPage data={data} />}
               {page === "pipeline" && <PipelinePage onComplete={reload} />}
               {page === "models" && <ModelsPage data={data} onComplete={reload} />}
               {page === "whatif" && <WhatIfPage data={data} />}

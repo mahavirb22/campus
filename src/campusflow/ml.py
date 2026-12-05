@@ -101,9 +101,11 @@ def train_demand(slot_features):
 
     def metrics(actual, predicted):
         nonzero = actual != 0
+        mse = mean_squared_error(actual, predicted)
         return {
             "MAE": mean_absolute_error(actual, predicted),
-            "RMSE": mean_squared_error(actual, predicted) ** .5,
+            "MSE": mse,
+            "RMSE": mse ** .5,
             "R2": r2_score(actual, predicted),
             "MAPE": (np.abs((actual[nonzero] - predicted[nonzero]) /
                             actual[nonzero]).mean() * 100) if nonzero.any() else np.nan,

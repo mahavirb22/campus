@@ -1,257 +1,257 @@
-division,day,slot_start,slot_end,course_code,batch,course_detail,session_type,room,faculty_code,time_inferred,needs_review,page,row_id,start_hour,end_hour,duration_h,event_type,subject,faculty,headcount,faculty_count,wing,floor,unassigned_room,clean_notes
-Second Year CS-A,Friday,08:00,09:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,SRR,False,False,2,R0001,8.0,9.0,1.0,lab,CS2306-DT-I,SRR,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Friday,09:00,10:00,CS2305-DS-I,,,Theory,UNASSIGNED,SRR,False,False,3,R0002,9.0,10.0,1.0,lecture,CS2305-DS-I,SRR,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Friday,11:00,12:00,CS2302-LDAM,,,Theory,401,SMA,False,False,5,R0003,11.0,12.0,1.0,lecture,CS2302-LDAM,SMA,66,1,Wing-A,Ground,False,clean
-Second Year CS-A,Friday,12:00,13:00,CS2304-DBMS,,,Theory,401,DSW,False,False,6,R0004,12.0,13.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,Ground,False,clean
-Second Year CS-A,Friday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_87,Tutorial,1327,SSD,False,False,7,R0005,13.0,14.0,1.0,tutorial,MM0705-DM,SSD,66,1,Wing-A,3,False,clean
-Second Year CS-A,Monday,08:00,09:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/DNC,False,False,2,R0006,8.0,9.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-A,Monday,08:00,09:00,CS2305-DS-I,B2,,Lab,1323-A,SRR/RAS,False,False,2,R0007,8.0,9.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Monday,08:00,09:00,CS2302-LDAM,B3,,Lab,1326,SMA/SDS,False,False,2,R0008,8.0,9.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Monday,09:00,10:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/DNC,False,False,3,R0009,9.0,10.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-A,Monday,09:00,10:00,CS2305-DS-I,B2,,Lab,1323-A,SRR/RAS,False,False,3,R0010,9.0,10.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Monday,09:00,10:00,CS2302-LDAM,B3,,Lab,1326,SMA/SDS,False,False,3,R0011,9.0,10.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Monday,10:00,11:00,CS2302-LDAM,,,Theory,1324,SMA,False,False,4,R0012,10.0,11.0,1.0,lecture,CS2302-LDAM,SMA,66,1,Wing-A,3,False,clean
-Second Year CS-A,Monday,12:00,13:00,CS2305-DS-I,,,Theory,401,SRR,False,False,6,R0013,12.0,13.0,1.0,lecture,CS2305-DS-I,SRR,66,1,Wing-A,Ground,False,clean
-Second Year CS-A,Monday,15:00,16:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SMA,False,False,9,R0014,15.0,16.0,1.0,lecture,HS2001-RAAD-3,SMA,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Saturday,14:00,15:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_DI,Theory,UNASSIGNED,PLM/RAS,False,True,8,R0015,14.0,15.0,1.0,lecture,HS2002-FCTC-I,PLM/RAS,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; needs human verification
-Second Year CS-A,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_DI,Theory,UNASSIGNED,PLM/RAS,False,True,9,R0016,15.0,16.0,1.0,lecture,HS2002-FCTC-I,PLM/RAS,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; needs human verification
-Second Year CS-A,Thursday,08:00,09:00,CS2303-OOP,B1,,Lab,1321-A,AVD/SYD,False,False,2,R0017,8.0,9.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-A,Thursday,08:00,09:00,CS2304-DBMS,B2,,Lab,1316-D,DSW/DNC,False,False,2,R0018,8.0,9.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-A,Thursday,08:00,09:00,CS2305-DS-I,B3,,Lab,1316-D,SRR/RAS,False,False,2,R0019,8.0,9.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Thursday,09:00,10:00,CS2303-OOP,B1,,Lab,1321-A,AVD/SYD,False,False,3,R0020,9.0,10.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-A,Thursday,09:00,10:00,CS2304-DBMS,B2,,Lab,1316-D,DSW/DNC,False,False,3,R0021,9.0,10.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-A,Thursday,09:00,10:00,CS2305-DS-I,B3,,Lab,1316-A,SRR/RAS,False,False,3,R0022,9.0,10.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Thursday,10:00,11:00,MM0705-DM,,BMM0705_DM_T__DI,Theory,401,SSD,False,False,4,R0023,10.0,11.0,1.0,lecture,MM0705-DM,SSD,66,1,Wing-A,Ground,False,clean
-Second Year CS-A,Thursday,11:00,12:00,CS2303-OOP,,,Theory,401,AVD,False,False,5,R0024,11.0,12.0,1.0,lecture,CS2303-OOP,AVD,66,1,Wing-A,Ground,False,clean
-Second Year CS-A,Thursday,12:00,13:00,MM0705-DM,,BMM0705_DM_T__B5,Tutorial,1324,SSD,False,False,6,R0025,12.0,13.0,1.0,tutorial,MM0705-DM,SSD,66,1,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,10:00,11:00,CS2303-OOP,,,Theory,UNASSIGNED,AVD,False,False,4,R0026,10.0,11.0,1.0,lecture,CS2303-OOP,AVD,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Tuesday,11:00,12:00,CS2305-DS-I,,,Theory,UNASSIGNED,SRR,False,False,5,R0027,11.0,12.0,1.0,lecture,CS2305-DS-I,SRR,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Tuesday,12:00,13:00,CS2305-DS-I,B1,,Lab,1316-A,SRR/RAS,False,False,6,R0028,12.0,13.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,12:00,13:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SDS,False,False,6,R0029,12.0,13.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,12:00,13:00,CS2303-OOP,B3,,Lab,1321-A,AVD/SYD,False,False,6,R0030,12.0,13.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,13:00,14:00,CS2305-DS-I,B1,,Lab,1316-A,SRR/RAS,False,False,7,R0031,13.0,14.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,13:00,14:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SDS,False,False,7,R0032,13.0,14.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,13:00,14:00,CS2303-OOP,B3,,Lab,1321-A,AVD/SYD,False,False,7,R0033,13.0,14.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-A,Tuesday,17:00,18:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,AVD,False,False,11,R0034,17.0,18.0,1.0,lab,CS2306-DT-I,AVD,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Wednesday,08:00,09:00,CS2302-LDAM,B1,,Lab,1323-A,SMA/SDS,False,False,2,R0035,8.0,9.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,08:00,09:00,CS2303-OOP,B2,,Lab,1321-A,AVD/SYD,False,False,2,R0036,8.0,9.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,08:00,09:00,CS2304-DBMS,B3,,Lab,1316-A,DSW/DNC,False,False,2,R0037,8.0,9.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,09:00,10:00,CS2302-LDAM,B1,,Lab,1323-A,SMA/SDS,False,False,3,R0038,9.0,10.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,09:00,10:00,CS2303-OOP,B2,,Lab,1321-A,AVD/SYD,False,False,3,R0039,9.0,10.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,09:00,10:00,CS2304-DBMS,B3,,Lab,UNASSIGNED,DSW/DNC,False,False,3,R0040,9.0,10.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-A,Wednesday,10:00,11:00,MM0705-DM,,8MM0705_DM_T_1_DI,Theory,1325,SSD,False,False,4,R0041,10.0,11.0,1.0,lecture,MM0705-DM,SSD,66,1,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,11:00,12:00,CS2304-DBMS,,,Theory,1325,DSW,False,False,5,R0042,11.0,12.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,3,False,clean
-Second Year CS-A,Wednesday,12:00,13:00,MM0705-DM,,8MM0705_DM_T__B6,Tutorial,1402,SSD,False,False,6,R0043,12.0,13.0,1.0,tutorial,MM0705-DM,SSD,66,1,Wing-B,0,False,clean
-Second Year CS-A,Wednesday,13:00,14:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,SMA,False,False,7,R0044,13.0,14.0,1.0,lab,CS2306-DT-I,SMA,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Friday,09:00,10:00,MM0705-DM,,BMM0705_DM_T__D2,Theory,UNASSIGNED,SMP,False,False,14,R0045,9.0,10.0,1.0,lecture,MM0705-DM,SMP,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Friday,10:00,11:00,CS2303-OOP,,,Theory,4284,DSJ,False,True,14,R0046,10.0,11.0,1.0,lecture,CS2303-OOP,DSJ,66,1,Wing-C,8,False,needs human verification
-Second Year CS-B,Friday,11:00,12:00,MM0705-DM,,BMM0705_DM_T_1_B10,Tutorial,1325,TSP,False,False,15,R0047,11.0,12.0,1.0,tutorial,MM0705-DM,TSP,66,1,Wing-A,3,False,clean
-Second Year CS-B,Friday,12:00,13:00,CS2302-LDAM,,,Theory,UNASSIGNED,VVK,False,False,15,R0048,12.0,13.0,1.0,lecture,CS2302-LDAM,VVK,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Friday,15:00,16:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,VVK,False,False,15,R0049,15.0,16.0,1.0,lab,CS2306-DT-I,VVK,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Saturday,14:00,15:00,HS2002-FCTC-I,,8HS2002_FCTC-I_T_0_D2,Theory,UNASSIGNED,RSS/SYD,False,False,15,R0050,14.0,15.0,1.0,lecture,HS2002-FCTC-I,RSS/SYD,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-I1_T_0_D2,Theory,UNASSIGNED,RSS/SYD,False,False,15,R0051,15.0,16.0,1.0,lecture,HS2002-FCTC-I,RSS/SYD,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Sunday,08:00,09:00,MM0705-DM,,BMM0705_DM_T_1_D2,Theory,1324,SMP,False,True,14,R0052,8.0,9.0,1.0,lecture,MM0705-DM,SMP,66,1,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,09:00,10:00,CS2302-LDAM,,,Theory,1324,VVK,False,True,14,R0053,9.0,10.0,1.0,lecture,CS2302-LDAM,VVK,66,1,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,10:00,11:00,CS2302-LDAM,B1,,Lab,1316-D,VVK/SDS,False,True,14,R0054,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,10:00,11:00,CS2303-OOP,B2,,Lab,1321-A,DSJ/SYD,False,True,14,R0055,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,10:00,11:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/DNC,False,True,14,R0056,10.0,11.0,1.0,lab,CS2304-DBMS,GDB/DNC,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,11:00,12:00,CS2302-LDAM,B1,,Lab,1316-D,VVK/SDS,False,True,15,R0057,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,11:00,12:00,CS2303-OOP,B2,,Lab,1321-A,DSJ/SYD,False,True,15,R0058,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Sunday,11:00,12:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/DNC,False,True,15,R0059,11.0,12.0,1.0,lab,CS2304-DBMS,GDB/DNC,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Thursday,08:00,09:00,CS2304-DBMS,,,Theory,401,MPK,False,False,14,R0060,8.0,9.0,1.0,lecture,CS2304-DBMS,MPK,66,1,Wing-A,Ground,False,clean
-Second Year CS-B,Thursday,09:00,10:00,CS2305-DS-I,,,Theory,401,NRB,False,False,14,R0061,9.0,10.0,1.0,lecture,CS2305-DS-I,NRB,66,1,Wing-A,Ground,False,clean
-Second Year CS-B,Thursday,10:00,11:00,CS2305-DS-I,,,Lab,1323-A,NRB/RAS,False,True,14,R0062,10.0,11.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Thursday,10:00,11:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,14,R0063,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Thursday,10:00,11:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,14,R0064,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-B,Thursday,11:00,12:00,CS2305-DS-I,,61,Lab,1323-A,NRB/RAS,False,True,15,R0065,11.0,12.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,Thursday,11:00,12:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,15,R0066,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Thursday,11:00,12:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,15,R0067,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-B,Thursday,17:00,18:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,DSJ,False,False,16,R0068,17.0,18.0,1.0,lab,CS2306-DT-I,DSJ,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Tuesday,08:00,09:00,CS2303-OOP,,,Theory,1324,DSJ,False,False,14,R0069,8.0,9.0,1.0,lecture,CS2303-OOP,DSJ,66,1,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,09:00,10:00,CS2305-DS-I,,,Theory,1324,NRB,False,False,14,R0070,9.0,10.0,1.0,lecture,CS2305-DS-I,NRB,66,1,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,10:00,11:00,CS2304-DBMS,B1,,Lab,1321-A,MPK/DNC,False,False,14,R0071,10.0,11.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,10:00,11:00,CS2305-DS-I,B2,,Lab,1323-A,SDD/RAS,False,False,14,R0072,10.0,11.0,1.0,lab,CS2305-DS-I,SDD/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,10:00,11:00,CS2302-LDAM,B3,,Lab,1326,VVK/SDS,False,False,14,R0073,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,11:00,12:00,CS2304-DBMS,B1,,Lab,1321-A,MPK/DNC,False,False,15,R0074,11.0,12.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,11:00,12:00,CS2305-DS-I,B2,,Lab,1323-A,SDD/RAS,False,False,15,R0075,11.0,12.0,1.0,lab,CS2305-DS-I,SDD/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,11:00,12:00,CS2302-LDAM,B3,,Lab,1326,VVK/SDS,False,False,15,R0076,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Tuesday,12:00,13:00,MM0705-DM,,BMM0705_DM_T0I_I_89,Tutorial,4024,TSP,False,False,15,R0077,12.0,13.0,1.0,tutorial,MM0705-DM,TSP,66,1,Wing-A,2,False,clean
-Second Year CS-B,Wednesday,08:00,09:00,CS2305-DS-I,,,Theory,1324,NRB,False,False,14,R0078,8.0,9.0,1.0,lecture,CS2305-DS-I,NRB,66,1,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,09:00,10:00,CS2304-DBMS,,,Theory,1324,MPK,False,False,14,R0079,9.0,10.0,1.0,lecture,CS2304-DBMS,MPK,66,1,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,10:00,11:00,CS2303-OOP,B1,,Lab,1321-A,DSJ/SYD,False,False,14,R0080,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,10:00,11:00,CS2304-DBMS,B2,,Lab,1326,MPK/DNC,False,False,14,R0081,10.0,11.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,10:00,11:00,CS2305-DS-I,B3,,Lab,1323-A,NRB/RAS,False,False,14,R0082,10.0,11.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,11:00,12:00,CS2303-OOP,B1,,Lab,1321-A,DSJ/SYD,False,False,15,R0083,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,11:00,12:00,CS2304-DBMS,B2,,Lab,1326,MPK/DNC,False,False,15,R0084,11.0,12.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,11:00,12:00,CS2305-DS-I,B3,,Lab,1323-A,NRB/RAS,False,False,15,R0085,11.0,12.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,clean
-Second Year CS-B,Wednesday,12:00,13:00,MM0705-DM,,8MM0705_DM_T_1_88,Tutorial,1309,TSP,False,True,15,R0086,12.0,13.0,1.0,tutorial,MM0705-DM,TSP,66,1,Wing-A,3,False,needs human verification
-Second Year CS-B,Wednesday,16:00,17:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SMP,False,False,15,R0087,16.0,17.0,1.0,lecture,HS2001-RAAD-3,SMP,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-B,Wednesday,17:00,18:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,SMP,False,False,16,R0088,17.0,18.0,1.0,lab,CS2306-DT-I,SMP,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Friday,09:00,10:00,MM0705-DM,,BMM0705_DM_T_I_D3,Theory,410,VSN,False,True,17,R0089,9.0,10.0,1.0,lecture,MM0705-DM,VSN,66,1,Wing-B,Ground,False,needs human verification
-Second Year CS-C,Friday,10:00,11:00,CS2305-DS-I,,,Theory,UNASSIGNED,RJB,False,False,17,R0090,10.0,11.0,1.0,lecture,CS2305-DS-I,RJB,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Friday,12:00,13:00,CS2303-OOP,,,Theory,1324,SGL,False,False,17,R0091,12.0,13.0,1.0,lecture,CS2303-OOP,SGL,66,1,Wing-A,3,False,clean
-Second Year CS-C,Friday,13:00,14:00,CS2304-DBMS,,,Theory,1324,DSW,False,False,18,R0092,13.0,14.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,3,False,clean
-Second Year CS-C,Friday,14:00,15:00,CS2302-LDAM,,,Theory,1324,KHW,False,False,18,R0093,14.0,15.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,clean
-Second Year CS-C,Friday,17:00,18:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,PPG,False,False,18,R0094,17.0,18.0,1.0,lab,CS2306-DT-I,PPG,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Saturday,14:00,15:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D3,Theory,UNASSIGNED,RSS/VSN,False,False,18,R0095,14.0,15.0,1.0,lecture,HS2002-FCTC-I,RSS/VSN,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D3,Theory,UNASSIGNED,RSS/VSN,False,False,18,R0096,15.0,16.0,1.0,lecture,HS2002-FCTC-I,RSS/VSN,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Sunday,09:00,10:00,MM0705-DM,,BMM0705_DM_T_I_D3,Theory,4124,VSN,False,True,17,R0097,9.0,10.0,1.0,lecture,MM0705-DM,VSN,66,1,Wing-C,2,False,needs human verification
-Second Year CS-C,Sunday,10:00,11:00,CS2305-DS-I,,,Theory,4242,RJB,False,True,17,R0098,10.0,11.0,1.0,lecture,CS2305-DS-I,RJB,66,1,Wing-C,4,False,needs human verification
-Second Year CS-C,Sunday,11:00,12:00,MM0705-DM,,BMM0705_DM_T__B,Tutorial,4024,PPG,False,True,17,R0099,11.0,12.0,1.0,tutorial,MM0705-DM,PPG,66,1,Wing-A,2,False,needs human verification
-Second Year CS-C,Sunday,12:00,13:00,CS2302-LDAM,B1,,Lab,1316-D,KHW/SPK,False,True,17,R0100,12.0,13.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Sunday,12:00,13:00,CS2303-OOP,B2,,Lab,1321-A,SGL/SV,False,True,17,R0101,12.0,13.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Sunday,12:00,13:00,CS2304-DBMS,B3,,Lab,1316-A,DSW/ASM,False,True,17,R0102,12.0,13.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Sunday,13:00,14:00,CS2302-LDAM,B1,,Lab,1316-D,KHW/SPK,False,True,18,R0103,13.0,14.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Sunday,13:00,14:00,CS2303-OOP,B2,,Lab,1321-A,SGL/SV,False,True,18,R0104,13.0,14.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Sunday,13:00,14:00,CS2304-DBMS,B3,,Lab,1316-A,DSW/ASM,False,True,18,R0105,13.0,14.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Thursday,12:00,13:00,CS2305-DS-I,,,Lab,1316-A,RJB/VSN,False,True,17,R0106,12.0,13.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Thursday,12:00,13:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/ASM,False,False,17,R0107,12.0,13.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-C,Thursday,12:00,13:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SPK,False,False,17,R0108,12.0,13.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-C,Thursday,13:00,14:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/ASM,False,False,18,R0109,13.0,14.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-C,Thursday,13:00,14:00,CS2305-DS-I,B2,,Lab,1316-A,RJB/VSN,False,False,18,R0110,13.0,14.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-C,Thursday,13:00,14:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SPK,False,False,18,R0111,13.0,14.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-C,Thursday,14:00,15:00,CS2303-OOP,,,Theory,1324,SGL,False,False,18,R0112,14.0,15.0,1.0,lecture,CS2303-OOP,SGL,66,1,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,08:00,09:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,DSW,False,False,17,R0113,8.0,9.0,1.0,lab,CS2306-DT-I,DSW,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Tuesday,10:00,11:00,CS2304-DBMS,,,Theory,1325,DSW,False,False,17,R0114,10.0,11.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,11:00,12:00,CS2302-LDAM,,,Theory,1325,KHW,False,False,17,R0115,11.0,12.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,12:00,13:00,CS2303-OOP,B1,,Lab,1329,SGL/SV,False,True,17,R0116,12.0,13.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Tuesday,12:00,13:00,CS2304-DBMS,B2,,Lab,1327,DSW/ASM,False,False,17,R0117,12.0,13.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,12:00,13:00,CS2305-DS-I,B3,,Lab,1326,RJB/VSN,False,False,17,R0118,12.0,13.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,13:00,14:00,CS2303-OOP,B1,,Lab,1329,SGL/SV,False,True,18,R0119,13.0,14.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,needs human verification
-Second Year CS-C,Tuesday,13:00,14:00,CS2304-DBMS,B2,,Lab,1327,DSW/ASM,False,False,18,R0120,13.0,14.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,13:00,14:00,CS2305-DS-I,B3,,Lab,1326,RJB/VSN,False,False,18,R0121,13.0,14.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-C,Tuesday,14:00,15:00,MM0705-DM,,BMM0705_DM_T__BI2,Tutorial,4024,PPG,False,False,18,R0122,14.0,15.0,1.0,tutorial,MM0705-DM,PPG,66,1,Wing-A,2,False,clean
-Second Year CS-C,Tuesday,16:00,17:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,KHW,False,False,18,R0123,16.0,17.0,1.0,lecture,HS2001-RAAD-3,KHW,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-C,Wednesday,11:00,12:00,CS2305-DS-I,,,Theory,4024,RJB,False,False,17,R0124,11.0,12.0,1.0,lecture,CS2305-DS-I,RJB,66,1,Wing-A,2,False,clean
-Second Year CS-C,Wednesday,12:00,13:00,CS2305-DS-I,B1,,Lab,1316-A,RJB/VSN,False,False,17,R0125,12.0,13.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-C,Wednesday,12:00,13:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SPK,False,False,17,R0126,12.0,13.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-C,Wednesday,12:00,13:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,17,R0127,12.0,13.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,clean
-Second Year CS-C,Wednesday,13:00,14:00,CS2305-DS-I,B1,,Lab,1316-A,RJB/VSN,False,False,18,R0128,13.0,14.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-C,Wednesday,13:00,14:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SPK,False,False,18,R0129,13.0,14.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-C,Wednesday,13:00,14:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,18,R0130,13.0,14.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,clean
-Second Year CS-C,Wednesday,14:00,15:00,MM0705-DM,,8MM0705_DM_TO_1_BI3,Tutorial,1402,PPG,False,False,18,R0131,14.0,15.0,1.0,tutorial,MM0705-DM,PPG,66,1,Wing-B,0,False,clean
-Second Year CS-C,Wednesday,17:00,18:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,KHW,False,False,18,R0132,17.0,18.0,1.0,lab,CS2306-DT-I,KHW,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-D,Friday,10:00,11:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,VBM,False,False,20,R0133,10.0,11.0,1.0,lab,CS2306-DT-I,VBM,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-D,Friday,10:00,11:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,SGL,False,False,20,R0134,10.0,11.0,1.0,lab,CS2306-DT-I,SGL,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-D,Friday,11:00,12:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,SPK,False,False,20,R0135,11.0,12.0,1.0,lab,CS2306-DT-I,SPK,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-D,Friday,12:00,13:00,MM0705-DM,,BMM0705_DM_T_1_B14,Tutorial,4024,VBM,False,False,20,R0136,12.0,13.0,1.0,tutorial,MM0705-DM,VBM,66,1,Wing-A,2,False,clean
-Second Year CS-D,Friday,13:00,14:00,CS2305-DS-I,,,Theory,1413,LAB,False,True,20,R0137,13.0,14.0,1.0,lecture,CS2305-DS-I,LAB,66,1,Wing-B,1,False,needs human verification
-Second Year CS-D,Friday,14:00,15:00,CS2302-LDAM,,,Theory,4134,SMA,False,True,21,R0138,14.0,15.0,1.0,lecture,CS2302-LDAM,SMA,66,1,Wing-B,3,False,needs human verification
-Second Year CS-D,Friday,15:00,16:00,CS2304-DBMS,,,Theory,4134,SPK,False,True,21,R0139,15.0,16.0,1.0,lecture,CS2304-DBMS,SPK,66,1,Wing-B,3,False,needs human verification
-Second Year CS-D,Saturday,14:00,15:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D4,Theory,UNASSIGNED,SGL/SV,False,False,21,R0140,14.0,15.0,1.0,lecture,HS2002-FCTC-I,SGL/SV,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-D,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D4,Theory,UNASSIGNED,SGL/SV,False,False,21,R0141,15.0,16.0,1.0,lecture,HS2002-FCTC-I,SGL/SV,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-D,Sunday,10:00,11:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SGL,False,True,20,R0142,10.0,11.0,1.0,lecture,HS2001-RAAD-3,SGL,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; needs human verification
-Second Year CS-D,Sunday,13:00,14:00,CS2302-LDAM,,,Theory,UNASSIGNED,SMA,False,True,20,R0143,13.0,14.0,1.0,lecture,CS2302-LDAM,SMA,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; needs human verification
-Second Year CS-D,Sunday,14:00,15:00,CS2303-OOP,B1,,Lab,1321-A,SGL/SV,False,True,21,R0144,14.0,15.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Sunday,14:00,15:00,CS2304-DBMS,B2,,Lab,1316-D,SPK/ASM,False,True,21,R0145,14.0,15.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Sunday,14:00,15:00,CS2305-DS-I,B3,,Lab,1316-A,VVM/VSN,False,True,21,R0146,14.0,15.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Sunday,15:00,16:00,CS2303-OOP,B1,,Lab,1321-A,SGL/SV,False,True,21,R0147,15.0,16.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Sunday,15:00,16:00,CS2304-DBMS,B2,,Lab,1316-D,SPK/ASM,False,True,21,R0148,15.0,16.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Sunday,15:00,16:00,CS2305-DS-I,B3,,Lab,1316-A,VVM/VSN,False,True,21,R0149,15.0,16.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Sunday,16:00,17:00,CS2304-DBMS,,,Theory,1328,SPK,False,True,21,R0150,16.0,17.0,1.0,lecture,CS2304-DBMS,SPK,66,1,Wing-A,3,False,needs human verification
-Second Year CS-D,Thursday,13:00,14:00,CS2303-OOP,,,Theory,1410,SDD,False,True,20,R0151,13.0,14.0,1.0,lecture,CS2303-OOP,SDD,66,1,Wing-B,1,False,needs human verification
-Second Year CS-D,Thursday,14:00,15:00,CS2305-DS-I,B2,,Lab,1316-A,LAB/VSN,False,False,21,R0152,14.0,15.0,1.0,lab,CS2305-DS-I,LAB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-D,Thursday,14:00,15:00,CS2302-LDAM,B3,,Lab,1316-D,SMA/SPK,False,False,21,R0153,14.0,15.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-D,Thursday,14:00,15:00,CS2304-DBMS,B8,,Lab,1321-A,SPK/ASM,False,True,21,R0154,14.0,15.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Thursday,15:00,16:00,CS2304-DBMS,B1,,Lab,1321-A,SPK/ASM,False,False,21,R0155,15.0,16.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-D,Thursday,15:00,16:00,CS2305-DS-I,B2,,Lab,1316-A,LAB/VSN,False,False,21,R0156,15.0,16.0,1.0,lab,CS2305-DS-I,LAB/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-D,Thursday,15:00,16:00,CS2302-LDAM,B3,,Lab,1316-D,SMA/SPK,False,False,21,R0157,15.0,16.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-D,Thursday,16:00,17:00,CS2305-DS-I,,,Theory,1324,LAB,False,False,21,R0158,16.0,17.0,1.0,lecture,CS2305-DS-I,LAB,66,1,Wing-A,3,False,clean
-Second Year CS-D,Thursday,17:00,18:00,MM0705-DM,,BMM0705_DM_T_I_D4,Theory,1324,VBM,False,False,21,R0159,17.0,18.0,1.0,lecture,MM0705-DM,VBM,66,1,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_B16,Tutorial,4024,VBM,False,False,20,R0160,13.0,14.0,1.0,tutorial,MM0705-DM,VBM,66,1,Wing-A,2,False,clean
-Second Year CS-D,Tuesday,14:00,15:00,CS2305-DS-I,,B,Lab,1316-A,VVM/VSN,False,True,21,R0161,14.0,15.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Tuesday,14:00,15:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SPK,False,False,21,R0162,14.0,15.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,14:00,15:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,21,R0163,14.0,15.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,15:00,16:00,CS2305-DS-I,B1,,Lab,1316-A,VVM/VSN,False,False,21,R0164,15.0,16.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,15:00,16:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SPK,False,False,21,R0165,15.0,16.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,15:00,16:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,21,R0166,15.0,16.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,16:00,17:00,CS2305-DS-I,,,Theory,1328,LAB,False,False,21,R0167,16.0,17.0,1.0,lecture,CS2305-DS-I,LAB,66,1,Wing-A,3,False,clean
-Second Year CS-D,Tuesday,17:00,18:00,MM0705-DM,,BMM0705_DM_T_1_D4,Theory,1328,VBM,False,False,21,R0168,17.0,18.0,1.0,lecture,MM0705-DM,VBM,66,1,Wing-A,3,False,clean
-Second Year CS-D,Wednesday,12:00,13:00,CS2303-OOP,,,Theory,1324,SDD,False,False,20,R0169,12.0,13.0,1.0,lecture,CS2303-OOP,SDD,66,1,Wing-A,3,False,clean
-Second Year CS-D,Wednesday,13:00,14:00,MM0705-DM,,8MM0705_DM_T__B15,Tutorial,1309,VBM,False,True,20,R0170,13.0,14.0,1.0,tutorial,MM0705-DM,VBM,66,1,Wing-A,3,False,needs human verification
-Second Year CS-D,Wednesday,14:00,15:00,CS2302-LDAM,B1,,Lab,1316-D,SMA/SPK,False,False,21,R0171,14.0,15.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,clean
-Second Year CS-D,Wednesday,14:00,15:00,CS2303-OOP,B2,,Lab,1321-A,SGL/SV,False,False,21,R0172,14.0,15.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,clean
-Second Year CS-D,Wednesday,14:00,15:00,CS2304-DBMS,B3,,Lab,1316-A,SPK/ASM,False,False,21,R0173,14.0,15.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-D,Wednesday,15:00,16:00,CS2302-LDAM,,BI,Lab,1316-D,SMA/SPK,False,True,21,R0174,15.0,16.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,needs human verification
-Second Year CS-D,Wednesday,15:00,16:00,CS2303-OOP,B2,,Lab,1321-D,SGL/SV,False,False,21,R0175,15.0,16.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,clean
-Second Year CS-D,Wednesday,15:00,16:00,CS2304-DBMS,B3,,Lab,1316-A,SPK/ASM,False,False,21,R0176,15.0,16.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,clean
-Second Year CS-E,Friday,10:00,11:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,PPG,False,False,23,R0177,10.0,11.0,1.0,lab,CS2306-DT-I,PPG,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-E,Friday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_DS,Theory,1325,SMK,False,False,23,R0178,13.0,14.0,1.0,lecture,MM0705-DM,SMK,66,1,Wing-A,3,False,clean
-Second Year CS-E,Friday,14:00,15:00,CS2303-OOP,,,Theory,1325,SRJ,False,False,23,R0179,14.0,15.0,1.0,lecture,CS2303-OOP,SRJ,66,1,Wing-A,3,False,clean
-Second Year CS-E,Friday,15:00,16:00,CS2305-DS-I,,,Theory,1325,PPG,False,False,23,R0180,15.0,16.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,clean
-Second Year CS-E,Friday,17:00,18:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SRJ,False,False,24,R0181,17.0,18.0,1.0,lecture,HS2001-RAAD-3,SRJ,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-E,Saturday,14:00,15:00,HS2002-FCTC-I,,8HS2002_FCTC-I1_T_0_D5,Theory,UNASSIGNED,SMK/MVK,False,False,23,R0182,14.0,15.0,1.0,lecture,HS2002-FCTC-I,SMK/MVK,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-E,Saturday,15:00,16:00,HS2002-FCTC-I,,8HS2002_FCTC-1_T_0_D5,Theory,UNASSIGNED,SMK/MVK,False,False,23,R0183,15.0,16.0,1.0,lecture,HS2002-FCTC-I,SMK/MVK,66,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-E,Sunday,14:00,15:00,CS2302-LDAM,,,Theory,1328,KHW,False,True,23,R0184,14.0,15.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,15:00,16:00,CS2304-DBMS,,,Theory,1328,GDB,False,True,23,R0185,15.0,16.0,1.0,lecture,CS2304-DBMS,GDB,66,1,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,16:00,17:00,CS2305-DS-I,,61,Lab,1316-A,PPG/MVK,False,True,24,R0186,16.0,17.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,16:00,17:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SDW,False,True,24,R0187,16.0,17.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,16:00,17:00,CS2303-OOP,B3,,Lab,1321-A,SRJ/VTP,False,True,24,R0188,16.0,17.0,1.0,lab,CS2303-OOP,SRJ/VTP,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,17:00,18:00,CS2303-OOP,,B83,Lab,1321-A,SRJ/VTP,False,True,24,R0189,17.0,18.0,1.0,lab,CS2303-OOP,SRJ/VTP,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,17:00,18:00,CS2305-DS-I,B1,,Lab,1316-A,PPG/MVK,False,True,24,R0190,17.0,18.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Sunday,17:00,18:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SDW,False,True,24,R0191,17.0,18.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Thursday,12:00,13:00,MM0705-DM,,BMM0705_DM_T_I_BI9,Tutorial,1402,SMK,False,False,23,R0192,12.0,13.0,1.0,tutorial,MM0705-DM,SMK,66,1,Wing-B,0,False,clean
-Second Year CS-E,Thursday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_BI7,Tutorial,1326,SMK,False,False,23,R0193,13.0,14.0,1.0,tutorial,MM0705-DM,SMK,66,1,Wing-A,3,False,clean
-Second Year CS-E,Thursday,14:00,15:00,CS2305-DS-I,,,Theory,1325,PPG,False,False,23,R0194,14.0,15.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,clean
-Second Year CS-E,Thursday,15:00,16:00,CS2303-OOP,,,Theory,1325,SRJ,False,False,23,R0195,15.0,16.0,1.0,lecture,CS2303-OOP,SRJ,66,1,Wing-A,3,False,clean
-Second Year CS-E,Thursday,16:00,17:00,CS2304-DBMS,,B,Lab,1321-A,GDB/SPJ,False,True,24,R0196,16.0,17.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Thursday,16:00,17:00,CS2305-DS-I,B2,,Lab,1316-A,PPG/MVK,False,False,24,R0197,16.0,17.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,clean
-Second Year CS-E,Thursday,16:00,17:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SDW,False,False,24,R0198,16.0,17.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,clean
-Second Year CS-E,Thursday,17:00,18:00,CS2305-DS-I,,B82,Lab,UNASSIGNED,PPG/MVK,False,True,24,R0199,17.0,18.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,UNASSIGNED,Unassigned,True,UNASSIGNED room; needs human verification
-Second Year CS-E,Thursday,17:00,18:00,CS2304-DBMS,B1,,Lab,1321-A,GDB/SPJ,False,False,24,R0200,17.0,18.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,clean
-Second Year CS-E,Thursday,17:00,18:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SDW,False,False,24,R0201,17.0,18.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,10:00,11:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,GDB,False,False,23,R0202,10.0,11.0,1.0,lab,CS2306-DT-I,GDB,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-E,Tuesday,13:00,14:00,CS2302-LDAM,,,Theory,1325,KHW,False,False,23,R0203,13.0,14.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,14:00,15:00,CS2304-DBMS,,,Theory,1325,GDB,False,False,23,R0204,14.0,15.0,1.0,lecture,CS2304-DBMS,GDB,66,1,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,15:00,16:00,CS2305-DS-I,,,Theory,1325,PPG,False,False,23,R0205,15.0,16.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,16:00,17:00,CS2302-LDAM,B1,,Lab,1316-D,FMI/SDW,False,True,24,R0206,16.0,17.0,1.0,lab,CS2302-LDAM,FMI/SDW,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Tuesday,16:00,17:00,CS2303-OOP,B2,,Lab,1321-A,SNU/VTP,False,False,24,R0207,16.0,17.0,1.0,lab,CS2303-OOP,SNU/VTP,22,2,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,16:00,17:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/SPJ,False,False,24,R0208,16.0,17.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,17:00,18:00,CS2302-LDAM,,B,Lab,1316-D,FMI/SDW,False,True,24,R0209,17.0,18.0,1.0,lab,CS2302-LDAM,FMI/SDW,22,2,Wing-A,3,False,needs human verification
-Second Year CS-E,Tuesday,17:00,18:00,CS2303-OOP,B2,,Lab,1321-A,SNU/VTP,False,False,24,R0210,17.0,18.0,1.0,lab,CS2303-OOP,SNU/VTP,22,2,Wing-A,3,False,clean
-Second Year CS-E,Tuesday,17:00,18:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/SPJ,False,False,24,R0211,17.0,18.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,13:00,14:00,MM0705-DM,,8MM0705_DM_T_1_B18,Tutorial,1326,SMK,False,False,23,R0212,13.0,14.0,1.0,tutorial,MM0705-DM,SMK,66,1,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,14:00,15:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,KHW,False,False,23,R0213,14.0,15.0,1.0,lab,CS2306-DT-I,KHW,22,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-E,Wednesday,15:00,16:00,MM0705-DM,,8MM0705_DM_T_I_DS,Theory,4124,SMK,False,True,23,R0214,15.0,16.0,1.0,lecture,MM0705-DM,SMK,66,1,Wing-C,2,False,needs human verification
-Second Year CS-E,Wednesday,16:00,17:00,CS2303-OOP,B1,,Lab,1321-A,SRJ/VTP,False,False,24,R0215,16.0,17.0,1.0,lab,CS2303-OOP,SRJ/VTP,22,2,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,16:00,17:00,CS2304-DBMS,B2,,Lab,1316-D,GDB/SPJ,False,False,24,R0216,16.0,17.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,16:00,17:00,CS2305-DS-I,B3,,Lab,1316-A,PPG/MVK,False,False,24,R0217,16.0,17.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,17:00,18:00,CS2303-OOP,B1,,Lab,1321-A,SUA/VTP,False,False,24,R0218,17.0,18.0,1.0,lab,CS2303-OOP,SUA/VTP,22,2,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,17:00,18:00,CS2304-DBMS,B2,,Lab,1316-D,GDB/SPJ,False,False,24,R0219,17.0,18.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,clean
-Second Year CS-E,Wednesday,17:00,18:00,CS2305-DS-I,B3,,Lab,1316-A,PPG/MVK,False,False,24,R0220,17.0,18.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,clean
-Second Year CS-F,Friday,08:00,09:00,CS2304-DBMS,,,Theory,1325,RSS,False,False,27,R0221,8.0,9.0,1.0,lecture,CS2304-DBMS,RSS,66,1,Wing-A,3,False,clean
-Second Year CS-F,Friday,09:00,10:00,CS2303-OOP,,,Theory,1325,SNU,False,False,28,R0222,9.0,10.0,1.0,lecture,CS2303-OOP,SNU,66,1,Wing-A,3,False,clean
-Second Year CS-F,Friday,10:00,11:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,PAK,False,False,29,R0223,10.0,11.0,1.0,lecture,HS2001-RAAD-3,PAK,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-F,Friday,11:00,12:00,CS2305-DS-I,,,Theory,1410,PPG,False,True,30,R0224,11.0,12.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-B,1,False,needs human verification
-Second Year CS-F,Monday,08:00,09:00,CS2302-LDAM,B1,,Lab,1316-D,PAK/KSB,False,False,27,R0225,8.0,9.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,clean
-Second Year CS-F,Monday,08:00,09:00,CS2303-OOP,B2,,Lab,1323-D,SNU/TC,False,False,27,R0226,8.0,9.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,clean
-Second Year CS-F,Monday,08:00,09:00,CS2304-DBMS,B3,,Lab,1321-D,RSS/SSH,False,False,27,R0227,8.0,9.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,clean
-Second Year CS-F,Monday,09:00,10:00,CS2302-LDAM,B1,,Lab,1316-D,PAK/KSB,False,False,28,R0228,9.0,10.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,clean
-Second Year CS-F,Monday,09:00,10:00,CS2303-OOP,B2,,Lab,1323-D,SNU/TC,False,False,28,R0229,9.0,10.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,clean
-Second Year CS-F,Monday,09:00,10:00,CS2304-DBMS,B3,,Lab,1321-D,RSS/SSH,False,False,28,R0230,9.0,10.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,clean
-Second Year CS-F,Monday,10:00,11:00,CS2302-LDAM,,,Theory,4104,PAK,False,True,29,R0231,10.0,11.0,1.0,lecture,CS2302-LDAM,PAK,66,1,Wing-B,0,False,needs human verification
-Second Year CS-F,Monday,11:00,12:00,CS2302-LDAM,,,Theory,4104,PAK,False,True,30,R0232,11.0,12.0,1.0,lecture,CS2302-LDAM,PAK,66,1,Wing-B,0,False,needs human verification
-Second Year CS-F,Thursday,08:00,09:00,CS2303-OOP,B1,,Lab,1323-D,SNU/TC,False,False,27,R0233,8.0,9.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,clean
-Second Year CS-F,Thursday,08:00,09:00,CS2304-DBMS,B2,,Lab,1323-A,RSS/SSH,False,False,27,R0234,8.0,9.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,clean
-Second Year CS-F,Thursday,08:00,09:00,CS2305-DS-I,B3,,Lab,1321-D,SDD/SUA,False,False,27,R0235,8.0,9.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,clean
-Second Year CS-F,Thursday,09:00,10:00,CS2303-OOP,B1,,Lab,1323-D,SNU/TC,False,False,28,R0236,9.0,10.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,clean
-Second Year CS-F,Thursday,09:00,10:00,CS2304-DBMS,B2,,Lab,1323-A,RSS/SSH,False,False,28,R0237,9.0,10.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,clean
-Second Year CS-F,Thursday,09:00,10:00,CS2305-DS-I,B3,,Lab,1321-D,SDD/SUA,False,False,28,R0238,9.0,10.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,clean
-Second Year CS-F,Thursday,10:00,11:00,CS2305-DS-I,,,Theory,3825,PPG,False,True,29,R0239,10.0,11.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-C,2,False,needs human verification
-Second Year CS-F,Thursday,11:00,12:00,CS2303-OOP,,,Theory,1325,SNU,False,False,30,R0240,11.0,12.0,1.0,lecture,CS2303-OOP,SNU,66,1,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,08:00,09:00,CS2304-DBMS,B1,,Lab,1323-D,RSS/SSH,False,False,27,R0241,8.0,9.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,08:00,09:00,CS2305-DS-I,B2,,Lab,1321-A,PPG/SUA,False,False,27,R0242,8.0,9.0,1.0,lab,CS2305-DS-I,PPG/SUA,22,2,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,08:00,09:00,CS2302-LDAM,B3,,Lab,1316-D,PAK/KSB,False,False,27,R0243,8.0,9.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,09:00,10:00,CS2304-DBMS,B1,,Lab,1323-D,RSS/SSH,False,False,28,R0244,9.0,10.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,09:00,10:00,CS2305-DS-I,B2,,Lab,1321-A,PPG/SUA,False,False,28,R0245,9.0,10.0,1.0,lab,CS2305-DS-I,PPG/SUA,22,2,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,09:00,10:00,CS2302-LDAM,B3,,Lab,1316-D,PAK/KSB,False,False,28,R0246,9.0,10.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,10:00,11:00,MM0705-DM,,8MM0705_DM_T__D6,Theory,1328,SMP,False,False,29,R0247,10.0,11.0,1.0,lecture,MM0705-DM,SMP,66,1,Wing-A,3,False,clean
-Second Year CS-F,Tuesday,11:00,12:00,CS2305-DS-I,,,Theory,1328,PPG,False,False,30,R0248,11.0,12.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,08:00,09:00,CS2305-DS-I,B1,,Lab,1321-D,SDD/SUA,False,False,27,R0249,8.0,9.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,08:00,09:00,CS2302-LDAM,B2,,Lab,1316-D,PAK/KSB,False,False,27,R0250,8.0,9.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,08:00,09:00,CS2303-OOP,B3,,Lab,1323-D,SNU/TC,False,False,27,R0251,8.0,9.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,09:00,10:00,CS2305-DS-I,B1,,Lab,1321-D,SDD/SUA,False,False,28,R0252,9.0,10.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,09:00,10:00,CS2302-LDAM,B2,,Lab,1316-D,PAK/KSB,False,False,28,R0253,9.0,10.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,09:00,10:00,CS2303-OOP,B3,,Lab,1323-D,SNU/TC,False,False,28,R0254,9.0,10.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,clean
-Second Year CS-F,Wednesday,10:00,11:00,CS2304-DBMS,,,Theory,UNASSIGNED,RSS,False,False,29,R0255,10.0,11.0,1.0,lecture,CS2304-DBMS,RSS,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
-Second Year CS-F,Wednesday,11:00,12:00,MM0705-DM,,8MM0705_DM_T_1_D6,Theory,UNASSIGNED,SMP,False,False,30,R0256,11.0,12.0,1.0,lecture,MM0705-DM,SMP,66,1,UNASSIGNED,Unassigned,True,UNASSIGNED room; clean
+division,day,slot_start,slot_end,course_code,batch,course_detail,session_type,room,faculty_code,time_inferred,needs_review,page,row_id,start_hour,end_hour,duration_h,event_type,subject,faculty,headcount,faculty_count,wing,floor,unassigned_room,validation_issues,validation_status,clean_notes
+Second Year CS-A,Friday,08:00,09:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,SRR,False,True,2,R0001,8.0,9.0,1.0,lab,CS2306-DT-I,SRR,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Friday,09:00,10:00,CS2305-DS-I,,,Theory,UNASSIGNED,SRR,False,True,3,R0002,9.0,10.0,1.0,lecture,CS2305-DS-I,SRR,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Friday,11:00,12:00,CS2302-LDAM,,,Theory,401,SMA,False,False,5,R0003,11.0,12.0,1.0,lecture,CS2302-LDAM,SMA,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-A,Friday,12:00,13:00,CS2304-DBMS,,,Theory,401,DSW,False,False,6,R0004,12.0,13.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-A,Friday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_87,Tutorial,1327,SSD,False,False,7,R0005,13.0,14.0,1.0,tutorial,MM0705-DM,SSD,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,08:00,09:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/DNC,False,False,2,R0006,8.0,9.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,08:00,09:00,CS2305-DS-I,B2,,Lab,1323-A,SRR/RAS,False,False,2,R0007,8.0,9.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,08:00,09:00,CS2302-LDAM,B3,,Lab,1326,SMA/SDS,False,False,2,R0008,8.0,9.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,09:00,10:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/DNC,False,False,3,R0009,9.0,10.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,09:00,10:00,CS2305-DS-I,B2,,Lab,1323-A,SRR/RAS,False,False,3,R0010,9.0,10.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,09:00,10:00,CS2302-LDAM,B3,,Lab,1326,SMA/SDS,False,False,3,R0011,9.0,10.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,10:00,11:00,CS2302-LDAM,,,Theory,1324,SMA,False,False,4,R0012,10.0,11.0,1.0,lecture,CS2302-LDAM,SMA,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-A,Monday,12:00,13:00,CS2305-DS-I,,,Theory,401,SRR,False,False,6,R0013,12.0,13.0,1.0,lecture,CS2305-DS-I,SRR,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-A,Monday,15:00,16:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SMA,False,True,9,R0014,15.0,16.0,1.0,lecture,HS2001-RAAD-3,SMA,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Saturday,14:00,15:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_DI,Theory,UNASSIGNED,PLM/RAS,False,True,8,R0015,14.0,15.0,1.0,lecture,HS2002-FCTC-I,PLM/RAS,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_DI,Theory,UNASSIGNED,PLM/RAS,False,True,9,R0016,15.0,16.0,1.0,lecture,HS2002-FCTC-I,PLM/RAS,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Thursday,08:00,09:00,CS2303-OOP,B1,,Lab,1321-A,AVD/SYD,False,False,2,R0017,8.0,9.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Thursday,08:00,09:00,CS2304-DBMS,B2,,Lab,1316-D,DSW/DNC,False,False,2,R0018,8.0,9.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Thursday,08:00,09:00,CS2305-DS-I,B3,,Lab,1316-D,SRR/RAS,False,False,2,R0019,8.0,9.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Thursday,09:00,10:00,CS2303-OOP,B1,,Lab,1321-A,AVD/SYD,False,False,3,R0020,9.0,10.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Thursday,09:00,10:00,CS2304-DBMS,B2,,Lab,1316-D,DSW/DNC,False,False,3,R0021,9.0,10.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Thursday,09:00,10:00,CS2305-DS-I,B3,,Lab,1316-A,SRR/RAS,False,False,3,R0022,9.0,10.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Thursday,10:00,11:00,MM0705-DM,,BMM0705_DM_T__DI,Theory,401,SSD,False,False,4,R0023,10.0,11.0,1.0,lecture,MM0705-DM,SSD,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-A,Thursday,11:00,12:00,CS2303-OOP,,,Theory,401,AVD,False,False,5,R0024,11.0,12.0,1.0,lecture,CS2303-OOP,AVD,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-A,Thursday,12:00,13:00,MM0705-DM,,BMM0705_DM_T__B5,Tutorial,1324,SSD,False,False,6,R0025,12.0,13.0,1.0,tutorial,MM0705-DM,SSD,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,10:00,11:00,CS2303-OOP,,,Theory,UNASSIGNED,AVD,False,True,4,R0026,10.0,11.0,1.0,lecture,CS2303-OOP,AVD,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Tuesday,11:00,12:00,CS2305-DS-I,,,Theory,UNASSIGNED,SRR,False,True,5,R0027,11.0,12.0,1.0,lecture,CS2305-DS-I,SRR,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Tuesday,12:00,13:00,CS2305-DS-I,B1,,Lab,1316-A,SRR/RAS,False,False,6,R0028,12.0,13.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,12:00,13:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SDS,False,False,6,R0029,12.0,13.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,12:00,13:00,CS2303-OOP,B3,,Lab,1321-A,AVD/SYD,False,False,6,R0030,12.0,13.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,13:00,14:00,CS2305-DS-I,B1,,Lab,1316-A,SRR/RAS,False,False,7,R0031,13.0,14.0,1.0,lab,CS2305-DS-I,SRR/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,13:00,14:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SDS,False,False,7,R0032,13.0,14.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,13:00,14:00,CS2303-OOP,B3,,Lab,1321-A,AVD/SYD,False,False,7,R0033,13.0,14.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Tuesday,17:00,18:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,AVD,False,True,11,R0034,17.0,18.0,1.0,lab,CS2306-DT-I,AVD,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Wednesday,08:00,09:00,CS2302-LDAM,B1,,Lab,1323-A,SMA/SDS,False,False,2,R0035,8.0,9.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,08:00,09:00,CS2303-OOP,B2,,Lab,1321-A,AVD/SYD,False,False,2,R0036,8.0,9.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,08:00,09:00,CS2304-DBMS,B3,,Lab,1316-A,DSW/DNC,False,False,2,R0037,8.0,9.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,09:00,10:00,CS2302-LDAM,B1,,Lab,1323-A,SMA/SDS,False,False,3,R0038,9.0,10.0,1.0,lab,CS2302-LDAM,SMA/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,09:00,10:00,CS2303-OOP,B2,,Lab,1321-A,AVD/SYD,False,False,3,R0039,9.0,10.0,1.0,lab,CS2303-OOP,AVD/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,09:00,10:00,CS2304-DBMS,B3,,Lab,UNASSIGNED,DSW/DNC,False,True,3,R0040,9.0,10.0,1.0,lab,CS2304-DBMS,DSW/DNC,22,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-A,Wednesday,10:00,11:00,MM0705-DM,,8MM0705_DM_T_1_DI,Theory,1325,SSD,False,False,4,R0041,10.0,11.0,1.0,lecture,MM0705-DM,SSD,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,11:00,12:00,CS2304-DBMS,,,Theory,1325,DSW,False,False,5,R0042,11.0,12.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-A,Wednesday,12:00,13:00,MM0705-DM,,8MM0705_DM_T__B6,Tutorial,1402,SSD,False,False,6,R0043,12.0,13.0,1.0,tutorial,MM0705-DM,SSD,66,1,Wing-B,0,False,,valid,clean
+Second Year CS-A,Wednesday,13:00,14:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,SMA,False,True,7,R0044,13.0,14.0,1.0,lab,CS2306-DT-I,SMA,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Friday,09:00,10:00,MM0705-DM,,BMM0705_DM_T__D2,Theory,UNASSIGNED,SMP,False,True,14,R0045,9.0,10.0,1.0,lecture,MM0705-DM,SMP,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Friday,10:00,11:00,CS2303-OOP,,,Theory,4284,DSJ,False,True,14,R0046,10.0,11.0,1.0,lecture,CS2303-OOP,DSJ,66,1,Wing-C,8,False,,review,needs human verification
+Second Year CS-B,Friday,11:00,12:00,MM0705-DM,,BMM0705_DM_T_1_B10,Tutorial,1325,TSP,False,False,15,R0047,11.0,12.0,1.0,tutorial,MM0705-DM,TSP,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-B,Friday,12:00,13:00,CS2302-LDAM,,,Theory,UNASSIGNED,VVK,False,True,15,R0048,12.0,13.0,1.0,lecture,CS2302-LDAM,VVK,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Friday,15:00,16:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,VVK,False,True,15,R0049,15.0,16.0,1.0,lab,CS2306-DT-I,VVK,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Saturday,14:00,15:00,HS2002-FCTC-I,,8HS2002_FCTC-I_T_0_D2,Theory,UNASSIGNED,RSS/SYD,False,True,15,R0050,14.0,15.0,1.0,lecture,HS2002-FCTC-I,RSS/SYD,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-I1_T_0_D2,Theory,UNASSIGNED,RSS/SYD,False,True,15,R0051,15.0,16.0,1.0,lecture,HS2002-FCTC-I,RSS/SYD,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Sunday,08:00,09:00,MM0705-DM,,BMM0705_DM_T_1_D2,Theory,1324,SMP,False,True,14,R0052,8.0,9.0,1.0,lecture,MM0705-DM,SMP,66,1,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,09:00,10:00,CS2302-LDAM,,,Theory,1324,VVK,False,True,14,R0053,9.0,10.0,1.0,lecture,CS2302-LDAM,VVK,66,1,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,10:00,11:00,CS2302-LDAM,B1,,Lab,1316-D,VVK/SDS,False,True,14,R0054,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,10:00,11:00,CS2303-OOP,B2,,Lab,1321-A,DSJ/SYD,False,True,14,R0055,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,10:00,11:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/DNC,False,True,14,R0056,10.0,11.0,1.0,lab,CS2304-DBMS,GDB/DNC,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,11:00,12:00,CS2302-LDAM,B1,,Lab,1316-D,VVK/SDS,False,True,15,R0057,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,11:00,12:00,CS2303-OOP,B2,,Lab,1321-A,DSJ/SYD,False,True,15,R0058,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Sunday,11:00,12:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/DNC,False,True,15,R0059,11.0,12.0,1.0,lab,CS2304-DBMS,GDB/DNC,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-B,Thursday,08:00,09:00,CS2304-DBMS,,,Theory,401,MPK,False,False,14,R0060,8.0,9.0,1.0,lecture,CS2304-DBMS,MPK,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-B,Thursday,09:00,10:00,CS2305-DS-I,,,Theory,401,NRB,False,False,14,R0061,9.0,10.0,1.0,lecture,CS2305-DS-I,NRB,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-B,Thursday,10:00,11:00,CS2305-DS-I,,,Lab,1323-A,NRB/RAS,False,True,14,R0062,10.0,11.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-B,Thursday,10:00,11:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,14,R0063,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Thursday,10:00,11:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,14,R0064,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Thursday,11:00,12:00,CS2305-DS-I,,61,Lab,1323-A,NRB/RAS,False,True,15,R0065,11.0,12.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-B,Thursday,11:00,12:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,15,R0066,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Thursday,11:00,12:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,15,R0067,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Thursday,17:00,18:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,DSJ,False,True,16,R0068,17.0,18.0,1.0,lab,CS2306-DT-I,DSJ,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Tuesday,08:00,09:00,CS2303-OOP,,,Theory,1324,DSJ,False,False,14,R0069,8.0,9.0,1.0,lecture,CS2303-OOP,DSJ,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,09:00,10:00,CS2305-DS-I,,,Theory,1324,NRB,False,False,14,R0070,9.0,10.0,1.0,lecture,CS2305-DS-I,NRB,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,10:00,11:00,CS2304-DBMS,B1,,Lab,1321-A,MPK/DNC,False,False,14,R0071,10.0,11.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,10:00,11:00,CS2305-DS-I,B2,,Lab,1323-A,SDD/RAS,False,False,14,R0072,10.0,11.0,1.0,lab,CS2305-DS-I,SDD/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,10:00,11:00,CS2302-LDAM,B3,,Lab,1326,VVK/SDS,False,False,14,R0073,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,11:00,12:00,CS2304-DBMS,B1,,Lab,1321-A,MPK/DNC,False,False,15,R0074,11.0,12.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,11:00,12:00,CS2305-DS-I,B2,,Lab,1323-A,SDD/RAS,False,False,15,R0075,11.0,12.0,1.0,lab,CS2305-DS-I,SDD/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,11:00,12:00,CS2302-LDAM,B3,,Lab,1326,VVK/SDS,False,False,15,R0076,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Tuesday,12:00,13:00,MM0705-DM,,BMM0705_DM_T0I_I_89,Tutorial,4024,TSP,False,False,15,R0077,12.0,13.0,1.0,tutorial,MM0705-DM,TSP,66,1,Wing-A,2,False,,valid,clean
+Second Year CS-B,Wednesday,08:00,09:00,CS2305-DS-I,,,Theory,1324,NRB,False,False,14,R0078,8.0,9.0,1.0,lecture,CS2305-DS-I,NRB,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,09:00,10:00,CS2304-DBMS,,,Theory,1324,MPK,False,False,14,R0079,9.0,10.0,1.0,lecture,CS2304-DBMS,MPK,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,10:00,11:00,CS2303-OOP,B1,,Lab,1321-A,DSJ/SYD,False,False,14,R0080,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,10:00,11:00,CS2304-DBMS,B2,,Lab,1326,MPK/DNC,False,False,14,R0081,10.0,11.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,10:00,11:00,CS2305-DS-I,B3,,Lab,1323-A,NRB/RAS,False,False,14,R0082,10.0,11.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,11:00,12:00,CS2303-OOP,B1,,Lab,1321-A,DSJ/SYD,False,False,15,R0083,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,11:00,12:00,CS2304-DBMS,B2,,Lab,1326,MPK/DNC,False,False,15,R0084,11.0,12.0,1.0,lab,CS2304-DBMS,MPK/DNC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,11:00,12:00,CS2305-DS-I,B3,,Lab,1323-A,NRB/RAS,False,False,15,R0085,11.0,12.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,Wednesday,12:00,13:00,MM0705-DM,,8MM0705_DM_T_1_88,Tutorial,1309,TSP,False,True,15,R0086,12.0,13.0,1.0,tutorial,MM0705-DM,TSP,66,1,Wing-A,3,False,,review,needs human verification
+Second Year CS-B,Wednesday,16:00,17:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SMP,False,True,15,R0087,16.0,17.0,1.0,lecture,HS2001-RAAD-3,SMP,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-B,Wednesday,17:00,18:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,SMP,False,True,16,R0088,17.0,18.0,1.0,lab,CS2306-DT-I,SMP,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Friday,09:00,10:00,MM0705-DM,,BMM0705_DM_T_I_D3,Theory,410,VSN,False,True,17,R0089,9.0,10.0,1.0,lecture,MM0705-DM,VSN,66,1,Wing-B,Ground,False,,review,needs human verification
+Second Year CS-C,Friday,10:00,11:00,CS2305-DS-I,,,Theory,UNASSIGNED,RJB,False,True,17,R0090,10.0,11.0,1.0,lecture,CS2305-DS-I,RJB,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Friday,12:00,13:00,CS2303-OOP,,,Theory,1324,SGL,False,False,17,R0091,12.0,13.0,1.0,lecture,CS2303-OOP,SGL,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-C,Friday,13:00,14:00,CS2304-DBMS,,,Theory,1324,DSW,False,False,18,R0092,13.0,14.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-C,Friday,14:00,15:00,CS2302-LDAM,,,Theory,1324,KHW,False,False,18,R0093,14.0,15.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-C,Friday,17:00,18:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,PPG,False,True,18,R0094,17.0,18.0,1.0,lab,CS2306-DT-I,PPG,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Saturday,14:00,15:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D3,Theory,UNASSIGNED,RSS/VSN,False,True,18,R0095,14.0,15.0,1.0,lecture,HS2002-FCTC-I,RSS/VSN,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D3,Theory,UNASSIGNED,RSS/VSN,False,True,18,R0096,15.0,16.0,1.0,lecture,HS2002-FCTC-I,RSS/VSN,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Sunday,09:00,10:00,MM0705-DM,,BMM0705_DM_T_I_D3,Theory,4124,VSN,False,True,17,R0097,9.0,10.0,1.0,lecture,MM0705-DM,VSN,66,1,Wing-C,2,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,10:00,11:00,CS2305-DS-I,,,Theory,4242,RJB,False,True,17,R0098,10.0,11.0,1.0,lecture,CS2305-DS-I,RJB,66,1,Wing-C,4,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,11:00,12:00,MM0705-DM,,BMM0705_DM_T__B,Tutorial,4024,PPG,False,True,17,R0099,11.0,12.0,1.0,tutorial,MM0705-DM,PPG,66,1,Wing-A,2,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,12:00,13:00,CS2302-LDAM,B1,,Lab,1316-D,KHW/SPK,False,True,17,R0100,12.0,13.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,12:00,13:00,CS2303-OOP,B2,,Lab,1321-A,SGL/SV,False,True,17,R0101,12.0,13.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,12:00,13:00,CS2304-DBMS,B3,,Lab,1316-A,DSW/ASM,False,True,17,R0102,12.0,13.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,13:00,14:00,CS2302-LDAM,B1,,Lab,1316-D,KHW/SPK,False,True,18,R0103,13.0,14.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,13:00,14:00,CS2303-OOP,B2,,Lab,1321-A,SGL/SV,False,True,18,R0104,13.0,14.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Sunday,13:00,14:00,CS2304-DBMS,B3,,Lab,1316-A,DSW/ASM,False,True,18,R0105,13.0,14.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-C,Thursday,12:00,13:00,CS2305-DS-I,,,Lab,1316-A,RJB/VSN,False,True,17,R0106,12.0,13.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-C,Thursday,12:00,13:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/ASM,False,False,17,R0107,12.0,13.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Thursday,12:00,13:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SPK,False,False,17,R0108,12.0,13.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Thursday,13:00,14:00,CS2304-DBMS,B1,,Lab,1321-A,DSW/ASM,False,False,18,R0109,13.0,14.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Thursday,13:00,14:00,CS2305-DS-I,B2,,Lab,1316-A,RJB/VSN,False,False,18,R0110,13.0,14.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Thursday,13:00,14:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SPK,False,False,18,R0111,13.0,14.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Thursday,14:00,15:00,CS2303-OOP,,,Theory,1324,SGL,False,False,18,R0112,14.0,15.0,1.0,lecture,CS2303-OOP,SGL,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,08:00,09:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,DSW,False,True,17,R0113,8.0,9.0,1.0,lab,CS2306-DT-I,DSW,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Tuesday,10:00,11:00,CS2304-DBMS,,,Theory,1325,DSW,False,False,17,R0114,10.0,11.0,1.0,lecture,CS2304-DBMS,DSW,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,11:00,12:00,CS2302-LDAM,,,Theory,1325,KHW,False,False,17,R0115,11.0,12.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,12:00,13:00,CS2303-OOP,B1,,Lab,1329,SGL/SV,False,True,17,R0116,12.0,13.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,ocr_room_correction,review,ocr_room_correction; needs human verification
+Second Year CS-C,Tuesday,12:00,13:00,CS2304-DBMS,B2,,Lab,1327,DSW/ASM,False,False,17,R0117,12.0,13.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,12:00,13:00,CS2305-DS-I,B3,,Lab,1326,RJB/VSN,False,False,17,R0118,12.0,13.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,13:00,14:00,CS2303-OOP,B1,,Lab,1329,SGL/SV,False,True,18,R0119,13.0,14.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,review,needs human verification
+Second Year CS-C,Tuesday,13:00,14:00,CS2304-DBMS,B2,,Lab,1327,DSW/ASM,False,False,18,R0120,13.0,14.0,1.0,lab,CS2304-DBMS,DSW/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,13:00,14:00,CS2305-DS-I,B3,,Lab,1326,RJB/VSN,False,False,18,R0121,13.0,14.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Tuesday,14:00,15:00,MM0705-DM,,BMM0705_DM_T__BI2,Tutorial,4024,PPG,False,False,18,R0122,14.0,15.0,1.0,tutorial,MM0705-DM,PPG,66,1,Wing-A,2,False,,valid,clean
+Second Year CS-C,Tuesday,16:00,17:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,KHW,False,True,18,R0123,16.0,17.0,1.0,lecture,HS2001-RAAD-3,KHW,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-C,Wednesday,11:00,12:00,CS2305-DS-I,,,Theory,4024,RJB,False,False,17,R0124,11.0,12.0,1.0,lecture,CS2305-DS-I,RJB,66,1,Wing-A,2,False,,valid,clean
+Second Year CS-C,Wednesday,12:00,13:00,CS2305-DS-I,B1,,Lab,1316-A,RJB/VSN,False,False,17,R0125,12.0,13.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Wednesday,12:00,13:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SPK,False,False,17,R0126,12.0,13.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Wednesday,12:00,13:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,17,R0127,12.0,13.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Wednesday,13:00,14:00,CS2305-DS-I,B1,,Lab,1316-A,RJB/VSN,False,False,18,R0128,13.0,14.0,1.0,lab,CS2305-DS-I,RJB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Wednesday,13:00,14:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SPK,False,False,18,R0129,13.0,14.0,1.0,lab,CS2302-LDAM,KHW/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Wednesday,13:00,14:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,18,R0130,13.0,14.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-C,Wednesday,14:00,15:00,MM0705-DM,,8MM0705_DM_TO_1_BI3,Tutorial,1402,PPG,False,False,18,R0131,14.0,15.0,1.0,tutorial,MM0705-DM,PPG,66,1,Wing-B,0,False,,valid,clean
+Second Year CS-C,Wednesday,17:00,18:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,KHW,False,True,18,R0132,17.0,18.0,1.0,lab,CS2306-DT-I,KHW,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-D,Friday,10:00,11:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,VBM,False,True,20,R0133,10.0,11.0,1.0,lab,CS2306-DT-I,VBM,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-D,Friday,10:00,11:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,SGL,False,True,20,R0134,10.0,11.0,1.0,lab,CS2306-DT-I,SGL,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-D,Friday,11:00,12:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,SPK,False,True,20,R0135,11.0,12.0,1.0,lab,CS2306-DT-I,SPK,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-D,Friday,12:00,13:00,MM0705-DM,,BMM0705_DM_T_1_B14,Tutorial,4024,VBM,False,False,20,R0136,12.0,13.0,1.0,tutorial,MM0705-DM,VBM,66,1,Wing-A,2,False,,valid,clean
+Second Year CS-D,Friday,13:00,14:00,CS2305-DS-I,,,Theory,1413,LAB,False,True,20,R0137,13.0,14.0,1.0,lecture,CS2305-DS-I,LAB,66,1,Wing-B,1,False,,review,needs human verification
+Second Year CS-D,Friday,14:00,15:00,CS2302-LDAM,,,Theory,4134,SMA,False,True,21,R0138,14.0,15.0,1.0,lecture,CS2302-LDAM,SMA,66,1,Wing-B,3,False,,review,needs human verification
+Second Year CS-D,Friday,15:00,16:00,CS2304-DBMS,,,Theory,4134,SPK,False,True,21,R0139,15.0,16.0,1.0,lecture,CS2304-DBMS,SPK,66,1,Wing-B,3,False,,review,needs human verification
+Second Year CS-D,Saturday,14:00,15:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D4,Theory,UNASSIGNED,SGL/SV,False,True,21,R0140,14.0,15.0,1.0,lecture,HS2002-FCTC-I,SGL/SV,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-D,Saturday,15:00,16:00,HS2002-FCTC-I,,BHS2002_FCTC-1_T_0_D4,Theory,UNASSIGNED,SGL/SV,False,True,21,R0141,15.0,16.0,1.0,lecture,HS2002-FCTC-I,SGL/SV,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-D,Sunday,10:00,11:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SGL,False,True,20,R0142,10.0,11.0,1.0,lecture,HS2001-RAAD-3,SGL,66,1,UNASSIGNED,Unassigned,True,verify_sunday; missing_room,review,UNASSIGNED room; verify_sunday; missing_room; needs human verification
+Second Year CS-D,Sunday,13:00,14:00,CS2302-LDAM,,,Theory,UNASSIGNED,SMA,False,True,20,R0143,13.0,14.0,1.0,lecture,CS2302-LDAM,SMA,66,1,UNASSIGNED,Unassigned,True,verify_sunday; missing_room,review,UNASSIGNED room; verify_sunday; missing_room; needs human verification
+Second Year CS-D,Sunday,14:00,15:00,CS2303-OOP,B1,,Lab,1321-A,SGL/SV,False,True,21,R0144,14.0,15.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Sunday,14:00,15:00,CS2304-DBMS,B2,,Lab,1316-D,SPK/ASM,False,True,21,R0145,14.0,15.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Sunday,14:00,15:00,CS2305-DS-I,B3,,Lab,1316-A,VVM/VSN,False,True,21,R0146,14.0,15.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Sunday,15:00,16:00,CS2303-OOP,B1,,Lab,1321-A,SGL/SV,False,True,21,R0147,15.0,16.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Sunday,15:00,16:00,CS2304-DBMS,B2,,Lab,1316-D,SPK/ASM,False,True,21,R0148,15.0,16.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Sunday,15:00,16:00,CS2305-DS-I,B3,,Lab,1316-A,VVM/VSN,False,True,21,R0149,15.0,16.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Sunday,16:00,17:00,CS2304-DBMS,,,Theory,1328,SPK,False,True,21,R0150,16.0,17.0,1.0,lecture,CS2304-DBMS,SPK,66,1,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-D,Thursday,13:00,14:00,CS2303-OOP,,,Theory,1410,SDD,False,True,20,R0151,13.0,14.0,1.0,lecture,CS2303-OOP,SDD,66,1,Wing-B,1,False,,review,needs human verification
+Second Year CS-D,Thursday,14:00,15:00,CS2305-DS-I,B2,,Lab,1316-A,LAB/VSN,False,False,21,R0152,14.0,15.0,1.0,lab,CS2305-DS-I,LAB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Thursday,14:00,15:00,CS2302-LDAM,B3,,Lab,1316-D,SMA/SPK,False,False,21,R0153,14.0,15.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Thursday,14:00,15:00,CS2304-DBMS,B8,,Lab,1321-A,SPK/ASM,False,True,21,R0154,14.0,15.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,validate_batch,review,validate_batch; needs human verification
+Second Year CS-D,Thursday,15:00,16:00,CS2304-DBMS,B1,,Lab,1321-A,SPK/ASM,False,False,21,R0155,15.0,16.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Thursday,15:00,16:00,CS2305-DS-I,B2,,Lab,1316-A,LAB/VSN,False,False,21,R0156,15.0,16.0,1.0,lab,CS2305-DS-I,LAB/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Thursday,15:00,16:00,CS2302-LDAM,B3,,Lab,1316-D,SMA/SPK,False,False,21,R0157,15.0,16.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Thursday,16:00,17:00,CS2305-DS-I,,,Theory,1324,LAB,False,False,21,R0158,16.0,17.0,1.0,lecture,CS2305-DS-I,LAB,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-D,Thursday,17:00,18:00,MM0705-DM,,BMM0705_DM_T_I_D4,Theory,1324,VBM,False,False,21,R0159,17.0,18.0,1.0,lecture,MM0705-DM,VBM,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_B16,Tutorial,4024,VBM,False,False,20,R0160,13.0,14.0,1.0,tutorial,MM0705-DM,VBM,66,1,Wing-A,2,False,,valid,clean
+Second Year CS-D,Tuesday,14:00,15:00,CS2305-DS-I,,B,Lab,1316-A,VVM/VSN,False,True,21,R0161,14.0,15.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-D,Tuesday,14:00,15:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SPK,False,False,21,R0162,14.0,15.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,14:00,15:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,21,R0163,14.0,15.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,15:00,16:00,CS2305-DS-I,B1,,Lab,1316-A,VVM/VSN,False,False,21,R0164,15.0,16.0,1.0,lab,CS2305-DS-I,VVM/VSN,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,15:00,16:00,CS2302-LDAM,B2,,Lab,1316-D,SMA/SPK,False,False,21,R0165,15.0,16.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,15:00,16:00,CS2303-OOP,B3,,Lab,1321-A,SGL/SV,False,False,21,R0166,15.0,16.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,16:00,17:00,CS2305-DS-I,,,Theory,1328,LAB,False,False,21,R0167,16.0,17.0,1.0,lecture,CS2305-DS-I,LAB,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-D,Tuesday,17:00,18:00,MM0705-DM,,BMM0705_DM_T_1_D4,Theory,1328,VBM,False,False,21,R0168,17.0,18.0,1.0,lecture,MM0705-DM,VBM,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-D,Wednesday,12:00,13:00,CS2303-OOP,,,Theory,1324,SDD,False,False,20,R0169,12.0,13.0,1.0,lecture,CS2303-OOP,SDD,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-D,Wednesday,13:00,14:00,MM0705-DM,,8MM0705_DM_T__B15,Tutorial,1309,VBM,False,True,20,R0170,13.0,14.0,1.0,tutorial,MM0705-DM,VBM,66,1,Wing-A,3,False,,review,needs human verification
+Second Year CS-D,Wednesday,14:00,15:00,CS2302-LDAM,B1,,Lab,1316-D,SMA/SPK,False,False,21,R0171,14.0,15.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Wednesday,14:00,15:00,CS2303-OOP,B2,,Lab,1321-A,SGL/SV,False,False,21,R0172,14.0,15.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Wednesday,14:00,15:00,CS2304-DBMS,B3,,Lab,1316-A,SPK/ASM,False,False,21,R0173,14.0,15.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Wednesday,15:00,16:00,CS2302-LDAM,,BI,Lab,1316-D,SMA/SPK,False,True,21,R0174,15.0,16.0,1.0,lab,CS2302-LDAM,SMA/SPK,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-D,Wednesday,15:00,16:00,CS2303-OOP,B2,,Lab,1321-D,SGL/SV,False,False,21,R0175,15.0,16.0,1.0,lab,CS2303-OOP,SGL/SV,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-D,Wednesday,15:00,16:00,CS2304-DBMS,B3,,Lab,1316-A,SPK/ASM,False,False,21,R0176,15.0,16.0,1.0,lab,CS2304-DBMS,SPK/ASM,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Friday,10:00,11:00,CS2306-DT-I,B2,,Tutorial,UNASSIGNED,PPG,False,True,23,R0177,10.0,11.0,1.0,lab,CS2306-DT-I,PPG,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-E,Friday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_DS,Theory,1325,SMK,False,False,23,R0178,13.0,14.0,1.0,lecture,MM0705-DM,SMK,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Friday,14:00,15:00,CS2303-OOP,,,Theory,1325,SRJ,False,False,23,R0179,14.0,15.0,1.0,lecture,CS2303-OOP,SRJ,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Friday,15:00,16:00,CS2305-DS-I,,,Theory,1325,PPG,False,False,23,R0180,15.0,16.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Friday,17:00,18:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,SRJ,False,True,24,R0181,17.0,18.0,1.0,lecture,HS2001-RAAD-3,SRJ,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-E,Saturday,14:00,15:00,HS2002-FCTC-I,,8HS2002_FCTC-I1_T_0_D5,Theory,UNASSIGNED,SMK/MVK,False,True,23,R0182,14.0,15.0,1.0,lecture,HS2002-FCTC-I,SMK/MVK,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-E,Saturday,15:00,16:00,HS2002-FCTC-I,,8HS2002_FCTC-1_T_0_D5,Theory,UNASSIGNED,SMK/MVK,False,True,23,R0183,15.0,16.0,1.0,lecture,HS2002-FCTC-I,SMK/MVK,66,2,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-E,Sunday,14:00,15:00,CS2302-LDAM,,,Theory,1328,KHW,False,True,23,R0184,14.0,15.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-E,Sunday,15:00,16:00,CS2304-DBMS,,,Theory,1328,GDB,False,True,23,R0185,15.0,16.0,1.0,lecture,CS2304-DBMS,GDB,66,1,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-E,Sunday,16:00,17:00,CS2305-DS-I,,61,Lab,1316-A,PPG/MVK,False,True,24,R0186,16.0,17.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,verify_sunday; missing_batch,review,verify_sunday; missing_batch; needs human verification
+Second Year CS-E,Sunday,16:00,17:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SDW,False,True,24,R0187,16.0,17.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-E,Sunday,16:00,17:00,CS2303-OOP,B3,,Lab,1321-A,SRJ/VTP,False,True,24,R0188,16.0,17.0,1.0,lab,CS2303-OOP,SRJ/VTP,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-E,Sunday,17:00,18:00,CS2303-OOP,,B83,Lab,1321-A,SRJ/VTP,False,True,24,R0189,17.0,18.0,1.0,lab,CS2303-OOP,SRJ/VTP,22,2,Wing-A,3,False,verify_sunday; missing_batch,review,verify_sunday; missing_batch; needs human verification
+Second Year CS-E,Sunday,17:00,18:00,CS2305-DS-I,B1,,Lab,1316-A,PPG/MVK,False,True,24,R0190,17.0,18.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-E,Sunday,17:00,18:00,CS2302-LDAM,B2,,Lab,1316-D,KHW/SDW,False,True,24,R0191,17.0,18.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,verify_sunday,review,verify_sunday; needs human verification
+Second Year CS-E,Thursday,12:00,13:00,MM0705-DM,,BMM0705_DM_T_I_BI9,Tutorial,1402,SMK,False,False,23,R0192,12.0,13.0,1.0,tutorial,MM0705-DM,SMK,66,1,Wing-B,0,False,,valid,clean
+Second Year CS-E,Thursday,13:00,14:00,MM0705-DM,,BMM0705_DM_T_1_BI7,Tutorial,1326,SMK,False,False,23,R0193,13.0,14.0,1.0,tutorial,MM0705-DM,SMK,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Thursday,14:00,15:00,CS2305-DS-I,,,Theory,1325,PPG,False,False,23,R0194,14.0,15.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Thursday,15:00,16:00,CS2303-OOP,,,Theory,1325,SRJ,False,False,23,R0195,15.0,16.0,1.0,lecture,CS2303-OOP,SRJ,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Thursday,16:00,17:00,CS2304-DBMS,,B,Lab,1321-A,GDB/SPJ,False,True,24,R0196,16.0,17.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-E,Thursday,16:00,17:00,CS2305-DS-I,B2,,Lab,1316-A,PPG/MVK,False,False,24,R0197,16.0,17.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Thursday,16:00,17:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SDW,False,False,24,R0198,16.0,17.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Thursday,17:00,18:00,CS2305-DS-I,,B82,Lab,UNASSIGNED,PPG/MVK,False,True,24,R0199,17.0,18.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,UNASSIGNED,Unassigned,True,missing_room; missing_batch,review,UNASSIGNED room; missing_room; missing_batch; needs human verification
+Second Year CS-E,Thursday,17:00,18:00,CS2304-DBMS,B1,,Lab,1321-A,GDB/SPJ,False,False,24,R0200,17.0,18.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Thursday,17:00,18:00,CS2302-LDAM,B3,,Lab,1316-D,KHW/SDW,False,False,24,R0201,17.0,18.0,1.0,lab,CS2302-LDAM,KHW/SDW,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,10:00,11:00,CS2306-DT-I,B1,,Tutorial,UNASSIGNED,GDB,False,True,23,R0202,10.0,11.0,1.0,lab,CS2306-DT-I,GDB,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-E,Tuesday,13:00,14:00,CS2302-LDAM,,,Theory,1325,KHW,False,False,23,R0203,13.0,14.0,1.0,lecture,CS2302-LDAM,KHW,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,14:00,15:00,CS2304-DBMS,,,Theory,1325,GDB,False,False,23,R0204,14.0,15.0,1.0,lecture,CS2304-DBMS,GDB,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,15:00,16:00,CS2305-DS-I,,,Theory,1325,PPG,False,False,23,R0205,15.0,16.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,16:00,17:00,CS2302-LDAM,B1,,Lab,1316-D,FMI/SDW,False,True,24,R0206,16.0,17.0,1.0,lab,CS2302-LDAM,FMI/SDW,22,2,Wing-A,3,False,,review,needs human verification
+Second Year CS-E,Tuesday,16:00,17:00,CS2303-OOP,B2,,Lab,1321-A,SNU/VTP,False,False,24,R0207,16.0,17.0,1.0,lab,CS2303-OOP,SNU/VTP,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,16:00,17:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/SPJ,False,False,24,R0208,16.0,17.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,17:00,18:00,CS2302-LDAM,,B,Lab,1316-D,FMI/SDW,False,True,24,R0209,17.0,18.0,1.0,lab,CS2302-LDAM,FMI/SDW,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-E,Tuesday,17:00,18:00,CS2303-OOP,B2,,Lab,1321-A,SNU/VTP,False,False,24,R0210,17.0,18.0,1.0,lab,CS2303-OOP,SNU/VTP,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Tuesday,17:00,18:00,CS2304-DBMS,B3,,Lab,1316-A,GDB/SPJ,False,False,24,R0211,17.0,18.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,13:00,14:00,MM0705-DM,,8MM0705_DM_T_1_B18,Tutorial,1326,SMK,False,False,23,R0212,13.0,14.0,1.0,tutorial,MM0705-DM,SMK,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,14:00,15:00,CS2306-DT-I,B3,,Tutorial,UNASSIGNED,KHW,False,True,23,R0213,14.0,15.0,1.0,lab,CS2306-DT-I,KHW,22,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-E,Wednesday,15:00,16:00,MM0705-DM,,8MM0705_DM_T_I_DS,Theory,4124,SMK,False,True,23,R0214,15.0,16.0,1.0,lecture,MM0705-DM,SMK,66,1,Wing-C,2,False,,review,needs human verification
+Second Year CS-E,Wednesday,16:00,17:00,CS2303-OOP,B1,,Lab,1321-A,SRJ/VTP,False,False,24,R0215,16.0,17.0,1.0,lab,CS2303-OOP,SRJ/VTP,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,16:00,17:00,CS2304-DBMS,B2,,Lab,1316-D,GDB/SPJ,False,False,24,R0216,16.0,17.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,16:00,17:00,CS2305-DS-I,B3,,Lab,1316-A,PPG/MVK,False,False,24,R0217,16.0,17.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,17:00,18:00,CS2303-OOP,B1,,Lab,1321-A,SUA/VTP,False,False,24,R0218,17.0,18.0,1.0,lab,CS2303-OOP,SUA/VTP,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,17:00,18:00,CS2304-DBMS,B2,,Lab,1316-D,GDB/SPJ,False,False,24,R0219,17.0,18.0,1.0,lab,CS2304-DBMS,GDB/SPJ,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-E,Wednesday,17:00,18:00,CS2305-DS-I,B3,,Lab,1316-A,PPG/MVK,False,False,24,R0220,17.0,18.0,1.0,lab,CS2305-DS-I,PPG/MVK,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Friday,08:00,09:00,CS2304-DBMS,,,Theory,1325,RSS,False,False,27,R0221,8.0,9.0,1.0,lecture,CS2304-DBMS,RSS,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-F,Friday,09:00,10:00,CS2303-OOP,,,Theory,1325,SNU,False,False,28,R0222,9.0,10.0,1.0,lecture,CS2303-OOP,SNU,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-F,Friday,10:00,11:00,HS2001-RAAD-3,,,Theory,UNASSIGNED,PAK,False,True,29,R0223,10.0,11.0,1.0,lecture,HS2001-RAAD-3,PAK,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-F,Friday,11:00,12:00,CS2305-DS-I,,,Theory,1410,PPG,False,True,30,R0224,11.0,12.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-B,1,False,,review,needs human verification
+Second Year CS-F,Monday,08:00,09:00,CS2302-LDAM,B1,,Lab,1316-D,PAK/KSB,False,False,27,R0225,8.0,9.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Monday,08:00,09:00,CS2303-OOP,B2,,Lab,1323-D,SNU/TC,False,False,27,R0226,8.0,9.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Monday,08:00,09:00,CS2304-DBMS,B3,,Lab,1321-D,RSS/SSH,False,False,27,R0227,8.0,9.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Monday,09:00,10:00,CS2302-LDAM,B1,,Lab,1316-D,PAK/KSB,False,False,28,R0228,9.0,10.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Monday,09:00,10:00,CS2303-OOP,B2,,Lab,1323-D,SNU/TC,False,False,28,R0229,9.0,10.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Monday,09:00,10:00,CS2304-DBMS,B3,,Lab,1321-D,RSS/SSH,False,False,28,R0230,9.0,10.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Monday,10:00,11:00,CS2302-LDAM,,,Theory,4104,PAK,False,True,29,R0231,10.0,11.0,1.0,lecture,CS2302-LDAM,PAK,66,1,Wing-B,0,False,,review,needs human verification
+Second Year CS-F,Monday,11:00,12:00,CS2302-LDAM,,,Theory,4104,PAK,False,True,30,R0232,11.0,12.0,1.0,lecture,CS2302-LDAM,PAK,66,1,Wing-B,0,False,,review,needs human verification
+Second Year CS-F,Thursday,08:00,09:00,CS2303-OOP,B1,,Lab,1323-D,SNU/TC,False,False,27,R0233,8.0,9.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Thursday,08:00,09:00,CS2304-DBMS,B2,,Lab,1323-A,RSS/SSH,False,False,27,R0234,8.0,9.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Thursday,08:00,09:00,CS2305-DS-I,B3,,Lab,1321-D,SDD/SUA,False,False,27,R0235,8.0,9.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Thursday,09:00,10:00,CS2303-OOP,B1,,Lab,1323-D,SNU/TC,False,False,28,R0236,9.0,10.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Thursday,09:00,10:00,CS2304-DBMS,B2,,Lab,1323-A,RSS/SSH,False,False,28,R0237,9.0,10.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Thursday,09:00,10:00,CS2305-DS-I,B3,,Lab,1321-D,SDD/SUA,False,False,28,R0238,9.0,10.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Thursday,10:00,11:00,CS2305-DS-I,,,Theory,3825,PPG,False,True,29,R0239,10.0,11.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-C,2,False,,review,needs human verification
+Second Year CS-F,Thursday,11:00,12:00,CS2303-OOP,,,Theory,1325,SNU,False,False,30,R0240,11.0,12.0,1.0,lecture,CS2303-OOP,SNU,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,08:00,09:00,CS2304-DBMS,B1,,Lab,1323-D,RSS/SSH,False,False,27,R0241,8.0,9.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,08:00,09:00,CS2305-DS-I,B2,,Lab,1321-A,PPG/SUA,False,False,27,R0242,8.0,9.0,1.0,lab,CS2305-DS-I,PPG/SUA,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,08:00,09:00,CS2302-LDAM,B3,,Lab,1316-D,PAK/KSB,False,False,27,R0243,8.0,9.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,09:00,10:00,CS2304-DBMS,B1,,Lab,1323-D,RSS/SSH,False,False,28,R0244,9.0,10.0,1.0,lab,CS2304-DBMS,RSS/SSH,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,09:00,10:00,CS2305-DS-I,B2,,Lab,1321-A,PPG/SUA,False,False,28,R0245,9.0,10.0,1.0,lab,CS2305-DS-I,PPG/SUA,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,09:00,10:00,CS2302-LDAM,B3,,Lab,1316-D,PAK/KSB,False,False,28,R0246,9.0,10.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,10:00,11:00,MM0705-DM,,8MM0705_DM_T__D6,Theory,1328,SMP,False,False,29,R0247,10.0,11.0,1.0,lecture,MM0705-DM,SMP,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-F,Tuesday,11:00,12:00,CS2305-DS-I,,,Theory,1328,PPG,False,False,30,R0248,11.0,12.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,08:00,09:00,CS2305-DS-I,B1,,Lab,1321-D,SDD/SUA,False,False,27,R0249,8.0,9.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,08:00,09:00,CS2302-LDAM,B2,,Lab,1316-D,PAK/KSB,False,False,27,R0250,8.0,9.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,08:00,09:00,CS2303-OOP,B3,,Lab,1323-D,SNU/TC,False,False,27,R0251,8.0,9.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,09:00,10:00,CS2305-DS-I,B1,,Lab,1321-D,SDD/SUA,False,False,28,R0252,9.0,10.0,1.0,lab,CS2305-DS-I,SDD/SUA,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,09:00,10:00,CS2302-LDAM,B2,,Lab,1316-D,PAK/KSB,False,False,28,R0253,9.0,10.0,1.0,lab,CS2302-LDAM,PAK/KSB,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,09:00,10:00,CS2303-OOP,B3,,Lab,1323-D,SNU/TC,False,False,28,R0254,9.0,10.0,1.0,lab,CS2303-OOP,SNU/TC,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,Wednesday,10:00,11:00,CS2304-DBMS,,,Theory,UNASSIGNED,RSS,False,True,29,R0255,10.0,11.0,1.0,lecture,CS2304-DBMS,RSS,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification
+Second Year CS-F,Wednesday,11:00,12:00,MM0705-DM,,8MM0705_DM_T_1_D6,Theory,UNASSIGNED,SMP,False,True,30,R0256,11.0,12.0,1.0,lecture,MM0705-DM,SMP,66,1,UNASSIGNED,Unassigned,True,missing_room,review,UNASSIGNED room; missing_room; needs human verification

@@ -1,8 +1,19 @@
 # EDA findings
 
-- The timetable has 256 events across six divisions, with Tuesday and Wednesday carrying the highest event counts.
-- 42 rows (16.4%) have no room; they are retained as `UNASSIGNED` and excluded from room/flow calculations.
-- `Sunday` contains 34 rows and remains an extraction ambiguity requiring human verification.
-- The common rooms are 1321-A, 1316-D and 1316-A; room 329 occurs once and was corrected to 1329 because of adjacent 1329 evidence.
-- B8 occurs once and is flagged as impossible because known batches are B1-B3.
-- Thursday 10:00 and 11:00 are among the highest CCS slots in the default equal-weight model.
+- The source has 256 schedule rows across six divisions. Explore daily and
+  hourly distributions in the React dashboard's **Explore data** page.
+- 42 rows (16.4%) have no room. They are retained as `UNASSIGNED`; room
+  utilization counts named rooms only, while room availability cannot infer an
+  unlisted assignment.
+- `Sunday` contains 34 rows and remains an extraction ambiguity requiring
+  human verification. No source PDF is present in the workspace.
+- The room value `329` occurs once and was normalized to `1329` based on
+  adjacent same-division/day room evidence; review the source before treating
+  that correction as authoritative.
+- `B8` occurs once and is flagged because the known batch labels are B1–B3.
+- Thursday 10:00 and 11:00 each have five events, 198 assumed scheduled
+  students, and CCS 53.17. See the complete event list in
+  `outputs/thursday_peak_events.csv` and the report.
+- Regenerated counts and model scores are documented in
+  `docs/PROJECT_REPORT.md`; machine-readable quality counts are in
+  `outputs/data_quality_summary.csv` and `outputs/validation_issue_counts.csv`.

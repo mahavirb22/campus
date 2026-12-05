@@ -8,6 +8,7 @@ export type PageKey =
   | "free"
   | "faculty"
   | "cleaning"
+  | "explore"
   | "pipeline"
   | "models"
   | "whatif"
@@ -72,6 +73,7 @@ export interface ModelRow {
   target: string;
   model: string;
   MAE: number;
+  MSE: number;
   RMSE: number;
   R2: number;
   MAPE: number;
@@ -82,9 +84,13 @@ export interface VenueCrowdResult {
   scope: string;
   model: string;
   MAE: number;
+  MSE: number;
   RMSE: number;
   R2: number;
   n_eval: number;
+  n_train: number;
+  test_start: string;
+  test_end: string;
 }
 
 export interface VenueCrowdForecast {
@@ -108,6 +114,7 @@ export interface VenueCrowdValidation {
   hour: number;
   actual_people: number;
   predicted_people: number;
+  residual: number;
   capacity: number;
   model: string;
 }

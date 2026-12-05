@@ -1,11 +1,11 @@
-division,active_hour,day,slot_start,slot_end,course_code,batch,course_detail,session_type,room,faculty_code,time_inferred,needs_review,page,row_id,start_hour,end_hour,duration_h,event_type,subject,faculty,headcount,faculty_count,wing,floor,unassigned_room,clean_notes
-Second Year CS-A,10,Thursday,10:00,11:00,MM0705-DM,,BMM0705_DM_T__DI,Theory,401,SSD,False,False,4,R0023,10.0,11.0,1.0,lecture,MM0705-DM,SSD,66,1,Wing-A,Ground,False,clean
-Second Year CS-B,10,Thursday,10:00,11:00,CS2305-DS-I,,,Lab,1323-A,NRB/RAS,False,True,14,R0062,10.0,11.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,10,Thursday,10:00,11:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,14,R0063,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-B,10,Thursday,10:00,11:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,14,R0064,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-F,10,Thursday,10:00,11:00,CS2305-DS-I,,,Theory,3825,PPG,False,True,29,R0239,10.0,11.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-C,2,False,needs human verification
-Second Year CS-A,11,Thursday,11:00,12:00,CS2303-OOP,,,Theory,401,AVD,False,False,5,R0024,11.0,12.0,1.0,lecture,CS2303-OOP,AVD,66,1,Wing-A,Ground,False,clean
-Second Year CS-B,11,Thursday,11:00,12:00,CS2305-DS-I,,61,Lab,1323-A,NRB/RAS,False,True,15,R0065,11.0,12.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,needs human verification
-Second Year CS-B,11,Thursday,11:00,12:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,15,R0066,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,clean
-Second Year CS-B,11,Thursday,11:00,12:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,15,R0067,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,clean
-Second Year CS-F,11,Thursday,11:00,12:00,CS2303-OOP,,,Theory,1325,SNU,False,False,30,R0240,11.0,12.0,1.0,lecture,CS2303-OOP,SNU,66,1,Wing-A,3,False,clean
+division,active_hour,day,slot_start,slot_end,course_code,batch,course_detail,session_type,room,faculty_code,time_inferred,needs_review,page,row_id,start_hour,end_hour,duration_h,event_type,subject,faculty,headcount,faculty_count,wing,floor,unassigned_room,validation_issues,validation_status,clean_notes
+Second Year CS-A,10,Thursday,10:00,11:00,MM0705-DM,,BMM0705_DM_T__DI,Theory,401,SSD,False,False,4,R0023,10.0,11.0,1.0,lecture,MM0705-DM,SSD,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-B,10,Thursday,10:00,11:00,CS2305-DS-I,,,Lab,1323-A,NRB/RAS,False,True,14,R0062,10.0,11.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-B,10,Thursday,10:00,11:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,14,R0063,10.0,11.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,10,Thursday,10:00,11:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,14,R0064,10.0,11.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,10,Thursday,10:00,11:00,CS2305-DS-I,,,Theory,3825,PPG,False,True,29,R0239,10.0,11.0,1.0,lecture,CS2305-DS-I,PPG,66,1,Wing-C,2,False,,review,needs human verification
+Second Year CS-A,11,Thursday,11:00,12:00,CS2303-OOP,,,Theory,401,AVD,False,False,5,R0024,11.0,12.0,1.0,lecture,CS2303-OOP,AVD,66,1,Wing-A,Ground,False,,valid,clean
+Second Year CS-B,11,Thursday,11:00,12:00,CS2305-DS-I,,61,Lab,1323-A,NRB/RAS,False,True,15,R0065,11.0,12.0,1.0,lab,CS2305-DS-I,NRB/RAS,22,2,Wing-A,3,False,missing_batch,review,missing_batch; needs human verification
+Second Year CS-B,11,Thursday,11:00,12:00,CS2302-LDAM,B2,,Lab,1326,VVK/SDS,False,False,15,R0066,11.0,12.0,1.0,lab,CS2302-LDAM,VVK/SDS,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-B,11,Thursday,11:00,12:00,CS2303-OOP,B3,,Lab,1321-A,DSJ/SYD,False,False,15,R0067,11.0,12.0,1.0,lab,CS2303-OOP,DSJ/SYD,22,2,Wing-A,3,False,,valid,clean
+Second Year CS-F,11,Thursday,11:00,12:00,CS2303-OOP,,,Theory,1325,SNU,False,False,30,R0240,11.0,12.0,1.0,lecture,CS2303-OOP,SNU,66,1,Wing-A,3,False,,valid,clean

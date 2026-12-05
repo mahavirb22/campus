@@ -1,1 +1,7 @@
-
+day,start_hour,end_hour,event_id_1,event_id_2,faculty,event_count
+Saturday,14.0,15.0,R0050,R0095,RSS,2
+Saturday,15.0,16.0,R0051,R0096,RSS,2
+Thursday,14.0,15.0,R0153,R0154,SPK,2
+Thursday,15.0,16.0,R0155,R0157,SPK,2
+Wednesday,14.0,15.0,R0171,R0173,SPK,2
+Wednesday,15.0,16.0,R0174,R0176,SPK,2

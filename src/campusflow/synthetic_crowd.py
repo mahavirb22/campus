@@ -6,7 +6,9 @@ import numpy as np
 import pandas as pd
 import yaml
 from sklearn.ensemble import RandomForestRegressor
+from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.tree import DecisionTreeRegressor
 
 
 VENUES = {
@@ -185,9 +187,11 @@ def _feature_matrix(frame, columns=None):
 
 
 def _metrics(actual, predicted):
+    mse = mean_squared_error(actual, predicted)
     return {
         "MAE": mean_absolute_error(actual, predicted),
-        "RMSE": mean_squared_error(actual, predicted) ** .5,
+        "MSE": mse,
+        "RMSE": mse ** .5,
         "R2": r2_score(actual, predicted) if len(actual) > 1 else np.nan,
         "n_eval": len(actual),
     }
@@ -210,7 +214,8 @@ def train_venue_crowd_model(history, forecast_start, forecast_days=7,
     if len(unique_dates) < 70:
         raise ValueError("At least 70 distinct dates are required for time-based evaluation")
 
-    cutoff = unique_dates[-56]
+    split_index = max(1, min(len(unique_dates) - 1, int(len(unique_dates) * .8)))
+    cutoff = unique_dates[split_index]
     train = open_frame[open_frame["date"] < cutoff].copy()
     test = open_frame[open_frame["date"] >= cutoff].copy()
     if train.empty or test.empty:
@@ -220,15 +225,25 @@ def train_venue_crowd_model(history, forecast_start, forecast_days=7,
     x_test = _feature_matrix(test, x_train.columns)
     y_train = train[TARGET].astype(float)
     y_test = test[TARGET].astype(float)
-    model = RandomForestRegressor(
-        n_estimators=n_estimators,
-        min_samples_leaf=4,
-        max_features=.9,
-        random_state=42,
-        n_jobs=1,
-    )
-    model.fit(x_train, y_train)
-    model_predictions = np.clip(model.predict(x_test), 0, None)
+    estimators = {
+        "LinearRegression": LinearRegression(),
+        "DecisionTree": DecisionTreeRegressor(
+            max_depth=12, min_samples_leaf=5, random_state=42
+        ),
+        "RandomForest": RandomForestRegressor(
+            n_estimators=n_estimators,
+            min_samples_leaf=4,
+            max_features=.9,
+            random_state=42,
+            n_jobs=1,
+        ),
+    }
+    predictions_by_model = {}
+    for model_name, estimator in estimators.items():
+        estimator.fit(x_train, y_train)
+        predictions_by_model[model_name] = np.clip(
+            estimator.predict(x_test), 0, test["capacity"].to_numpy() * 1.1
+        )
 
     by_venue_hour_day = train.groupby(
         ["venue", "hour", "day_of_week"]
@@ -243,21 +258,33 @@ def train_venue_crowd_model(history, forecast_start, forecast_days=7,
 
     result_rows = []
     prediction_rows = []
-    for model_name, predictions in (
-        ("same_venue_hour_weekday_mean", baseline_predictions),
-        ("RandomForest", model_predictions),
-    ):
+    predictions_by_model = {
+        "same_venue_hour_weekday_mean": baseline_predictions,
+        **predictions_by_model,
+    }
+    for model_name, predictions in predictions_by_model.items():
         for scope, mask in [("All venues", np.ones(len(test), dtype=bool))] + [
             (venue, test["venue"].to_numpy() == venue) for venue in VENUES
         ]:
             scores = _metrics(y_test.to_numpy()[mask], predictions[mask])
-            result_rows.append({"scope": scope, "model": model_name, **scores})
+            train_count = len(train) if scope == "All venues" else int(
+                train["venue"].eq(scope).sum()
+            )
+            result_rows.append({
+                "scope": scope,
+                "model": model_name,
+                "n_train": train_count,
+                "test_start": pd.Timestamp(test.loc[mask, "date"].min()).strftime("%Y-%m-%d"),
+                "test_end": pd.Timestamp(test.loc[mask, "date"].max()).strftime("%Y-%m-%d"),
+                **scores,
+            })
         prediction_rows.append(pd.DataFrame({
             "date": test["date"].dt.strftime("%Y-%m-%d").to_numpy(),
             "venue": test["venue"].to_numpy(),
             "hour": test["hour"].to_numpy(),
             "actual_people": y_test.to_numpy(),
             "predicted_people": np.rint(predictions).astype(int),
+            "residual": np.rint(predictions).astype(int) - y_test.to_numpy(),
             "capacity": test["capacity"].to_numpy(),
             "model": model_name,
         }))
@@ -300,6 +327,13 @@ def train_venue_crowd_model(history, forecast_start, forecast_days=7,
         "feature_columns": list(x_train.columns),
         "input_features": MODEL_FEATURES,
         "training_data_origin": "synthetic",
+        "model_name": "RandomForest",
+        "parameters": {
+            "n_estimators": n_estimators,
+            "min_samples_leaf": 4,
+            "max_features": .9,
+            "random_state": 42,
+        },
     }
     return (
         pd.DataFrame(result_rows),

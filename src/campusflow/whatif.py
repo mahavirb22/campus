@@ -1,4 +1,5 @@
 from datetime import datetime
+import math
 import os
 import uuid
 
@@ -11,6 +12,18 @@ def _faculty_set(value):
     if pd.isna(value):
         return set()
     return {name.strip() for name in str(value).split("/") if name.strip()}
+
+
+def _duration_hours(event):
+    duration = event.get("duration_h")
+    if pd.isna(duration) or float(duration) <= 0:
+        return 1.0
+    return float(duration)
+
+
+def _format_time(hour):
+    minutes = round(float(hour) * 60)
+    return f"{minutes // 60:02d}:{minutes % 60:02d}"
 
 
 def validate_move(events, event_id, new_day, new_hour, new_room):
@@ -28,7 +41,7 @@ def validate_move(events, event_id, new_day, new_hour, new_room):
     if not 8 <= new_hour < 18:
         return "Move rejected: hour is outside the teaching window."
     event = candidate.iloc[0]
-    duration = int(event["duration_h"] or 1)
+    duration = _duration_hours(event)
     new_end = new_hour + duration
     if new_end > 18:
         return "Move rejected: session extends outside the teaching window."
@@ -48,8 +61,14 @@ def validate_move(events, event_id, new_day, new_hour, new_room):
         if event["division"] == other["division"]:
             event_batch = event["batch"]
             other_batch = other["batch"]
-            if (pd.isna(event_batch) or pd.isna(other_batch) or
-                    str(event_batch) == str(other_batch)):
+            separate_lab_batches = (
+                event["event_type"] == "lab"
+                and other["event_type"] == "lab"
+                and pd.notna(event_batch)
+                and pd.notna(other_batch)
+                and str(event_batch) != str(other_batch)
+            )
+            if not separate_lab_batches:
                 return "Move rejected: division clash."
     return ""
 
@@ -62,14 +81,14 @@ def apply_move(events, event_id, new_day, new_hour, new_room):
     row_index = moved.index[moved["row_id"] == event_id][0]
     old_room = str(moved.at[row_index, "room"]).strip().upper()
     room = str(new_room).strip().upper()
-    duration = int(moved.at[row_index, "duration_h"] or 1)
+    duration = _duration_hours(moved.loc[row_index])
     moved.at[row_index, "day"] = new_day
     moved.at[row_index, "start_hour"] = int(new_hour)
     moved.at[row_index, "end_hour"] = int(new_hour) + duration
     if "slot_start" in moved.columns:
-        moved.at[row_index, "slot_start"] = f"{int(new_hour):02d}:00"
+        moved.at[row_index, "slot_start"] = _format_time(new_hour)
     if "slot_end" in moved.columns:
-        moved.at[row_index, "slot_end"] = f"{int(new_hour) + duration:02d}:00"
+        moved.at[row_index, "slot_end"] = _format_time(int(new_hour) + duration)
     moved.at[row_index, "room"] = room
     if room != old_room:
         room_wings = events.drop_duplicates("room").set_index("room")["wing"].to_dict()
@@ -87,7 +106,8 @@ def _ccs_by_slot(events):
     all_divisions = {row["division"] for row in records}
     on_campus = {
         day: {row["division"] for row in records
-              if row["day"] == day and pd.notna(row["start_hour"])}
+              if row["day"] == day and pd.notna(row["start_hour"])
+              and pd.notna(row["end_hour"]) and row["end_hour"] > row["start_hour"]}
         for day in days
     }
     active_by_slot = {}
@@ -96,7 +116,8 @@ def _ccs_by_slot(events):
         for hour in hours:
             active = [row for row in records if row["day"] == day and
                       pd.notna(row["start_hour"]) and pd.notna(row["end_hour"]) and
-                      int(row["start_hour"]) <= hour < int(row["end_hour"])]
+                      float(row["start_hour"]) < hour + 1
+                      and float(row["end_hour"]) > hour]
             active_by_slot[(day, hour)] = active
             previous = active_by_slot.get((day, hour - 1), [])
             active_by_division = {}
@@ -113,7 +134,10 @@ def _ccs_by_slot(events):
                     transition_load += sum(int(row["headcount"]) for row in current_rows)
                     if current_rows[0]["wing"] != previous_rows[0]["wing"]:
                         cross_wing += sum(int(row["headcount"]) for row in current_rows)
-            occupied_rooms = {str(row["room"]) for row in active}
+            occupied_rooms = {
+                str(row["room"]) for row in active
+                if str(row["room"]).strip().upper() != "UNASSIGNED"
+            }
             raw.append({
                 "day": day,
                 "hour": hour,
@@ -200,9 +224,13 @@ def suggest_moves(events, top_n=5, exact_candidates=40):
                      .itertuples(index=False, name=None))
     sources = []
     for _, event in events.iterrows():
-        start = int(event["start_hour"])
+        if (pd.isna(event["start_hour"]) or pd.isna(event["end_hour"])
+                or float(event["end_hour"]) <= float(event["start_hour"])):
+            continue
+        start = float(event["start_hour"])
+        end = float(event["end_hour"])
         if any((event["day"], hour) in peak_slots
-               for hour in range(start, int(event["end_hour"]))):
+               for hour in range(math.floor(start), math.ceil(end))):
             sources.append(event)
 
     candidates = []
@@ -210,10 +238,11 @@ def suggest_moves(events, top_n=5, exact_candidates=40):
         room = str(event["room"]).strip().upper()
         if room == "UNASSIGNED":
             continue
-        duration = int(event["duration_h"] or 1)
+        duration = _duration_hours(event)
         origin = current_ccs.get((event["day"], int(event["start_hour"])), 0.0)
         for day in ALLOWED_DAYS:
-            for hour in range(8, 19 - duration):
+            last_start = math.floor(18 - duration)
+            for hour in range(8, last_start + 1):
                 if day == event["day"] and hour == int(event["start_hour"]):
                     continue
                 reason = validate_move(events, event["row_id"], day, hour, room)
